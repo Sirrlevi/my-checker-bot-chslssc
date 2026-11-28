@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "6bb7b582c41e35dc",
+      "last_page_hash": "01a68de3603f8a00",
       "baseline_done": true
     },
     "ibps_home": {
@@ -293,9 +293,15 @@
           "url": "https://ibpsreg.ibps.in/sidbimay26/",
           "first_seen": "2026-11-27T11:20:38.938946+00:00",
           "eligibility": "unknown"
+        },
+        "de8533f47a1d16ee": {
+          "title": "Online Preliminary Exam Call Letter for CRP-RRBs-XV- Office Assistant (Multipurpose)",
+          "url": "https://www.ibps.in/index.php/rural-bank-xv/",
+          "first_seen": "2026-11-28T18:31:17.679150+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "b8908de7fbbe751b",
+      "last_page_hash": "c65bd6c6fcf5afc2",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -7470,6 +7476,24 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "c7e8b734eba0f0d8": {
+          "title": "SSC CPO SI CAPF Re-Exam Admit Card 2026",
+          "url": "https://www.sarkariexam.com/ssc-cpo-si-capf-2026/",
+          "first_seen": "2026-11-28T18:31:18.137512+00:00",
+          "eligibility": "unknown"
+        },
+        "c6452fd2e02e0457": {
+          "title": "UPESSC UP Special TET E-Certificate 2026",
+          "url": "https://www.sarkariexam.com/up-special-tet-2026/",
+          "first_seen": "2026-11-28T18:31:18.137488+00:00",
+          "eligibility": "unknown"
+        },
+        "1120e4bc489437cf": {
+          "title": "UPCISB Cooperative Bank Various Posts Mains Result 2026",
+          "url": "https://www.sarkariexam.com/upcisb-cooperative-bank-various-post-2026/",
+          "first_seen": "2026-11-28T18:31:18.137474+00:00",
+          "eligibility": "unknown"
+        },
         "8c3ffa02670f9106": {
           "title": "Haryana HTET Online Correction Form 2026",
           "url": "https://www.sarkariexam.com/haryana-htet-2026/",
@@ -11051,34 +11075,16 @@
           "url": "https://www.sarkariexam.com/upsssc-assistant-boring-technician-2026/",
           "first_seen": "2026-09-12T11:00:05.457287+00:00",
           "eligibility": "unknown"
-        },
-        "9d3ef86cd6156780": {
-          "title": "UPSSSC Teacher Cadre JTC Final Answer Key 2026",
-          "url": "https://www.sarkariexam.com/upsssc-teacher-cadre-jtc-2026/",
-          "first_seen": "2026-09-12T11:00:05.457281+00:00",
-          "eligibility": "unknown"
-        },
-        "f3bf42f0cbefc219": {
-          "title": "Patna High Court Assistant Admit Card 2026",
-          "url": "https://www.sarkariexam.com/patna-high-court-assistant-2026/",
-          "first_seen": "2026-09-12T11:00:05.457202+00:00",
-          "eligibility": "unknown"
-        },
-        "660e0c10424717c0": {
-          "title": "UP Azamgarh ECCE Educator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-azamgarh-ecce-educator-2026-2/",
-          "first_seen": "2026-09-12T06:26:05.919216+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "d900ab26d814fd88",
+      "last_page_hash": "75354085ade822ba",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1082,
-  "total_alerts": 356,
-  "last_new_job_ts": "2026-11-28T10:49:08.639486+00:00",
+  "total_checks": 1083,
+  "total_alerts": 358,
+  "last_new_job_ts": "2026-11-28T18:31:20.602744+00:00",
   "last_heartbeat_key": "2026-11-24-21"
 }
