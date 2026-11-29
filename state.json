@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "852ba758f3d8ae25",
+      "last_page_hash": "d1a0c01b9d1dd28f",
       "baseline_done": true
     },
     "ibps_home": {
@@ -11083,7 +11083,7 @@
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1084,
+  "total_checks": 1085,
   "total_alerts": 358,
   "last_new_job_ts": "2026-11-28T18:31:20.602744+00:00",
   "last_heartbeat_key": "2026-11-24-21"
