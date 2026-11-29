@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "9f46eda56ef2d141",
+      "last_page_hash": "d6b84772c8a29a70",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7476,6 +7476,24 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "ef5ae3f540c94db9": {
+          "title": "UPESSC UP TGT Online Correction / Edit Form 2026 (17,735 Posts)",
+          "url": "https://www.sarkariexam.com/upessc-up-tgt-online-form-2026/",
+          "first_seen": "2026-11-29T21:29:39.173980+00:00",
+          "eligibility": "unknown"
+        },
+        "fc6f59dc7f443715": {
+          "title": "AEES Teaching Various Post Online Form 2026 – Last Date",
+          "url": "https://www.sarkariexam.com/aees-teaching-various-post-2026/",
+          "first_seen": "2026-11-29T21:29:39.173975+00:00",
+          "eligibility": "unknown"
+        },
+        "0d4b903b67e2a629": {
+          "title": "SAV Bihar Class 6 Pre Result 2027-28",
+          "url": "https://www.sarkariexam.com/sav-bihar-class-6-admission-2027-28/",
+          "first_seen": "2026-11-29T21:29:39.173892+00:00",
+          "eligibility": "unknown"
+        },
         "c7e8b734eba0f0d8": {
           "title": "SSC CPO SI CAPF Re-Exam Admit Card 2026",
           "url": "https://www.sarkariexam.com/ssc-cpo-si-capf-2026/",
@@ -11057,34 +11075,16 @@
           "url": "https://www.sarkariexam.com/up-madhyamik-shiksha-vibhag-peon-2026/",
           "first_seen": "2026-09-12T11:00:05.457364+00:00",
           "eligibility": "eligible"
-        },
-        "65aefe533b418777": {
-          "title": "UP Madhyamik Shiksha Vibhag Sweeper Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-madhyamik-shiksha-vibhag-sweeper-2026/",
-          "first_seen": "2026-09-12T11:00:05.457358+00:00",
-          "eligibility": "unknown"
-        },
-        "abd8a25b1c51899f": {
-          "title": "UP Madhyamik Shiksha Vibhag Watch Man Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-madhyamik-shiksha-vibhag-watch-man-2026/",
-          "first_seen": "2026-09-12T11:00:05.457353+00:00",
-          "eligibility": "unknown"
-        },
-        "1f3ba014c4aeaa46": {
-          "title": "UPSSSC Assistant Boring Technician Final Answer Key 2026",
-          "url": "https://www.sarkariexam.com/upsssc-assistant-boring-technician-2026/",
-          "first_seen": "2026-09-12T11:00:05.457287+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "75354085ade822ba",
+      "last_page_hash": "c53cd836fa61aae3",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1086,
-  "total_alerts": 358,
-  "last_new_job_ts": "2026-11-28T18:31:20.602744+00:00",
+  "total_checks": 1087,
+  "total_alerts": 359,
+  "last_new_job_ts": "2026-11-29T21:29:40.411738+00:00",
   "last_heartbeat_key": "2026-11-24-21"
 }
