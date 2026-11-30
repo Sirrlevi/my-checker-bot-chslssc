@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "a91eee0d0645465f",
+      "last_page_hash": "628e3fffb68ccfce",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7476,6 +7476,78 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "776b1d039fdb7492": {
+          "title": "UP Varanasi ECCE Educator Online Form 2026",
+          "url": "https://www.sarkariexam.com/up-varanasi-ecce-educator-2026/",
+          "first_seen": "2026-11-30T12:32:42.281036+00:00",
+          "eligibility": "unknown"
+        },
+        "55249e18898a15cb": {
+          "title": "UP Ayodhya ECCE Educator Online Form 2026",
+          "url": "https://www.sarkariexam.com/up-ayodhya-ecce-educator-2026-3/",
+          "first_seen": "2026-11-30T12:32:42.281032+00:00",
+          "eligibility": "unknown"
+        },
+        "a7069c68ced414ea": {
+          "title": "UKSSSC Constable & Other Post Online Form 2026",
+          "url": "https://www.sarkariexam.com/uksssc-constable-and-other-post-2026/",
+          "first_seen": "2026-11-30T12:32:42.280969+00:00",
+          "eligibility": "unknown"
+        },
+        "9252b8b52315a38a": {
+          "title": "Semi Conductor SCL Various Post Online Form 2026 – Last Date",
+          "url": "https://www.sarkariexam.com/semi-conductor-scl-various-post-2026/",
+          "first_seen": "2026-11-30T12:32:42.280952+00:00",
+          "eligibility": "unknown"
+        },
+        "546d3ab6b9a537da": {
+          "title": "UKSSSC SI & Other Post Online Form 2026",
+          "url": "https://www.sarkariexam.com/uksssc-si-other-post-2026/",
+          "first_seen": "2026-11-30T12:32:42.280946+00:00",
+          "eligibility": "unknown"
+        },
+        "cd0f0b4cc02b2a37": {
+          "title": "Bihar BSEB DElEd Online Form 2027",
+          "url": "https://www.sarkariexam.com/bihar-bseb-deled-2027/",
+          "first_seen": "2026-11-30T12:32:42.280939+00:00",
+          "eligibility": "unknown"
+        },
+        "f012fe5d2bea0670": {
+          "title": "PSPCL Lineman Apprentice Online Form 2026 (2500 Posts)",
+          "url": "https://www.sarkariexam.com/pspcl-lineman-apprentice-2026/",
+          "first_seen": "2026-11-30T12:32:42.280932+00:00",
+          "eligibility": "unknown"
+        },
+        "8a67f3295bdd4741": {
+          "title": "UPSSSC Revised Exam Calendar 2026",
+          "url": "https://www.sarkariexam.com/upsssc-exam-calendar-2026/",
+          "first_seen": "2026-11-30T12:32:42.280902+00:00",
+          "eligibility": "unknown"
+        },
+        "5aca4197f967b557": {
+          "title": "SSC MTS / Havaldar Final Vacancy Notice 2026",
+          "url": "https://www.sarkariexam.com/ssc-mts-havaldar-2026/",
+          "first_seen": "2026-11-30T12:32:42.280894+00:00",
+          "eligibility": "eligible"
+        },
+        "b9d9ee2e762e54ad": {
+          "title": "SSC CHSL 10+2 Admit Card 2026",
+          "url": "https://www.sarkariexam.com/ssc-chsl-2026/",
+          "first_seen": "2026-11-30T12:32:42.280888+00:00",
+          "eligibility": "eligible"
+        },
+        "c5d84a40be1645ba": {
+          "title": "UPESSC UP Primary Teacher PRT Admit Card 2026",
+          "url": "https://www.sarkariexam.com/upessc-prt-assistant-teacher-2026/",
+          "first_seen": "2026-11-30T12:32:42.280882+00:00",
+          "eligibility": "unknown"
+        },
+        "fa9c8553b1b247b6": {
+          "title": "Air Force AFCAT 01/2027 Online Form",
+          "url": "https://www.sarkariexam.com/afcat-01-2027/",
+          "first_seen": "2026-11-30T12:32:42.280816+00:00",
+          "eligibility": "unknown"
+        },
         "ef5ae3f540c94db9": {
           "title": "UPESSC UP TGT Online Correction / Edit Form 2026 (17,735 Posts)",
           "url": "https://www.sarkariexam.com/upessc-up-tgt-online-form-2026/",
@@ -11003,88 +11075,16 @@
           "url": "https://www.sarkariexam.com/mp-high-court-assistant-grade-iii-online-form-2026/",
           "first_seen": "2026-09-15T09:49:15.302743+00:00",
           "eligibility": "unknown"
-        },
-        "3bedb5098358d38f": {
-          "title": "UPESSC Principal Exam City Details 2026",
-          "url": "https://www.sarkariexam.com/upessc-up-principal-2026/",
-          "first_seen": "2026-09-15T09:49:15.302702+00:00",
-          "eligibility": "unknown"
-        },
-        "183138a683d682a7": {
-          "title": "Bihar Vidhan Parishad LDC, DEO Final Result 2026",
-          "url": "https://www.sarkariexam.com/bihar-vidhan-parishad-pa-deo-ldc-stenographer-2026/",
-          "first_seen": "2026-09-14T18:33:02.284807+00:00",
-          "eligibility": "unknown"
-        },
-        "1000b95205ddcfcf": {
-          "title": "Indian Army Dental Corps Online Form 2026",
-          "url": "https://www.sarkariexam.com/indian-army-dental-corps-2026/",
-          "first_seen": "2026-09-14T13:05:45.677951+00:00",
-          "eligibility": "unknown"
-        },
-        "318d5d57b9f8c171": {
-          "title": "SSC Selection Post 14th Admit Card 2026",
-          "url": "https://www.sarkariexam.com/ssc-phase-xiv-2026/",
-          "first_seen": "2026-09-14T13:05:45.677905+00:00",
-          "eligibility": "unknown"
-        },
-        "8e4004be66e8663b": {
-          "title": "CTET September Exam Date 2026",
-          "url": "https://www.sarkariexam.com/ctet-september-2026/",
-          "first_seen": "2026-09-14T13:05:45.677890+00:00",
-          "eligibility": "unknown"
-        },
-        "fcf0e3a5bd778fe7": {
-          "title": "RRB NTPC 10+2 UG CBT-II Admit Card 2026",
-          "url": "https://www.sarkariexam.com/rrb-ntpc-102-inter-level-2025/",
-          "first_seen": "2026-09-14T06:25:38.799316+00:00",
-          "eligibility": "eligible"
-        },
-        "942b35a8c02e9dee": {
-          "title": "RRB NTPC 10+2 UG CBT-II Admit Card 2026 – Out",
-          "url": "https://www.sarkariexam.com/rrb-ntpc-102-inter-level-2025/",
-          "first_seen": "2026-09-13T17:26:47.953543+00:00",
-          "eligibility": "eligible"
-        },
-        "039bf257e3039578": {
-          "title": "UP Siddharth Nagar ECCE Educator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-siddharth-nagar-ecce-educator-2026-2/",
-          "first_seen": "2026-09-12T11:00:05.457387+00:00",
-          "eligibility": "unknown"
-        },
-        "5b2caf9726139e67": {
-          "title": "UP Etah ECCE Educator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-etah-ecce-educator-2026/",
-          "first_seen": "2026-09-12T11:00:05.457382+00:00",
-          "eligibility": "unknown"
-        },
-        "b665d29a8dadb95f": {
-          "title": "UP Kaushal Vikas Mission Block Program Manager Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-kaushal-vikas-mission-block-program-manager-2026/",
-          "first_seen": "2026-09-12T11:00:05.457374+00:00",
-          "eligibility": "unknown"
-        },
-        "8fd9f2e091fa3710": {
-          "title": "UP Dairy Development DEO Data Entry Operator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-dairy-development-deo-data-entry-operator-2026/",
-          "first_seen": "2026-09-12T11:00:05.457368+00:00",
-          "eligibility": "unknown"
-        },
-        "6d31162a9f34e95c": {
-          "title": "UP Madhyamik Shiksha Vibhag Peon Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-madhyamik-shiksha-vibhag-peon-2026/",
-          "first_seen": "2026-09-12T11:00:05.457364+00:00",
-          "eligibility": "eligible"
         }
       },
-      "last_page_hash": "c53cd836fa61aae3",
+      "last_page_hash": "0db2de23443f6300",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1088,
-  "total_alerts": 359,
-  "last_new_job_ts": "2026-11-29T21:29:40.411738+00:00",
+  "total_checks": 1089,
+  "total_alerts": 360,
+  "last_new_job_ts": "2026-11-30T12:32:42.934256+00:00",
   "last_heartbeat_key": "2026-11-24-21"
 }
