@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "70617738096830ed",
+      "last_page_hash": "842ac69e46ca7321",
       "baseline_done": true
     },
     "ibps_home": {
@@ -313,7 +313,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "b6738938a173d712",
+      "last_page_hash": "cff5bd50b6612589",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -7488,6 +7488,72 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "041fdcbb9ee140a2": {
+          "title": "UPESSC UP TGT Online Correction / Edit Form 2026",
+          "url": "https://www.sarkariexam.com/upessc-up-tgt-online-form-2026/",
+          "first_seen": "2026-12-01T20:51:08.332593+00:00",
+          "eligibility": "unknown"
+        },
+        "2183d69dd3f29be7": {
+          "title": "SBI SCO Rajbhasha Adhikari Online Form 2026",
+          "url": "https://www.sarkariexam.com/sbi-sco-rajbhasha-adhikari-2026/",
+          "first_seen": "2026-12-01T20:51:08.332564+00:00",
+          "eligibility": "unknown"
+        },
+        "5ee4ccde69cffabf": {
+          "title": "RBI Officers Grade A Online Form 2026",
+          "url": "https://www.sarkariexam.com/rbi-officers-grade-a-2026/",
+          "first_seen": "2026-12-01T20:51:08.332561+00:00",
+          "eligibility": "unknown"
+        },
+        "545ea9e1679beb7c": {
+          "title": "UKSSSC Draughtsman & Other Online Form 2026",
+          "url": "https://www.sarkariexam.com/uksssc-draughtsman-other-2026/",
+          "first_seen": "2026-12-01T20:51:08.332556+00:00",
+          "eligibility": "unknown"
+        },
+        "d13890ba22a54e03": {
+          "title": "UP Polytechnic JEECUP Online Form 2027",
+          "url": "https://www.sarkariexam.com/up-polytechnic-jeecup-2027/",
+          "first_seen": "2026-12-01T20:51:08.332547+00:00",
+          "eligibility": "unknown"
+        },
+        "740fc9fee6d0bf28": {
+          "title": "UPSSSC Inter Level Online Form 2026 (1784 Posts) – Last Date",
+          "url": "https://www.sarkariexam.com/upsssc-inter-level-2026/",
+          "first_seen": "2026-12-01T20:51:08.332542+00:00",
+          "eligibility": "unknown"
+        },
+        "7a895ab7bf997925": {
+          "title": "UPSSSC Auditor/ Asst. Accountant Mains Exam Fee Payment 2026",
+          "url": "https://www.sarkariexam.com/upsssc-auditor-assistant-accountant-2026/",
+          "first_seen": "2026-12-01T20:51:08.332528+00:00",
+          "eligibility": "unknown"
+        },
+        "f42cad7bef1a06ea": {
+          "title": "UPSSSC Vidhan Bhawan Guard/ Fire Guard Mains Exam Fee Payment 2026",
+          "url": "https://www.sarkariexam.com/upsssc-vidhan-bhawan-guard-fire-guard-2026/",
+          "first_seen": "2026-12-01T20:51:08.332524+00:00",
+          "eligibility": "unknown"
+        },
+        "87bcfa6fae74c0a7": {
+          "title": "UPSSSC Livestock Extension Officer Mains Exam Fee Payment 2026",
+          "url": "https://www.sarkariexam.com/upsssc-livestock-extension-officer-2026/",
+          "first_seen": "2026-12-01T20:51:08.332520+00:00",
+          "eligibility": "unknown"
+        },
+        "99088aa9b6663ca8": {
+          "title": "UPSSSC Veterinary Pharmacist Mains Exam Fee Payment 2026",
+          "url": "https://www.sarkariexam.com/upsssc-veterinary-pharmacist-2026/",
+          "first_seen": "2026-12-01T20:51:08.332514+00:00",
+          "eligibility": "unknown"
+        },
+        "64ebfe924421aa25": {
+          "title": "UPSSSC Computer Operator Mains Exam Fee Payment 2026",
+          "url": "https://www.sarkariexam.com/upsssc-computer-operator-2026/",
+          "first_seen": "2026-12-01T20:51:08.332493+00:00",
+          "eligibility": "unknown"
+        },
         "b59512ea83b60e55": {
           "title": "UPSSSC Moharir 2022 Answer Key 2026",
           "url": "https://www.sarkariexam.com/upsssc-moharir-recruitment/",
@@ -11021,82 +11087,16 @@
           "url": "https://www.sarkariexam.com/upessc-prt-assistant-teacher-2026/",
           "first_seen": "2026-09-16T12:06:15.692192+00:00",
           "eligibility": "unknown"
-        },
-        "dbaefcfd22265c26": {
-          "title": "UPESSC PRT Assistant Teacher Online Form 2026 (12405 Posts)",
-          "url": "https://www.sarkariexam.com/upessc-prt-assistant-teacher-2026/",
-          "first_seen": "2026-09-15T21:33:07.446256+00:00",
-          "eligibility": "unknown"
-        },
-        "084a49c4fc0bc115": {
-          "title": "UPESSC PGT Teacher Online Form 2026",
-          "url": "https://www.sarkariexam.com/upessc-pgt-teacher-2026/",
-          "first_seen": "2026-09-15T21:33:07.446251+00:00",
-          "eligibility": "unknown"
-        },
-        "16cce2982d0521ca": {
-          "title": "UPSSSC Lekhpal Mains Document Upload 2026",
-          "url": "https://www.sarkariexam.com/upsssc-up-lekhpal-2026/",
-          "first_seen": "2026-09-15T21:33:07.446195+00:00",
-          "eligibility": "unknown"
-        },
-        "22f237f8ca151005": {
-          "title": "Indian Overseas Bank IOB Apprentice Result 2026",
-          "url": "https://www.sarkariexam.com/indian-overseas-bank-iob-apprentice-2026/",
-          "first_seen": "2026-09-15T21:33:07.446175+00:00",
-          "eligibility": "unknown"
-        },
-        "effc68635aeaefdb": {
-          "title": "UPSSSC Junior Assistant 12/2024 Result 2026",
-          "url": "https://www.sarkariexam.com/upsssc-junior-assistant-advt-12-2024/",
-          "first_seen": "2026-09-15T18:23:35.369482+00:00",
-          "eligibility": "unknown"
-        },
-        "3ee452010ace8e9f": {
-          "title": "IIM CAT Admission Online Form 2026 – Extend",
-          "url": "https://www.sarkariexam.com/iim-cat-admission-2026/",
-          "first_seen": "2026-09-15T14:30:15.440664+00:00",
-          "eligibility": "unknown"
-        },
-        "69dfe7d4f50e3740": {
-          "title": "Bihar STET Online Form 2026 – Extend",
-          "url": "https://www.sarkariexam.com/bihar-stet-2026-2/",
-          "first_seen": "2026-09-15T14:30:15.440643+00:00",
-          "eligibility": "unknown"
-        },
-        "71aa89b50692c6f3": {
-          "title": "SBI Junior Associates Clerk PET Admit Card 2026",
-          "url": "https://www.sarkariexam.com/sbi-junior-associates-clerk-2026/",
-          "first_seen": "2026-09-15T14:30:15.440626+00:00",
-          "eligibility": "unknown"
-        },
-        "05f8971fc175c9cc": {
-          "title": "UPCISB Cooperative Bank Various Posts Admit Card 2026",
-          "url": "https://www.sarkariexam.com/upcisb-cooperative-bank-various-post-2026/",
-          "first_seen": "2026-09-15T14:30:15.440623+00:00",
-          "eligibility": "unknown"
-        },
-        "bbb24bd0ce06cbd4": {
-          "title": "Indian Overseas Bank LBO Exam Date 2026",
-          "url": "https://www.sarkariexam.com/indian-overseas-bank-lbo-2026/",
-          "first_seen": "2026-09-15T14:30:15.440618+00:00",
-          "eligibility": "unknown"
-        },
-        "a0b81a14bb3b913e": {
-          "title": "IBPS Clerk CSA 15th Reserve List 2026",
-          "url": "https://www.sarkariexam.com/ibps-clerk-csa-15th-xv-mains-2025/",
-          "first_seen": "2026-09-15T14:30:15.440569+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "01ad29c0d7c39256",
+      "last_page_hash": "3fbf55cf6b8f62f7",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1090,
-  "total_alerts": 362,
-  "last_new_job_ts": "2026-12-01T03:03:13.357844+00:00",
+  "total_checks": 1091,
+  "total_alerts": 363,
+  "last_new_job_ts": "2026-12-01T20:51:09.049269+00:00",
   "last_heartbeat_key": "2026-11-24-21"
 }
