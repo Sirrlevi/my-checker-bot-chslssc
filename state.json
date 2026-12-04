@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "d77ede66eefcc5e0",
+      "last_page_hash": "37dbdb15914ef552",
       "baseline_done": true
     },
     "ibps_home": {
@@ -311,9 +311,51 @@
           "url": "https://www.ibps.in/index.php/rural-bank-xiv/",
           "first_seen": "2026-12-01T03:03:10.149883+00:00",
           "eligibility": "unknown"
+        },
+        "a2de81700967596c": {
+          "title": "CRP-PO/MTs-XVI",
+          "url": "https://ibpsreg.ibps.in/crppoxvijun26/docupload26",
+          "first_seen": "2026-12-04T09:45:38.649179+00:00",
+          "eligibility": "eligible"
+        },
+        "ccf14865bfc48784": {
+          "title": "Link for uploading Documents by the Provisionally Shortlisted Candidates for Interview of CRP-PO/MTs-XVI",
+          "url": "https://ibpsreg.ibps.in/crppoxvijun26/docupload26",
+          "first_seen": "2026-12-04T09:45:38.649198+00:00",
+          "eligibility": "eligible"
+        },
+        "85792af684107aa5": {
+          "title": "CRP-PO/MTs-XVI",
+          "url": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+          "first_seen": "2026-12-04T09:45:38.649203+00:00",
+          "eligibility": "eligible"
+        },
+        "6b5df0f8e5bc562f": {
+          "title": "Interview Call Letter for CRP-PO/MTs-XVI",
+          "url": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+          "first_seen": "2026-12-04T09:45:38.649208+00:00",
+          "eligibility": "eligible"
+        },
+        "ce7f0eff169e9772": {
+          "title": "IBPS Careers",
+          "url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
+          "first_seen": "2026-12-04T09:45:38.649212+00:00",
+          "eligibility": "unknown"
+        },
+        "70ef9ebc0f7e740a": {
+          "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
+          "url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
+          "first_seen": "2026-12-04T09:45:38.649215+00:00",
+          "eligibility": "unknown"
+        },
+        "423d9371982adc39": {
+          "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+          "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+          "first_seen": "2026-12-04T09:45:38.649231+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "cff5bd50b6612589",
+      "last_page_hash": "0eaf1ca6190636f5",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -7488,6 +7530,60 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "bb0409f4c6ff1107": {
+          "title": "UPSC 13/2026 Various Post Online Form 2026 – Last Date",
+          "url": "https://www.sarkariexam.com/upsc-13-2026-various-post/",
+          "first_seen": "2026-12-04T09:45:39.217870+00:00",
+          "eligibility": "unknown"
+        },
+        "259ed42116a24f13": {
+          "title": "Railway RRB Ministerial & Isolated Online Form 2026 – Last Date",
+          "url": "https://www.sarkariexam.com/railway-rrb-ministerial-isolated-2026/",
+          "first_seen": "2026-12-04T09:45:39.217862+00:00",
+          "eligibility": "unknown"
+        },
+        "c65a240121c17b13": {
+          "title": "Bihar Board Class 10th & 12th Time-Table 2027",
+          "url": "https://www.sarkariexam.com/bihar-board-class-10th-12th-time-table-2027/",
+          "first_seen": "2026-12-04T09:45:39.217839+00:00",
+          "eligibility": "unknown"
+        },
+        "93b85feb50058174": {
+          "title": "Allahabad High Court RO, ARO & CA Admit Card 2026",
+          "url": "https://www.sarkariexam.com/allahabad-high-court-ro-aro-ca-2026/",
+          "first_seen": "2026-12-04T09:45:39.217827+00:00",
+          "eligibility": "unknown"
+        },
+        "07e08c83de720387": {
+          "title": "CISF Constable Driver Answer Key 2026",
+          "url": "https://www.sarkariexam.com/cisf-constable-driver-trade-test-dv-admit-card-2025/",
+          "first_seen": "2026-12-04T09:45:39.217788+00:00",
+          "eligibility": "eligible"
+        },
+        "29e0fada8fb147bc": {
+          "title": "CISF Constable Fire Answer Key 2026",
+          "url": "https://www.sarkariexam.com/cisf-constable-fire-2024/",
+          "first_seen": "2026-12-04T09:45:39.217782+00:00",
+          "eligibility": "unknown"
+        },
+        "2801dca7cf931b37": {
+          "title": "CISF Constable Tradesmen Answer Key 2026",
+          "url": "https://www.sarkariexam.com/cisf-constable-tradesmen-2025/",
+          "first_seen": "2026-12-04T09:45:39.217775+00:00",
+          "eligibility": "unknown"
+        },
+        "ca3e7403e19b5b4d": {
+          "title": "NBEMS Group A, B & C Various Post Result 2026",
+          "url": "https://www.sarkariexam.com/nbems-group-a-b-c-various-post-2026/",
+          "first_seen": "2026-12-04T09:45:39.217768+00:00",
+          "eligibility": "unknown"
+        },
+        "f705fb79d1471b63": {
+          "title": "BSF Water Wing Group B & C Result 2026",
+          "url": "https://www.sarkariexam.com/bsf-water-wing-recruitment-2024/",
+          "first_seen": "2026-12-04T09:45:39.217746+00:00",
+          "eligibility": "unknown"
+        },
         "5041cb074725046e": {
           "title": "Railway RRC NFR Apprentice Online Form 2024 (5,647 Posts)",
           "url": "https://www.sarkariexam.com/railway-rrc-nfr-apprentice-recruitment-2024-sarkari-result-chk/",
@@ -11033,70 +11129,16 @@
           "url": "https://www.sarkariexam.com/india-post-office-gds-2026/",
           "first_seen": "2026-09-19T05:54:28.201262+00:00",
           "eligibility": "eligible"
-        },
-        "7a68358afcdf94fd": {
-          "title": "UPESSC PGT Teacher Online Form 2026 (2607 Posts)",
-          "url": "https://www.sarkariexam.com/upessc-pgt-teacher-2026/",
-          "first_seen": "2026-09-19T05:54:28.201240+00:00",
-          "eligibility": "unknown"
-        },
-        "d53aaebce054ec3a": {
-          "title": "NTA AIAPGET Final Answer Key / Result 2026",
-          "url": "https://www.sarkariexam.com/nta-aiapget-2026/",
-          "first_seen": "2026-09-18T18:24:21.275409+00:00",
-          "eligibility": "unknown"
-        },
-        "33276c18599654b5": {
-          "title": "AIIMS NORCET 11th Stage-I Result 2026",
-          "url": "https://www.sarkariexam.com/aiims-norcet-11th-2026/",
-          "first_seen": "2026-09-18T18:24:21.275393+00:00",
-          "eligibility": "unknown"
-        },
-        "75a8bc7e943dc676": {
-          "title": "DSSSB September Exam Admit Card 2026",
-          "url": "https://www.sarkariexam.com/dsssb-various-post-2025/",
-          "first_seen": "2026-09-18T15:10:20.321183+00:00",
-          "eligibility": "unknown"
-        },
-        "564b9e841f503e0f": {
-          "title": "UPSSSC Forensic Science Laboratory Mains Exam City Details 2026",
-          "url": "https://www.sarkariexam.com/upsssc-forensic-science-laboratory-2026/",
-          "first_seen": "2026-09-18T15:10:20.321180+00:00",
-          "eligibility": "unknown"
-        },
-        "d316a7923423e0e3": {
-          "title": "UPSSSC Forest Guard/ Wild Life Guard Mains Exam City Details 2026",
-          "url": "https://www.sarkariexam.com/upsssc-forest-guard-wild-life-guard-2026/",
-          "first_seen": "2026-09-18T15:10:20.321176+00:00",
-          "eligibility": "unknown"
-        },
-        "7a15c19de19821cc": {
-          "title": "NTA AIAPGET Final Answer Key / Result 2026 – Out",
-          "url": "https://www.sarkariexam.com/nta-aiapget-2026/",
-          "first_seen": "2026-09-18T15:10:20.321148+00:00",
-          "eligibility": "unknown"
-        },
-        "f9c8a8e4a739c7af": {
-          "title": "AIIMS NORCET 11th Stage-I Result 2026 – Out",
-          "url": "https://www.sarkariexam.com/aiims-norcet-11th-2026/",
-          "first_seen": "2026-09-18T15:10:20.321128+00:00",
-          "eligibility": "unknown"
-        },
-        "0823220bb500107d": {
-          "title": "RSSB Computer Instructor Answer Key 2026",
-          "url": "https://www.sarkariexam.com/rssb-computer-instructor-2026/",
-          "first_seen": "2026-09-18T11:43:24.840154+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "b10c7372d22e042a",
+      "last_page_hash": "d741a36c4d50cce8",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1093,
-  "total_alerts": 365,
-  "last_new_job_ts": "2026-12-03T18:21:47.621140+00:00",
+  "total_checks": 1094,
+  "total_alerts": 367,
+  "last_new_job_ts": "2026-12-04T09:45:41.809628+00:00",
   "last_heartbeat_key": "2026-12-02-21"
 }
