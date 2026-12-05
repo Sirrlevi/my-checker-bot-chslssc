@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "8b93173c718cbd5a",
+      "last_page_hash": "5594202a947eb9c9",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7572,6 +7572,12 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "a9c3b54d3b2cb511": {
+          "title": "Bihar STET Answer Key Date 2026",
+          "url": "https://www.sarkariexam.com/bihar-stet-2026/",
+          "first_seen": "2026-12-05T17:40:52.592512+00:00",
+          "eligibility": "unknown"
+        },
         "07f7e6c2d2710877": {
           "title": "IOCL Panipath Refinary Apprentice Online Form 2026",
           "url": "https://www.sarkariexam.com/iocl-panipath-refinary-apprentice-2026/",
@@ -11165,22 +11171,16 @@
           "url": "https://www.sarkariexam.com/rrb-alp-cen-01-2026/",
           "first_seen": "2026-09-21T13:58:35.185004+00:00",
           "eligibility": "unknown"
-        },
-        "831f518f5f1522c4": {
-          "title": "IBPS RRB XV 15th Scale-I, II, III Online Form 2026 (13706 Posts) – Last Date",
-          "url": "https://www.sarkariexam.com/ibps-rrb-15th-2026/",
-          "first_seen": "2026-09-21T07:06:31.126289+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "702e6ffca9327f20",
+      "last_page_hash": "67efa7402fa515e6",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1097,
-  "total_alerts": 370,
-  "last_new_job_ts": "2026-12-05T08:57:33.737531+00:00",
+  "total_checks": 1098,
+  "total_alerts": 371,
+  "last_new_job_ts": "2026-12-05T17:40:53.418614+00:00",
   "last_heartbeat_key": "2026-12-02-21"
 }
