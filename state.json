@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "8686a7df25202f8e",
+      "last_page_hash": "8b93173c718cbd5a",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7572,6 +7572,24 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "07f7e6c2d2710877": {
+          "title": "IOCL Panipath Refinary Apprentice Online Form 2026",
+          "url": "https://www.sarkariexam.com/iocl-panipath-refinary-apprentice-2026/",
+          "first_seen": "2026-12-05T08:57:33.040562+00:00",
+          "eligibility": "unknown"
+        },
+        "7712efbb08633218": {
+          "title": "Union Bank of India SO Result 2026",
+          "url": "https://www.sarkariexam.com/union-bank-of-india-so-2026/",
+          "first_seen": "2026-12-05T08:57:33.040524+00:00",
+          "eligibility": "unknown"
+        },
+        "6a4747bea850236e": {
+          "title": "KVS NVS Teaching & Non-Teaching Final Result 2026",
+          "url": "https://www.sarkariexam.com/kvs-nvs-teaching-non-teaching-2026/",
+          "first_seen": "2026-12-05T08:57:33.040508+00:00",
+          "eligibility": "unknown"
+        },
         "b9afbf9412a8d317": {
           "title": "UP Sant Ravidas Nagar Educator Recruitment 2026",
           "url": "https://www.sarkariexam.com/up-sant-ravidas-nagar-educator-2026/",
@@ -11153,34 +11171,16 @@
           "url": "https://www.sarkariexam.com/ibps-rrb-15th-2026/",
           "first_seen": "2026-09-21T07:06:31.126289+00:00",
           "eligibility": "unknown"
-        },
-        "eb721b5f256fee0c": {
-          "title": "RCFL Apprentice Online Form 2026 – Last Date",
-          "url": "https://www.sarkariexam.com/rcfl-apprentice-2026/",
-          "first_seen": "2026-09-20T11:12:58.406464+00:00",
-          "eligibility": "unknown"
-        },
-        "bd42e534ba0de526": {
-          "title": "SBI Bank Trade Finance Officer TFO Online Form 2026 – Extend",
-          "url": "https://www.sarkariexam.com/sbi-bank-tfo-2026/",
-          "first_seen": "2026-09-20T11:12:58.406446+00:00",
-          "eligibility": "unknown"
-        },
-        "b18587d475b02352": {
-          "title": "Indian Airforce Airmen Group Y Medical Assistant 02/2027 Admit Card",
-          "url": "https://www.sarkariexam.com/indian-airforce-group-y-medical-assistant-airmen-02-2027/",
-          "first_seen": "2026-09-19T18:57:04.229496+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "44933dcff2e11c94",
+      "last_page_hash": "702e6ffca9327f20",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1096,
-  "total_alerts": 369,
-  "last_new_job_ts": "2026-12-05T01:07:13.031516+00:00",
+  "total_checks": 1097,
+  "total_alerts": 370,
+  "last_new_job_ts": "2026-12-05T08:57:33.737531+00:00",
   "last_heartbeat_key": "2026-12-02-21"
 }
