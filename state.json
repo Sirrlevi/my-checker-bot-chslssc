@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "abeb3ee5cd41db79",
+      "last_page_hash": "3c6da16023ae5147",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7572,6 +7572,18 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "5640bfa51ffb3b82": {
+          "title": "Bihar Vidhan Sabha Junior Secretariat Assistant JSA Online Form 2026 – Last Date Today",
+          "url": "https://www.sarkariexam.com/bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026/",
+          "first_seen": "2026-12-06T13:19:16.745457+00:00",
+          "eligibility": "unknown"
+        },
+        "339d512dbdad1b06": {
+          "title": "Bihar Vidhan Sabha Office Attendant Online Form 2026 – Last Date Today",
+          "url": "https://www.sarkariexam.com/bihar-vidhan-sabha-office-attendant-2026/",
+          "first_seen": "2026-12-06T13:19:16.745437+00:00",
+          "eligibility": "eligible"
+        },
         "a9c3b54d3b2cb511": {
           "title": "Bihar STET Answer Key Date 2026",
           "url": "https://www.sarkariexam.com/bihar-stet-2026/",
@@ -11159,28 +11171,16 @@
           "url": "https://www.sarkariexam.com/itbp-head-constable-motor-mechanic-2026/",
           "first_seen": "2026-09-21T13:58:35.185055+00:00",
           "eligibility": "unknown"
-        },
-        "02a9ebc2936df4a3": {
-          "title": "SBI Junior Associates Clerk Admit Card 2026",
-          "url": "https://www.sarkariexam.com/sbi-junior-associates-clerk-2026/",
-          "first_seen": "2026-09-21T13:58:35.185021+00:00",
-          "eligibility": "unknown"
-        },
-        "d3b6822eda55ef07": {
-          "title": "RRB ALP CEN 01/2026 Exam Date 2026",
-          "url": "https://www.sarkariexam.com/rrb-alp-cen-01-2026/",
-          "first_seen": "2026-09-21T13:58:35.185004+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "67efa7402fa515e6",
+      "last_page_hash": "f73de652a74dff44",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1100,
-  "total_alerts": 371,
-  "last_new_job_ts": "2026-12-05T17:40:53.418614+00:00",
+  "total_checks": 1101,
+  "total_alerts": 372,
+  "last_new_job_ts": "2026-12-06T13:19:17.368312+00:00",
   "last_heartbeat_key": "2026-12-06-9"
 }
