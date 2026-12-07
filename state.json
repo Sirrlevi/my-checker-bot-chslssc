@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "c5609545ab1423be",
+      "last_page_hash": "2042c43a97456891",
       "baseline_done": true
     },
     "ibps_home": {
@@ -355,7 +355,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "0eaf1ca6190636f5",
+      "last_page_hash": "9b4674e0fdb21760",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -11179,7 +11179,7 @@
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1102,
+  "total_checks": 1103,
   "total_alerts": 372,
   "last_new_job_ts": "2026-12-06T13:19:17.368312+00:00",
   "last_heartbeat_key": "2026-12-06-9"
