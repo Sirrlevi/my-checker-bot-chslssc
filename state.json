@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "2042c43a97456891",
+      "last_page_hash": "1a637b88f250392c",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7572,6 +7572,18 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "bf7092a2d81c6fd2": {
+          "title": "BSF Constable Tradesman Answer Key 2026",
+          "url": "https://www.sarkariexam.com/bsf-constable-tradesman-2025/",
+          "first_seen": "2026-12-07T12:09:09.074082+00:00",
+          "eligibility": "eligible"
+        },
+        "755a35c3e0fcec0b": {
+          "title": "Indian Coast Guard AC 01/2028 Batch Online Form",
+          "url": "https://www.sarkariexam.com/indian-coast-guard-ac-01-2028-batch/",
+          "first_seen": "2026-12-07T12:09:09.074035+00:00",
+          "eligibility": "unknown"
+        },
         "5640bfa51ffb3b82": {
           "title": "Bihar Vidhan Sabha Junior Secretariat Assistant JSA Online Form 2026 – Last Date Today",
           "url": "https://www.sarkariexam.com/bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026/",
@@ -11159,28 +11171,16 @@
           "url": "https://www.sarkariexam.com/mecl-non-executive-2026/",
           "first_seen": "2026-09-21T13:58:35.185068+00:00",
           "eligibility": "unknown"
-        },
-        "79ab43680f7f4508": {
-          "title": "NTPC Assistant Officer Online Form 2026",
-          "url": "https://www.sarkariexam.com/ntpc-assistant-officer-2026/",
-          "first_seen": "2026-09-21T13:58:35.185060+00:00",
-          "eligibility": "unknown"
-        },
-        "4f831ed10c5bbc38": {
-          "title": "ITBP Head Constable (Motor Mechanic) Online Form 2026",
-          "url": "https://www.sarkariexam.com/itbp-head-constable-motor-mechanic-2026/",
-          "first_seen": "2026-09-21T13:58:35.185055+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "04aafa49dda19ec4",
+      "last_page_hash": "542f1f45b26f97e6",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1103,
-  "total_alerts": 372,
-  "last_new_job_ts": "2026-12-06T13:19:17.368312+00:00",
-  "last_heartbeat_key": "2026-12-06-9"
+  "total_checks": 1104,
+  "total_alerts": 373,
+  "last_new_job_ts": "2026-12-07T12:09:09.700891+00:00",
+  "last_heartbeat_key": "2026-12-07-17"
 }
