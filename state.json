@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "51ee22cb5ee06df4",
+      "last_page_hash": "4d9e91b5188bad77",
       "baseline_done": true
     },
     "ibps_home": {
@@ -353,9 +353,39 @@
           "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
           "first_seen": "2026-12-04T09:45:38.649231+00:00",
           "eligibility": "unknown"
+        },
+        "99c7229e8ccbe863": {
+          "title": "Result Status of Online Main Examination for CRP-SPL-XVI",
+          "url": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
+          "first_seen": "2026-12-08T12:31:04.255118+00:00",
+          "eligibility": "unknown"
+        },
+        "81fa6af88abe68c8": {
+          "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+          "url": "https://ibpsreg.ibps.in/rcfvpjul26/",
+          "first_seen": "2026-12-08T12:31:04.255143+00:00",
+          "eligibility": "unknown"
+        },
+        "e85a0407c986df44": {
+          "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+          "url": "https://ibpsreg.ibps.in/ippbcsenov26/",
+          "first_seen": "2026-12-08T12:31:04.255155+00:00",
+          "eligibility": "unknown"
+        },
+        "aafd226fe97b552d": {
+          "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+          "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+          "first_seen": "2026-12-08T12:31:04.255163+00:00",
+          "eligibility": "unknown"
+        },
+        "23876554b359baa2": {
+          "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+          "url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+          "first_seen": "2026-12-08T12:31:04.255169+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "9b4674e0fdb21760",
+      "last_page_hash": "bcc3a1bbab459f1a",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -7572,6 +7602,42 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "83890b837dac5012": {
+          "title": "UPSSSC Inter Level Correction / Edit Form 2026 – Last Date",
+          "url": "https://www.sarkariexam.com/upsssc-inter-level-2026/",
+          "first_seen": "2026-12-08T12:31:04.730257+00:00",
+          "eligibility": "unknown"
+        },
+        "bca0360117590577": {
+          "title": "BHEL Artisan Various Trade Admit Card 2026",
+          "url": "https://www.sarkariexam.com/bhel-artisan-various-trade-2026/",
+          "first_seen": "2026-12-08T12:31:04.730234+00:00",
+          "eligibility": "unknown"
+        },
+        "ad5a53959cdf112f": {
+          "title": "SAV Bihar Class 6 Mains Admit Card 2027-28",
+          "url": "https://www.sarkariexam.com/sav-bihar-class-6-admission-2027-28/",
+          "first_seen": "2026-12-08T12:31:04.730215+00:00",
+          "eligibility": "unknown"
+        },
+        "f74275e0bd26110b": {
+          "title": "NTA UGC NET JRF December Admit Card 2026",
+          "url": "https://www.sarkariexam.com/nta-ugc-net-jrf-december-2026/",
+          "first_seen": "2026-12-08T12:31:04.730207+00:00",
+          "eligibility": "unknown"
+        },
+        "136d2daa74256d3b": {
+          "title": "Railway RRB Paramedical CEN 05/2026 Answer Key 2026",
+          "url": "https://www.sarkariexam.com/railway-rrb-paramedical-2026/",
+          "first_seen": "2026-12-08T12:31:04.730162+00:00",
+          "eligibility": "unknown"
+        },
+        "ab5b9c3b221d3e42": {
+          "title": "SKAU Kurukshetra Non Teaching Post Result 2026",
+          "url": "https://www.sarkariexam.com/skau-kurukshetra-non-teaching-post-2026/",
+          "first_seen": "2026-12-08T12:31:04.730147+00:00",
+          "eligibility": "unknown"
+        },
         "bf7092a2d81c6fd2": {
           "title": "BSF Constable Tradesman Answer Key 2026",
           "url": "https://www.sarkariexam.com/bsf-constable-tradesman-2025/",
@@ -11135,52 +11201,16 @@
           "url": "https://www.sarkariexam.com/indian-army-tgc-145-2026/",
           "first_seen": "2026-09-22T15:37:57.327192+00:00",
           "eligibility": "unknown"
-        },
-        "0c15938a814d750f": {
-          "title": "SSC JHT Tier-I Answer Key 2026",
-          "url": "https://www.sarkariexam.com/ssc-jht-2026/",
-          "first_seen": "2026-09-22T11:30:34.606056+00:00",
-          "eligibility": "unknown"
-        },
-        "189e973e1e1d29cb": {
-          "title": "IBPS RRB XV 15th Scale-I, II, III Online Form 2026 (13706 Posts) – Extend",
-          "url": "https://www.sarkariexam.com/ibps-rrb-15th-2026/",
-          "first_seen": "2026-09-22T11:30:34.606020+00:00",
-          "eligibility": "unknown"
-        },
-        "a98f58332e65135c": {
-          "title": "NTPC NSPCL Various Post Online Form 2026 – Last Date",
-          "url": "https://www.sarkariexam.com/ntpc-nspcl-various-post-2026/",
-          "first_seen": "2026-09-22T11:30:34.606014+00:00",
-          "eligibility": "unknown"
-        },
-        "89b704b35994b86b": {
-          "title": "RRB NTPC 10+2 UG Level 07/2026 Online Form 2026",
-          "url": "https://www.sarkariexam.com/rrb-ntpc-102-ug-level-07-2026/",
-          "first_seen": "2026-09-22T11:30:34.605997+00:00",
-          "eligibility": "eligible"
-        },
-        "1456f967fbb6b718": {
-          "title": "MPESB Krashi Vistar Adhikari Answer Key 2026",
-          "url": "https://www.sarkariexam.com/mpesb-krashi-vistar-adhikari-2026/",
-          "first_seen": "2026-09-21T13:58:35.185088+00:00",
-          "eligibility": "unknown"
-        },
-        "1cd7dd69e44ab0a0": {
-          "title": "MECL Non Executive Online Form 2026",
-          "url": "https://www.sarkariexam.com/mecl-non-executive-2026/",
-          "first_seen": "2026-09-21T13:58:35.185068+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "542f1f45b26f97e6",
+      "last_page_hash": "a19eb117545c283e",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1105,
-  "total_alerts": 373,
-  "last_new_job_ts": "2026-12-07T12:09:09.700891+00:00",
+  "total_checks": 1106,
+  "total_alerts": 375,
+  "last_new_job_ts": "2026-12-08T12:31:07.817743+00:00",
   "last_heartbeat_key": "2026-12-07-17"
 }
