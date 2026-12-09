@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "5a9ffc9155760025",
+      "last_page_hash": "d31a8205fe3bf234",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7602,6 +7602,24 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "0b1f0ad7666a1ee1": {
+          "title": "BSF Group B, C Various Post 2024 Final Result 2026",
+          "url": "https://www.sarkariexam.com/bsf-group-b-c-various-post-result-2025/",
+          "first_seen": "2026-12-09T07:58:31.606479+00:00",
+          "eligibility": "unknown"
+        },
+        "9fe8f43ceaff168c": {
+          "title": "Rajasthan RSSB Forester Result 2026",
+          "url": "https://www.sarkariexam.com/rssb-forester-2026/",
+          "first_seen": "2026-12-09T07:58:31.606475+00:00",
+          "eligibility": "unknown"
+        },
+        "0fab2e61cbe01e2c": {
+          "title": "RSSB Jamadar Grade-II Result 2026",
+          "url": "https://www.sarkariexam.com/rssb-jamadar-grade-ii-2025/",
+          "first_seen": "2026-12-09T07:58:31.606459+00:00",
+          "eligibility": "unknown"
+        },
         "b07eec948dc86316": {
           "title": "Supreme Court SPA Answer Key 2026",
           "url": "https://www.sarkariexam.com/supreme-court-spa-2026/",
@@ -11183,34 +11201,16 @@
           "url": "https://www.sarkariexam.com/upsssc-forest-guard-wild-life-guard-2026/",
           "first_seen": "2026-09-23T14:23:12.697521+00:00",
           "eligibility": "unknown"
-        },
-        "4c99fe1c3254954c": {
-          "title": "India Post Office GDS Correction Form 2026",
-          "url": "https://www.sarkariexam.com/india-post-office-gds-2026/",
-          "first_seen": "2026-09-23T09:33:49.890858+00:00",
-          "eligibility": "eligible"
-        },
-        "4a7b8cac8b445f32": {
-          "title": "UPSSSC Excise Constable Answer Key 2026",
-          "url": "https://www.sarkariexam.com/upsssc-excise-constable-2026/",
-          "first_seen": "2026-09-22T15:37:57.327219+00:00",
-          "eligibility": "unknown"
-        },
-        "fdf361aed4f1918c": {
-          "title": "UPSSSC Pharmacist Ayurvedic Answer Key 2026",
-          "url": "https://www.sarkariexam.com/upsssc-pharmacist-ayurvedic-2024/",
-          "first_seen": "2026-09-22T15:37:57.327215+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "81418f32ea4caa11",
+      "last_page_hash": "1538958806dfb483",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1107,
-  "total_alerts": 377,
-  "last_new_job_ts": "2026-12-08T23:44:38.975842+00:00",
-  "last_heartbeat_key": "2026-12-07-17"
+  "total_checks": 1108,
+  "total_alerts": 378,
+  "last_new_job_ts": "2026-12-09T07:58:32.176695+00:00",
+  "last_heartbeat_key": "2026-12-09-13"
 }
