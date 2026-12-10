@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "6d61b432d6f5ec40",
+      "last_page_hash": "52917b07810ea8a0",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7602,6 +7602,18 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "6330c2cc4e238548": {
+          "title": "CLAT 2027 Answer Key",
+          "url": "https://www.sarkariexam.com/clat-admission-2026/",
+          "first_seen": "2026-12-10T11:13:05.607563+00:00",
+          "eligibility": "unknown"
+        },
+        "079e5e7f7bca56c9": {
+          "title": "Bihar BSEB DElEd Online Form 2027 – Last Date",
+          "url": "https://www.sarkariexam.com/bihar-bseb-deled-2027/",
+          "first_seen": "2026-12-10T11:13:05.607520+00:00",
+          "eligibility": "unknown"
+        },
         "dbcbf20112ef5e62": {
           "title": "Supreme Court SCI Junior Court Assistant Answer Key 2026",
           "url": "https://www.sarkariexam.com/supreme-court-sci-junior-court-assistant-2026/",
@@ -11189,28 +11201,16 @@
           "url": "https://www.sarkariexam.com/neet-pg-2026/",
           "first_seen": "2026-09-24T12:55:46.716446+00:00",
           "eligibility": "unknown"
-        },
-        "e4da988553f4a674": {
-          "title": "NTA UGC NET June Certificate 2026",
-          "url": "https://www.sarkariexam.com/nta-ugc-net-june-2026/",
-          "first_seen": "2026-09-24T12:55:46.716440+00:00",
-          "eligibility": "unknown"
-        },
-        "94800d1613e4b6b4": {
-          "title": "RRB NTPC UG Level Form (1688 Posts)",
-          "url": "https://www.sarkariexam.com/rrb-ntpc-102-ug-level-07-2026/",
-          "first_seen": "2026-09-24T12:55:46.716417+00:00",
-          "eligibility": "eligible"
         }
       },
-      "last_page_hash": "781b51e226932766",
+      "last_page_hash": "0cf875e04851c04d",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1109,
-  "total_alerts": 379,
-  "last_new_job_ts": "2026-12-09T23:02:28.211833+00:00",
+  "total_checks": 1110,
+  "total_alerts": 380,
+  "last_new_job_ts": "2026-12-10T11:13:06.716743+00:00",
   "last_heartbeat_key": "2026-12-09-13"
 }
