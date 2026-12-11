@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "52917b07810ea8a0",
+      "last_page_hash": "e04cfea9d2b7b1d8",
       "baseline_done": true
     },
     "ibps_home": {
@@ -385,7 +385,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "61eafdc029b3de83",
+      "last_page_hash": "5ea60d6f0202af89",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -7602,6 +7602,12 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "71abc50d951ead8b": {
+          "title": "Bihar BSEB DElEd Online Form 2027 – Extend",
+          "url": "https://www.sarkariexam.com/bihar-bseb-deled-2027/",
+          "first_seen": "2026-12-11T04:24:39.344853+00:00",
+          "eligibility": "unknown"
+        },
         "6330c2cc4e238548": {
           "title": "CLAT 2027 Answer Key",
           "url": "https://www.sarkariexam.com/clat-admission-2026/",
@@ -11195,22 +11201,16 @@
           "url": "https://www.sarkariexam.com/bank-of-baroda-lbo-2026/",
           "first_seen": "2026-09-24T12:55:46.716479+00:00",
           "eligibility": "unknown"
-        },
-        "c965b3b4afdc2e04": {
-          "title": "NEET PG Result 2026",
-          "url": "https://www.sarkariexam.com/neet-pg-2026/",
-          "first_seen": "2026-09-24T12:55:46.716446+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "0cf875e04851c04d",
+      "last_page_hash": "3bcd1b5eee59441b",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1110,
-  "total_alerts": 380,
-  "last_new_job_ts": "2026-12-10T11:13:06.716743+00:00",
-  "last_heartbeat_key": "2026-12-09-13"
+  "total_checks": 1111,
+  "total_alerts": 381,
+  "last_new_job_ts": "2026-12-11T04:24:39.888204+00:00",
+  "last_heartbeat_key": "2026-12-11-9"
 }
