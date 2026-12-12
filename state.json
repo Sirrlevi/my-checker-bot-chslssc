@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "4eee7ceef6137ea6",
+      "last_page_hash": "58cf82dd851b07ff",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7608,6 +7608,30 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "b19c00ade0f4a148": {
+          "title": "MPESB Primary & Middle School Teacher Admit Card 2026",
+          "url": "https://www.sarkariexam.com/mpesb-primary-middle-school-teacher-2026/",
+          "first_seen": "2026-12-12T10:59:46.991538+00:00",
+          "eligibility": "unknown"
+        },
+        "8e829d6f7b2b7947": {
+          "title": "UPESSC PGT Teacher Admit Card 2026",
+          "url": "https://www.sarkariexam.com/upessc-pgt-teacher-2026/",
+          "first_seen": "2026-12-12T10:59:46.991535+00:00",
+          "eligibility": "unknown"
+        },
+        "a74e91c646a7b143": {
+          "title": "UPESSC UP TGT Exam City Details 2026",
+          "url": "https://www.sarkariexam.com/upessc-up-tgt-2026/",
+          "first_seen": "2026-12-12T10:59:46.991531+00:00",
+          "eligibility": "unknown"
+        },
+        "76ce4eb347919ef0": {
+          "title": "RRB NTPC 10+2 UG Level 07/2026 Application Status 2026",
+          "url": "https://www.sarkariexam.com/rrb-ntpc-102-ug-level-07-2026/",
+          "first_seen": "2026-12-12T10:59:46.991519+00:00",
+          "eligibility": "eligible"
+        },
         "8ff92efb70c211bf": {
           "title": "Railway RRC NR Apprentice Online Form 2026 (4651 Posts) – Last Date",
           "url": "https://www.sarkariexam.com/railway-rrc-nr-apprentice-2026/",
@@ -11183,40 +11207,16 @@
           "url": "https://www.sarkariexam.com/rbi-assistant-2026/",
           "first_seen": "2026-09-25T12:13:42.136056+00:00",
           "eligibility": "unknown"
-        },
-        "7c201114161c9410": {
-          "title": "BHU Non Teaching Various Post Online Form 2026 – Extend",
-          "url": "https://www.sarkariexam.com/bhu-non-teaching-various-post-2026/",
-          "first_seen": "2026-09-25T06:42:26.839382+00:00",
-          "eligibility": "unknown"
-        },
-        "5d8f54e6af871f7f": {
-          "title": "Bank of Baroda SO Online Form 2026 (1100 Posts) – Extend",
-          "url": "https://www.sarkariexam.com/bank-of-baroda-so-2026/",
-          "first_seen": "2026-09-25T06:42:26.839377+00:00",
-          "eligibility": "unknown"
-        },
-        "e8e252d7c0d99c80": {
-          "title": "MPESB Subedar Steno, ASI Online Form 2026 – Start",
-          "url": "https://www.sarkariexam.com/mpesb-subedar-steno-asi-2026/",
-          "first_seen": "2026-09-25T06:42:26.839373+00:00",
-          "eligibility": "eligible"
-        },
-        "9e731d11db086d56": {
-          "title": "SBI SCO Wealth & Other Post Online Form 2026 – Last Date",
-          "url": "https://www.sarkariexam.com/sbi-sco-wealth-other-post-2026/",
-          "first_seen": "2026-09-25T06:42:26.839367+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "91e9d4c4148afcbc",
+      "last_page_hash": "39174495f7c595eb",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1112,
-  "total_alerts": 383,
-  "last_new_job_ts": "2026-12-11T21:08:07.962383+00:00",
+  "total_checks": 1113,
+  "total_alerts": 384,
+  "last_new_job_ts": "2026-12-12T10:59:48.120782+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
