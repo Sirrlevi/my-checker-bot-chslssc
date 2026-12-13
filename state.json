@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "58cf82dd851b07ff",
+      "last_page_hash": "5bfe106307cb297c",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7608,6 +7608,12 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "b72107acf9ea7f26": {
+          "title": "UPESSC UP TGT Exam City Details 2026 Out",
+          "url": "https://www.sarkariexam.com/upessc-up-tgt-2026/",
+          "first_seen": "2026-12-13T02:34:51.460254+00:00",
+          "eligibility": "unknown"
+        },
         "b19c00ade0f4a148": {
           "title": "MPESB Primary & Middle School Teacher Admit Card 2026",
           "url": "https://www.sarkariexam.com/mpesb-primary-middle-school-teacher-2026/",
@@ -11201,22 +11207,16 @@
           "url": "https://www.sarkariexam.com/upsssc-pet-2026/",
           "first_seen": "2026-09-25T12:13:42.136108+00:00",
           "eligibility": "unknown"
-        },
-        "66442be622d6157a": {
-          "title": "RBI Assistant Mains Result 2026",
-          "url": "https://www.sarkariexam.com/rbi-assistant-2026/",
-          "first_seen": "2026-09-25T12:13:42.136056+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "39174495f7c595eb",
+      "last_page_hash": "65769e955e9464e1",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1113,
-  "total_alerts": 384,
-  "last_new_job_ts": "2026-12-12T10:59:48.120782+00:00",
+  "total_checks": 1114,
+  "total_alerts": 385,
+  "last_new_job_ts": "2026-12-13T02:34:52.643496+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
