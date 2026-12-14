@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "5fc868bc8f0fa63f",
+      "last_page_hash": "0d34c96cb5aa2983",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7134,6 +7134,18 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "57002c81d716af2c": {
+          "title": "CWC Assistant Manager & Junior Executive Admit Card 2026",
+          "url": "https://www.sarkariexam.com/cwc-assistant-manager-junior-executive-2026/",
+          "first_seen": "2026-12-14T06:42:01.686842+00:00",
+          "eligibility": "unknown"
+        },
+        "a3ddee1037b764b6": {
+          "title": "Allahabad High Court RO, ARO & CA Answer Key 2026",
+          "url": "https://www.sarkariexam.com/allahabad-high-court-ro-aro-ca-2026/",
+          "first_seen": "2026-12-14T06:42:01.686786+00:00",
+          "eligibility": "unknown"
+        },
         "28a36a7e50f35771": {
           "title": "ECIL Graduates / Diploma Apprentices Online Form 2026 Last Date Today",
           "url": "https://www.sarkariexam.com/ecil-graduates-diploma-apprentices-2026/",
@@ -10721,28 +10733,16 @@
           "url": "https://www.sarkariexam.com/isro-assistant-udc-jpa-stenographer-2026/",
           "first_seen": "2026-09-25T12:13:42.136180+00:00",
           "eligibility": "eligible"
-        },
-        "8bddcafb78da474a": {
-          "title": "Bihar BTSC Fishery Extension Officer Online Form 2026",
-          "url": "https://www.sarkariexam.com/bihar-btsc-fishery-extension-officer-2026/",
-          "first_seen": "2026-09-25T12:13:42.136163+00:00",
-          "eligibility": "unknown"
-        },
-        "15fd5e9ea4a8164b": {
-          "title": "Bihar BTSC Touring Veterinary Officer Online Form 2026",
-          "url": "https://www.sarkariexam.com/bihar-btsc-touring-veterinary-officer-2026/",
-          "first_seen": "2026-09-25T12:13:42.136157+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "a4f9ae5f8430a299",
+      "last_page_hash": "9c0312152b11e2b0",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1115,
-  "total_alerts": 387,
-  "last_new_job_ts": "2026-12-13T16:35:16.013691+00:00",
+  "total_checks": 1116,
+  "total_alerts": 388,
+  "last_new_job_ts": "2026-12-14T06:42:02.705804+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
