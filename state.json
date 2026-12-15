@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "0d34c96cb5aa2983",
+      "last_page_hash": "cb15d1f87a6e5a8e",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7044,48 +7044,6 @@
           "first_seen": "2026-08-17T04:37:55.605081+00:00",
           "eligibility": "unknown"
         },
-        "f75393050624aa79": {
-          "title": "ICAR Recruitment 2026 for Young Professionals – I/II, SRF, Field Assistant and Other Vacancies",
-          "url": "https://www.sarkarijobs.com/icar-recruitment/",
-          "first_seen": "2026-08-16T11:32:20.223430+00:00",
-          "eligibility": "unknown"
-        },
-        "6b32624686b71087": {
-          "title": "Rajasthan Safai Karmachari Recruitment 2026 Drive: 24,752 Vacancies Announced Across 183 Urban Local Bodies",
-          "url": "https://www.sarkarijobs.com/rajasthan-safai-karmachari-recruitment-2026-24752-contractual-vacancies-apply-online-by-september-28/",
-          "first_seen": "2026-08-16T11:32:20.223409+00:00",
-          "eligibility": "unknown"
-        },
-        "e9528757c8da4347": {
-          "title": "BPSSC Recruitment 2026 for 250+ Range Officers, Sub-Inspectors / SI, Company Commander / Gulm Senapati and Other Posts",
-          "url": "https://www.sarkarijobs.com/bpssc-recruitment/",
-          "first_seen": "2026-08-16T04:58:41.967254+00:00",
-          "eligibility": "unknown"
-        },
-        "edd5dbe4c397206a": {
-          "title": "Income Tax Pune 2026 Sports Quota Recruitment Drive Announced: 85 Stenographer, Tax Assistant and MTS Vacancies",
-          "url": "https://www.sarkarijobs.com/income-tax-pune-2026-sports-quota-recruitment-drive-announced-85-stenographer-tax-assistant-and-mts-vacancies/",
-          "first_seen": "2026-08-15T20:44:29.218428+00:00",
-          "eligibility": "eligible"
-        },
-        "14cfc66061d03675": {
-          "title": "CCI Recruitment 2026 Official Notification Released: 15 Engineer, Officer and Analyst Vacancies Now Available",
-          "url": "https://www.sarkarijobs.com/cci-recruitment-2026-official-notification-released-15-engineer-officer-and-analyst-vacancies-now-available/",
-          "first_seen": "2026-08-15T20:44:29.218421+00:00",
-          "eligibility": "unknown"
-        },
-        "b52466b6fdf922fb": {
-          "title": "ISRO LPSC Recruitment 2026: Applications Invited for 19 Technical Assistant, Technician, Draughtsman and Fireman Vacancies",
-          "url": "https://www.sarkarijobs.com/isro-lpsc-recruitment-2026-applications-invited-for-19-technical-assistant-technician-draughtsman-and-fireman-vacancies/",
-          "first_seen": "2026-08-15T20:44:29.218414+00:00",
-          "eligibility": "eligible"
-        },
-        "bba237937acd15f3": {
-          "title": "IOCL Executive Recruitment 2026 Notification Issued for Graduate Engineer, Officer and Diploma Engineer Posts, Apply Online by September 3",
-          "url": "https://www.sarkarijobs.com/iocl-executive-recruitment-2026-notification-issued-for-graduate-engineer-officer-and-diploma-engineer-posts-apply-online-by-september-3/",
-          "first_seen": "2026-08-15T20:44:29.218394+00:00",
-          "eligibility": "unknown"
-        },
         "9c46374073720960": {
           "title": "Railway Recruitment",
           "url": "https://railway.sarkarijobs.com/",
@@ -7127,13 +7085,331 @@
           "url": "https://www.sarkarijobs.com/careerguide/how-to-check-sarkari-results/",
           "first_seen": "2026-12-13T16:35:13.219248+00:00",
           "eligibility": "unknown"
+        },
+        "f257b1f4c7073f15": {
+          "title": "Sarkari Result",
+          "url": "https://sarkariresult.sarkarijobs.com/",
+          "first_seen": "2026-12-15T02:51:09.845013+00:00",
+          "eligibility": "unknown"
+        },
+        "5ffdf775415b34f0": {
+          "title": "DRDO ARDE ITI Apprentice Recruitment 2027 for 67 COPA, Fitter, Machinist, Turner and Other Trade Vacancies in Pune",
+          "url": "https://www.sarkarijobs.com/drdo-arde-iti-apprentice-recruitment-2026/",
+          "first_seen": "2026-12-15T02:51:09.845029+00:00",
+          "eligibility": "unknown"
+        },
+        "ede7125fb1041378": {
+          "title": "IIIT Kota Recruitment 2027 for 55 Professor, Registrar, Junior Assistant, Technician and Other Faculty and Non-Faculty Posts",
+          "url": "https://www.sarkarijobs.com/iiit-kota-faculty-non-faculty-recruitment-2026/",
+          "first_seen": "2026-12-15T02:51:09.845033+00:00",
+          "eligibility": "unknown"
+        },
+        "bf77993c12472888": {
+          "title": "CSIR-CBRI Recruitment 2027 for 49 Technician (1) Posts in Roorkee, Apply Online from 15 December",
+          "url": "https://www.sarkarijobs.com/csir-cbri-technician-recruitment-2026/",
+          "first_seen": "2026-12-15T02:51:09.845036+00:00",
+          "eligibility": "unknown"
+        },
+        "02a9f3b192a76190": {
+          "title": "NLC India Recruitment 2026 for 56 Nurses, Nursing Assistants, Technicians and Other Posts in Neyveli, Register by 4 January 2027",
+          "url": "https://www.sarkarijobs.com/nlc-india-nurse-paramedics-recruitment-2026/",
+          "first_seen": "2026-12-15T02:51:09.845039+00:00",
+          "eligibility": "unknown"
+        },
+        "a5e5de2ae23d14b5": {
+          "title": "DRDO CHESS Recruitment 2027 for 25 Graduate and Technician Apprentices in Hyderabad, Apply by Speed Post",
+          "url": "https://www.sarkarijobs.com/drdo-chess-graduate-technician-apprentices-2026/",
+          "first_seen": "2026-12-15T02:51:09.845043+00:00",
+          "eligibility": "unknown"
+        },
+        "5c089e18331f038c": {
+          "title": "NHAI Recruitment 2027 for Assistant Managers (Administration) Posts via UPSC Pratibha Setu, Apply by 11 January",
+          "url": "https://www.sarkarijobs.com/nhai-assistant-manager-administration-recruitment-2026/",
+          "first_seen": "2026-12-15T02:51:09.845046+00:00",
+          "eligibility": "unknown"
+        },
+        "3d05196d0b535d4b": {
+          "title": "DRDO ARDE Recruitment 2027 for 38 Graduate and Diploma Apprentices in Pune, Apply via NATS by 1 January 2027",
+          "url": "https://www.sarkarijobs.com/drdo-arde-graduate-diploma-apprentices-2026/",
+          "first_seen": "2026-12-15T02:51:09.845049+00:00",
+          "eligibility": "unknown"
+        },
+        "b19fc821739588e6": {
+          "title": "NIELIT Delhi Recruitment 2027 for 45 Network Engineer, Programmer, System Analyst and Team Leader Positions at CRIS",
+          "url": "https://www.sarkarijobs.com/nielit-delhi-cris-it-resource-persons-recruitment-2026/",
+          "first_seen": "2026-12-15T02:51:09.845052+00:00",
+          "eligibility": "unknown"
+        },
+        "b7c5f0da40681688": {
+          "title": "TDSAT Recruitment 2027 for 13 Registrar, Director, Accounts Officer, Stenographer and Other Posts in New Delhi",
+          "url": "https://www.sarkarijobs.com/tdsat-registrar-director-stenographer-recruitment-2027/",
+          "first_seen": "2026-12-15T02:51:09.845054+00:00",
+          "eligibility": "eligible"
+        },
+        "9d343011d1570a7c": {
+          "title": "AIIMS Awantipora Recruitment 2026 – 31 Senior Resident and Senior Demonstrator Posts, Apply Online by 25 December",
+          "url": "https://www.sarkarijobs.com/aiims-awantipora-senior-resident-demonstrator-recruitment-december-2026/",
+          "first_seen": "2026-12-15T02:51:09.845059+00:00",
+          "eligibility": "unknown"
+        },
+        "f5bbef4944fd1556": {
+          "title": "Indian Air Force AFCAT 01/2027 Recruitment Extended: Apply Online for Commissioned Officer Posts by December 18, 2026",
+          "url": "https://www.sarkarijobs.com/indian-air-force-afcat-01-2027-recruitment-extended-apply-online-for-commissioned-officer-posts-by-december-18-2026/",
+          "first_seen": "2026-12-15T02:51:09.845062+00:00",
+          "eligibility": "unknown"
+        },
+        "bd6b0d0c7336afdf": {
+          "title": "MIDHANI Recruitment 2026 – 17 Manager, Operative Trainee, Forge Press Operator, Crane Operator and Other Posts, Apply by 8 January 2027",
+          "url": "https://www.sarkarijobs.com/midhani-special-recruitment-drive-2026/",
+          "first_seen": "2026-12-15T02:51:09.845067+00:00",
+          "eligibility": "unknown"
+        },
+        "8b29f6d6d44ff579": {
+          "title": "BEL Senior Assistant Engineer Recruitment 2026 – 7 Vacancies for Ex-Servicemen, Apply by 29 December",
+          "url": "https://www.sarkarijobs.com/bel-senior-assistant-engineer-ex-servicemen-december-2026/",
+          "first_seen": "2026-12-15T02:51:09.845070+00:00",
+          "eligibility": "unknown"
+        },
+        "3df3d620659ea3e2": {
+          "title": "BARC Scientific Officer Recruitment 2027 through OCES and DGFS, Applications Open 15 December",
+          "url": "https://www.sarkarijobs.com/barc-scientific-officer-recruitment-2027-oces-dgfs/",
+          "first_seen": "2026-12-15T02:51:09.845073+00:00",
+          "eligibility": "unknown"
+        },
+        "49a6f7d572d3f76b": {
+          "title": "UKSSSC Recruitment 2027: 1,694 Constable, Fireman, Jail Warder and Other Vacancies, Last Date 26 December",
+          "url": "https://www.sarkarijobs.com/uksssc-recruitment-2027-1694-vacancies/",
+          "first_seen": "2026-12-15T02:51:09.845076+00:00",
+          "eligibility": "eligible"
+        },
+        "01fcb1c4b4d44a4e": {
+          "title": "DHFWS Rampurhat Recruitment 2027 Announced for 24 AYUSH Doctor, Multipurpose Staff and Yoga Professional Posts",
+          "url": "https://www.sarkarijobs.com/dhfws-rampurhat-recruitment-2027-24-vacancies/",
+          "first_seen": "2026-12-15T02:51:09.845078+00:00",
+          "eligibility": "unknown"
+        },
+        "16c1b5c9057d2883": {
+          "title": "AIIMS Bibinagar Recruitment 2027 for 63 Senior Resident (Non-Academic) Posts",
+          "url": "https://www.sarkarijobs.com/aiims-bibinagar-recruitment-2027-senior-resident-non-academic/",
+          "first_seen": "2026-12-15T02:51:09.845081+00:00",
+          "eligibility": "unknown"
+        },
+        "821eb4d32deb2817": {
+          "title": "IBPS SO Mains Result 2026 Released for CRP SPL-XVI, Check Result Status Online",
+          "url": "https://www.sarkarijobs.com/news/ibps-so-mains-result-2026-crp-spl-xvi/",
+          "first_seen": "2026-12-15T02:51:09.845083+00:00",
+          "eligibility": "unknown"
+        },
+        "5ac7d2074887f53f": {
+          "title": "Rewari District Court releases Stenographer Grade-III result 2026, selects 18 and waitlists 138",
+          "url": "https://www.sarkarijobs.com/news/rewari-district-court-releases-stenographer-grade-iii-result-2026-selects-18-and-waitlists-138/",
+          "first_seen": "2026-12-15T02:51:09.845086+00:00",
+          "eligibility": "eligible"
+        },
+        "ce4aa2dc738695b6": {
+          "title": "Goa GSSC releases provisional CBT-II eligibility lists for clerk, junior assistant and other administrative posts",
+          "url": "https://www.sarkarijobs.com/news/goa-gssc-cbt-ii-provisional-eligibility-lists-december-2026/",
+          "first_seen": "2026-12-15T02:51:09.845088+00:00",
+          "eligibility": "unknown"
+        },
+        "054ad34a9249a93e": {
+          "title": "CSIR-IICB releases Multi-Tasking Staff result 2026, names eight candidates in provisional select list",
+          "url": "https://www.sarkarijobs.com/news/csir-iicb-releases-multi-tasking-staff-result-2026-names-eight-candidates-in-provisional-select-list/",
+          "first_seen": "2026-12-15T02:51:09.845091+00:00",
+          "eligibility": "unknown"
+        },
+        "da41c938cdcbc8b7": {
+          "title": "UPSSSC releases Computer Operator eligibility result 2026, shortlists 486 for mains against 12 vacancies",
+          "url": "https://www.sarkarijobs.com/news/upsssc-releases-computer-operator-eligibility-result-2026-shortlists-486-for-mains-against-12-vacancies/",
+          "first_seen": "2026-12-15T02:51:09.845093+00:00",
+          "eligibility": "unknown"
+        },
+        "d718df673066f4e3": {
+          "title": "UPSSSC releases Junior Analyst (Food) final result 2026, selects 414 for 417 vacancies",
+          "url": "https://www.sarkarijobs.com/news/upsssc-releases-junior-analyst-food-final-result-2026-selects-414-for-417-vacancies/",
+          "first_seen": "2026-12-15T02:51:09.845096+00:00",
+          "eligibility": "unknown"
+        },
+        "f36d78c0da277102": {
+          "title": "SBI releases Junior Associate special drive final result and second waiting list for regular recruitment",
+          "url": "https://www.sarkarijobs.com/news/sbi-releases-junior-associate-special-drive-final-result-and-second-waiting-list-for-regular-recruitment/",
+          "first_seen": "2026-12-15T02:51:09.845099+00:00",
+          "eligibility": "unknown"
+        },
+        "492ed56438ecf155": {
+          "title": "HSSC issues provisional Forest Guard PMT shortlist for 14–16 December",
+          "url": "https://www.sarkarijobs.com/news/hssc-forest-guard-provisional-pmt-shortlist-december-2026/",
+          "first_seen": "2026-12-15T02:51:09.845102+00:00",
+          "eligibility": "unknown"
+        },
+        "1ba1f336fb8893e0": {
+          "title": "DSSSB admit cards released for 14 and 15 December 2026 exams",
+          "url": "https://www.sarkarijobs.com/news/dsssb-admit-card-14-15-december-2026-exams/",
+          "first_seen": "2026-12-15T02:51:09.845106+00:00",
+          "eligibility": "unknown"
+        },
+        "3a8252e670072692": {
+          "title": "Nagaland TET 2026 room plans released for 15 December exam at 13 centres",
+          "url": "https://www.sarkarijobs.com/news/nagaland-tet-2026-exam-room-plan-admit-card/",
+          "first_seen": "2026-12-15T02:51:09.845109+00:00",
+          "eligibility": "unknown"
+        },
+        "0a9140ab0292396a": {
+          "title": "UKSSSC Junior Assistant and Stenographer Exam on 20 December; Admit Card Schedule Announced",
+          "url": "https://www.sarkarijobs.com/news/uksssc-junior-assistant-stenographer-admit-card-december-2026/",
+          "first_seen": "2026-12-15T02:51:09.845112+00:00",
+          "eligibility": "eligible"
+        },
+        "bc4586099d5a7c87": {
+          "title": "UPSC EPFO APFC Admit Card 2026 Released for 80 Posts, Exam on December 20",
+          "url": "https://www.sarkarijobs.com/news/upsc-epfo-apfc-admit-card-2026-december-20/",
+          "first_seen": "2026-12-15T02:51:09.845114+00:00",
+          "eligibility": "unknown"
+        },
+        "8d9b4cd158601614": {
+          "title": "EMRS ESSE 2025 document verification starts 4 January 2027; call letters available",
+          "url": "https://www.sarkarijobs.com/news/emrs-esse-2025-document-verification-call-letter-4-january-2027/",
+          "first_seen": "2026-12-15T02:51:09.845116+00:00",
+          "eligibility": "unknown"
+        },
+        "973824af08ec9902": {
+          "title": "APSSB CSLE 2026 admit cards available until December 18",
+          "url": "https://www.sarkarijobs.com/news/apssb-csle-2026-admit-cards-december-18/",
+          "first_seen": "2026-12-15T02:51:09.845119+00:00",
+          "eligibility": "unknown"
+        },
+        "c045c523d8756f59": {
+          "title": "VMMC and Safdarjung Hospital Senior Resident admit cards released for December 17–19 exam",
+          "url": "https://www.sarkarijobs.com/news/vmmc-safdarjung-hospital-senior-resident-admit-card-december-2026/",
+          "first_seen": "2026-12-15T02:51:09.845123+00:00",
+          "eligibility": "unknown"
+        },
+        "4c6c62c6b592f883": {
+          "title": "NTA releases Joint CSIR-UGC NET December 2026 admit cards; exams start December 19",
+          "url": "https://www.sarkarijobs.com/news/joint-csir-ugc-net-december-2026-admit-card/",
+          "first_seen": "2026-12-15T02:51:09.845125+00:00",
+          "eligibility": "unknown"
+        },
+        "4b1cc4d5acfd594b": {
+          "title": "UPESSC Assistant Teacher Exam City Slip Released for 23 and 24 December 2026",
+          "url": "https://www.sarkarijobs.com/news/upessc-assistant-teacher-city-slip-december-2026/",
+          "first_seen": "2026-12-15T02:51:09.845128+00:00",
+          "eligibility": "unknown"
+        },
+        "812d42f89ab1f670": {
+          "title": "TMC Punjab Scientific Assistant B CSSD Exam 2026 on December 17, Interview on December 18",
+          "url": "https://www.sarkarijobs.com/news/tmc-punjab-scientific-assistant-b-cssd-exam-interview-2026/",
+          "first_seen": "2026-12-15T02:51:09.845130+00:00",
+          "eligibility": "unknown"
+        },
+        "2c9c6888b53ac4ac": {
+          "title": "UGC NET December 2026 Admit Card Released for Exams From December 14 to 21",
+          "url": "https://www.sarkarijobs.com/news/ugc-net-december-2026-admit-card/",
+          "first_seen": "2026-12-15T02:51:09.845133+00:00",
+          "eligibility": "unknown"
+        },
+        "efcf83d4a034de0c": {
+          "title": "More Admit Cards",
+          "url": "https://www.sarkarijobs.com/news/admit-cards/",
+          "first_seen": "2026-12-15T02:51:09.845135+00:00",
+          "eligibility": "unknown"
+        },
+        "54baf09b356a43b1": {
+          "title": "UPTET Online Form 2026 Notification Out, Apply From 27 March For July Exam",
+          "url": "https://www.sarkarijobs.com/news/uptet-online-form-2026-notification/",
+          "first_seen": "2026-12-15T02:51:09.845138+00:00",
+          "eligibility": "unknown"
+        },
+        "1161ffd9136b0383": {
+          "title": "ELI Scheme, AI & Green Hydrogen: Why Sarkari Jobs Are Entering a New Era in 2026",
+          "url": "https://www.sarkarijobs.com/careerguide/eli-scheme-ai-green-hydrogen-why-sarkari-jobs-are-entering-a-new-era-in-2026/",
+          "first_seen": "2026-12-15T02:51:09.845141+00:00",
+          "eligibility": "unknown"
+        },
+        "94e9295eff68ef21": {
+          "title": "neet pg result",
+          "url": "https://www.sarkarijobs.com/news/neet-pg-result-2025-declared-check-scorecard-and-merit-rank-now/",
+          "first_seen": "2026-12-15T02:51:09.845154+00:00",
+          "eligibility": "unknown"
+        },
+        "eb20277b895d78cf": {
+          "title": "ssc exam calendar",
+          "url": "https://www.sarkarijobs.com/ssc/exams-calendar/",
+          "first_seen": "2026-12-15T02:51:09.845159+00:00",
+          "eligibility": "unknown"
+        },
+        "fe7fc989330cd5a4": {
+          "title": "government holidays 2026",
+          "url": "https://www.sarkarijobs.com/government-holidays/india-2026/",
+          "first_seen": "2026-12-15T02:51:09.845163+00:00",
+          "eligibility": "unknown"
+        },
+        "9689d05634cdceba": {
+          "title": "iocl recruitment",
+          "url": "https://www.sarkarijobs.com/iocl-recruitment/",
+          "first_seen": "2026-12-15T02:51:09.845167+00:00",
+          "eligibility": "unknown"
+        },
+        "53221f37337a55f7": {
+          "title": "drdo recruitment",
+          "url": "https://www.sarkarijobs.com/drdo-recruitment/",
+          "first_seen": "2026-12-15T02:51:09.845170+00:00",
+          "eligibility": "unknown"
+        },
+        "d93482247e193a7b": {
+          "title": "india post recruitment",
+          "url": "https://www.sarkarijobs.com/india-post-recruitment/",
+          "first_seen": "2026-12-15T02:51:09.845174+00:00",
+          "eligibility": "unknown"
+        },
+        "643456d8fbf369a4": {
+          "title": "India Recruitment",
+          "url": "https://www.sarkarijobs.com/recruitmentalerts/",
+          "first_seen": "2026-12-15T02:51:09.845177+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "2982bcc09cbf6d16",
+      "last_page_hash": "95b17a222bca099e",
       "baseline_done": true
     },
     "sarkariexam_home": {
       "seen": {
+        "542bd690a05ebe49": {
+          "title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form",
+          "url": "https://www.sarkariexam.com/indian-navy-102-b-tech-cadet-entry-july-2027/",
+          "first_seen": "2026-12-15T02:51:10.067698+00:00",
+          "eligibility": "eligible"
+        },
+        "5840e1ebb206ed3e": {
+          "title": "UP CM Kamal Yojana 2026",
+          "url": "https://www.sarkariexam.com/up-cm-kamal-yojana-2026/",
+          "first_seen": "2026-12-15T02:51:10.067694+00:00",
+          "eligibility": "unknown"
+        },
+        "31ef147e866a4ac1": {
+          "title": "NICL Administrative Officers AO Mains Admit Card 2026",
+          "url": "https://www.sarkariexam.com/nicl-administrative-officers-ao-2026/",
+          "first_seen": "2026-12-15T02:51:10.067676+00:00",
+          "eligibility": "unknown"
+        },
+        "21dd91cd9ee5402f": {
+          "title": "IIT GATE Exam Schedule 2027",
+          "url": "https://www.sarkariexam.com/iit-gate-2027/",
+          "first_seen": "2026-12-15T02:51:10.067673+00:00",
+          "eligibility": "unknown"
+        },
+        "81c77f76905e682e": {
+          "title": "SSC JHT 2025 Final Result 2026",
+          "url": "https://www.sarkariexam.com/ssc-jht-2025/",
+          "first_seen": "2026-12-15T02:51:10.067654+00:00",
+          "eligibility": "unknown"
+        },
+        "25830f138fb897b4": {
+          "title": "UPTET 2026 Revised Result",
+          "url": "https://www.sarkariexam.com/uptet-2026/",
+          "first_seen": "2026-12-15T02:51:10.067642+00:00",
+          "eligibility": "unknown"
+        },
         "57002c81d716af2c": {
           "title": "CWC Assistant Manager & Junior Executive Admit Card 2026",
           "url": "https://www.sarkariexam.com/cwc-assistant-manager-junior-executive-2026/",
@@ -10697,52 +10973,16 @@
           "url": "https://www.sarkariexam.com/nta-csir-ugc-net-june-2026/",
           "first_seen": "2026-09-26T11:44:27.619691+00:00",
           "eligibility": "unknown"
-        },
-        "f2db9b54568df0b6": {
-          "title": "SBI SCO Wealth & Other Post Online Form 2026 – Extend",
-          "url": "https://www.sarkariexam.com/sbi-sco-wealth-other-post-2026/",
-          "first_seen": "2026-09-26T06:38:48.927257+00:00",
-          "eligibility": "unknown"
-        },
-        "1f161133592623a1": {
-          "title": "UPSSSC Junior Assistant 12/2024 Typing Test New Exam Date 2026",
-          "url": "https://www.sarkariexam.com/upsssc-junior-assistant-advt-12-2024/",
-          "first_seen": "2026-09-25T17:09:43.541886+00:00",
-          "eligibility": "unknown"
-        },
-        "026c75e5a72d2e65": {
-          "title": "UPSSSC Assistant Store Keeper Grade Final Result 2026",
-          "url": "https://www.sarkariexam.com/upsssc-assistant-store-keeper-grade-iii-2025/",
-          "first_seen": "2026-09-25T17:09:43.541844+00:00",
-          "eligibility": "unknown"
-        },
-        "7205baba693a6364": {
-          "title": "UP Rampur ECCE Educator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-rampur-ecce-educator-2026/",
-          "first_seen": "2026-09-25T12:13:42.136258+00:00",
-          "eligibility": "unknown"
-        },
-        "a7f3a2f1aa2114ee": {
-          "title": "UP Bareilly ECCE Educator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-bareilly-ecce-educator-online-form-2026/",
-          "first_seen": "2026-09-25T12:13:42.136250+00:00",
-          "eligibility": "unknown"
-        },
-        "e38aee906804311a": {
-          "title": "ISRO ICRB Assistant, UDC, JPA, Stenographer Answer Key 2026",
-          "url": "https://www.sarkariexam.com/isro-assistant-udc-jpa-stenographer-2026/",
-          "first_seen": "2026-09-25T12:13:42.136180+00:00",
-          "eligibility": "eligible"
         }
       },
-      "last_page_hash": "9c0312152b11e2b0",
+      "last_page_hash": "03cd6c4988d0aaa9",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1116,
-  "total_alerts": 388,
-  "last_new_job_ts": "2026-12-14T06:42:02.705804+00:00",
+  "total_checks": 1117,
+  "total_alerts": 390,
+  "last_new_job_ts": "2026-12-15T02:51:12.594690+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
