@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "21fd6b8e627a5d92",
+      "last_page_hash": "6688994f981ebf98",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7487,13 +7487,85 @@
           "url": "https://www.sarkarijobs.com/hprca-232-fireman-sub-fire-officer/",
           "first_seen": "2026-12-17T14:14:37.857873+00:00",
           "eligibility": "eligible"
+        },
+        "f3a2f53f4b1083c4": {
+          "title": "NMDC Recruitment",
+          "url": "https://www.sarkarijobs.com/nmdc-recruitment-408-posts-dantewada/",
+          "first_seen": "2026-12-17T19:01:58.085391+00:00",
+          "eligibility": "unknown"
+        },
+        "08e279c8c033a4ca": {
+          "title": "AIIMS New Delhi Junior Resident Recruitment",
+          "url": "https://www.sarkarijobs.com/aiims-delhi-220-junior-residents-january-2027/",
+          "first_seen": "2026-12-17T19:01:58.085409+00:00",
+          "eligibility": "unknown"
+        },
+        "110963fee8a38b4c": {
+          "title": "HPRCA Fire Services Recruitment",
+          "url": "https://www.sarkarijobs.com/hprca-232-fireman-sub-fire-officer/",
+          "first_seen": "2026-12-17T19:01:58.085415+00:00",
+          "eligibility": "unknown"
+        },
+        "cbf6c4dc3be687c7": {
+          "title": "KPTCL Recruitment",
+          "url": "https://www.sarkarijobs.com/kptcl-jsa-junior-powerman-recruitment-2027/",
+          "first_seen": "2026-12-17T19:01:58.085418+00:00",
+          "eligibility": "unknown"
+        },
+        "1b813efa020d2f48": {
+          "title": "UPSSSC Veterinary Pharmacist admit card",
+          "url": "https://www.sarkarijobs.com/news/upsssc-veterinary-pharmacist-admit-card-2026/",
+          "first_seen": "2026-12-17T19:01:58.085425+00:00",
+          "eligibility": "unknown"
+        },
+        "76314bbc9c7a20b2": {
+          "title": "DGCA FIR(A) and AFIR(A) oral exam admit cards",
+          "url": "https://www.sarkarijobs.com/news/dgca-fir-afir-admit-card-oral-exam-december-2026/",
+          "first_seen": "2026-12-17T19:01:58.085429+00:00",
+          "eligibility": "unknown"
+        },
+        "72b7de8cd018adc2": {
+          "title": "PSPCL CRA 314/26 admit card",
+          "url": "https://www.sarkarijobs.com/news/pspcl-cra-314-26-admit-card-2026/",
+          "first_seen": "2026-12-17T19:01:58.085433+00:00",
+          "eligibility": "unknown"
+        },
+        "5c64ac0efbba648b": {
+          "title": "Teaching Jobs → Teacher and faculty vacancies",
+          "url": "https://teaching.sarkarijobs.com/",
+          "first_seen": "2026-12-17T19:01:58.085454+00:00",
+          "eligibility": "unknown"
+        },
+        "d7d45bb8767b27e7": {
+          "title": "NMDC Recruitment 2027 Announced for 408 Jr Engineer, Jr Associate and Maintenance Assistant Posts, Apply from 24 December",
+          "url": "https://www.sarkarijobs.com/nmdc-recruitment-408-posts-dantewada/",
+          "first_seen": "2026-12-17T19:01:58.085466+00:00",
+          "eligibility": "unknown"
+        },
+        "484a82fa1c54588a": {
+          "title": "RRB ALP CBAT Scorecard 2026 for CEN 01/2025: How to Check Marks and Regional Shortlists",
+          "url": "https://www.sarkarijobs.com/news/rrb-alp-cbat-scorecard-cen-01-2025/",
+          "first_seen": "2026-12-17T19:01:58.085505+00:00",
+          "eligibility": "unknown"
+        },
+        "16744ebbd6c35f8d": {
+          "title": "SSC SSA and UDC Departmental Exam 2025 Paper I Results: 62 Shortlisted for Paper II Evaluation",
+          "url": "https://www.sarkarijobs.com/news/ssc-ssa-udc-departmental-exam-2025-paper-i-result-december-2026/",
+          "first_seen": "2026-12-17T19:01:58.085513+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "642e8d8af11bee94",
+      "last_page_hash": "0a59b02fb40afde0",
       "baseline_done": true
     },
     "sarkariexam_home": {
       "seen": {
+        "0de7479536490bec": {
+          "title": "UPSC Engineering Services Final Result 2026",
+          "url": "https://www.sarkariexam.com/upsc-engineering-services-pre-2026/",
+          "first_seen": "2026-12-17T19:01:58.355318+00:00",
+          "eligibility": "unknown"
+        },
         "88d1b1a7fad82435": {
           "title": "ASRB ICAR Technical Assistant Online Form 2026 – Extend",
           "url": "https://www.sarkariexam.com/asrb-icar-technical-assistant-2026/",
@@ -11087,22 +11159,16 @@
           "url": "https://www.sarkariexam.com/mp-high-court-assistant-grade-iii-online-form-2026/",
           "first_seen": "2026-09-30T07:19:42.852774+00:00",
           "eligibility": "unknown"
-        },
-        "13aa578c8fe23139": {
-          "title": "SSC CPO SI CAPF Online Form 2026 (1871 Posts) – Last Date",
-          "url": "https://www.sarkariexam.com/ssc-cpo-si-capf-2026/",
-          "first_seen": "2026-09-30T07:19:42.852757+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "ebf38f9648fa9a62",
+      "last_page_hash": "623125d467995f34",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1123,
-  "total_alerts": 402,
-  "last_new_job_ts": "2026-12-17T14:14:40.822652+00:00",
+  "total_checks": 1124,
+  "total_alerts": 404,
+  "last_new_job_ts": "2026-12-17T19:02:06.086938+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
