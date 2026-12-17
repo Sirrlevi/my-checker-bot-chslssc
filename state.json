@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "4b942eebbe20c919",
+      "last_page_hash": "21fd6b8e627a5d92",
       "baseline_done": true
     },
     "ibps_home": {
@@ -6732,66 +6732,6 @@
           "first_seen": "2026-08-20T08:05:17.918637+00:00",
           "eligibility": "unknown"
         },
-        "bebfe844921dff65": {
-          "title": "RRC NCR Apprentice Recruitment 2026: 1,853 Railway Apprentice Slots, Apply Online by August 31",
-          "url": "https://www.sarkarijobs.com/rrc-ncr-apprentice-recruitment-2026-1853-railway-apprentice-slots-apply-online-by-august-31/",
-          "first_seen": "2026-08-19T10:39:09.459878+00:00",
-          "eligibility": "unknown"
-        },
-        "90ecb8f120b8dd29": {
-          "title": "Cochin Shipyard Recruitment 2026: 60 Ship Draftsman Trainee Vacancies, Apply Online by September 4",
-          "url": "https://www.sarkarijobs.com/cochin-shipyard-recruitment-2026-60-ship-draftsman-trainee-vacancies-apply-online-by-september-4/",
-          "first_seen": "2026-08-19T10:39:09.459872+00:00",
-          "eligibility": "unknown"
-        },
-        "02116458f2cf0c92": {
-          "title": "UPSC EPFO APFC Recruitment 2026 Announced: Apply Online to 80 Assistant Provident Fund Commissioner Vacancies from August 22",
-          "url": "https://www.sarkarijobs.com/upsc-epfo-apfc-recruitment-2026-announced-apply-online-to-80-assistant-provident-fund-commissioner-vacancies/",
-          "first_seen": "2026-08-19T10:39:09.459853+00:00",
-          "eligibility": "unknown"
-        },
-        "d3adc3a93251c28a": {
-          "title": "SJVN Recruitment 2026 for Engineers, Deputy Managers, CGM and Other Vacancies",
-          "url": "https://www.sarkarijobs.com/sjvn-recruitment/",
-          "first_seen": "2026-08-19T10:05:04.071944+00:00",
-          "eligibility": "unknown"
-        },
-        "ac37a4183d5e9d52": {
-          "title": "Rail Wheel Factory Recruitment 2026 for 30+ Sportsperson, Sports Quota / Group C and Other Posts",
-          "url": "https://www.sarkarijobs.com/rail-wheel-factory-recruitment/",
-          "first_seen": "2026-08-19T10:05:04.071940+00:00",
-          "eligibility": "unknown"
-        },
-        "30aaa494953bc2ed": {
-          "title": "HURL Recruitment 2026 for 75+ Executive, Non-Executive & Other Posts",
-          "url": "https://www.sarkarijobs.com/hurl-recruitment/",
-          "first_seen": "2026-08-19T10:05:04.071936+00:00",
-          "eligibility": "unknown"
-        },
-        "bb6906413221c7c9": {
-          "title": "AIIMS Nagpur Non-Faculty Recruitment 2026: 9 Group-A Vacancies, Apply Online by September 7",
-          "url": "https://www.sarkarijobs.com/aiims-nagpur-non-faculty-recruitment-2026-9-group-a-vacancies-apply-online-by-september-7/",
-          "first_seen": "2026-08-19T10:05:04.071932+00:00",
-          "eligibility": "unknown"
-        },
-        "eafc179c0f1b724c": {
-          "title": "Sahitya Akademi Recruitment 2026: 29 Clerk, MTS, Stenographer and Other Vacancies, Apply by September 21",
-          "url": "https://www.sarkarijobs.com/sahitya-akademi-recruitment-2026-29-clerk-mts-stenographer-and-other-vacancies-apply-by-september-21/",
-          "first_seen": "2026-08-19T10:05:04.071929+00:00",
-          "eligibility": "eligible"
-        },
-        "9ce32daa2bdab278": {
-          "title": "NGEL Advt No.04/26 Recruitment 2026 Notice Released for 147 Engineer and Executive Vacancies, Download Full Notification Available",
-          "url": "https://www.sarkarijobs.com/ngel-advt-no-04-26-recruitment-2026-notice-released-for-147-engineer-and-executive-vacancies/",
-          "first_seen": "2026-08-19T10:05:04.071924+00:00",
-          "eligibility": "unknown"
-        },
-        "de2dbaac8bde98d4": {
-          "title": "BEML Apprentice Notification Released, Apply Online to 1,346 Graduate, Diploma and ITI Training Slots",
-          "url": "https://www.sarkarijobs.com/beml-apprentice-notification-released-apply-online-to-1346-graduate-diploma-and-iti-training-slots/",
-          "first_seen": "2026-08-19T10:05:04.071908+00:00",
-          "eligibility": "unknown"
-        },
         "9c46374073720960": {
           "title": "Railway Recruitment",
           "url": "https://railway.sarkarijobs.com/",
@@ -7517,13 +7457,79 @@
           "url": "https://www.sarkarijobs.com/news/upsssc-fireman-admit-card-09-exam-2026/",
           "first_seen": "2026-12-17T07:11:08.873059+00:00",
           "eligibility": "eligible"
+        },
+        "805a841ef1265583": {
+          "title": "SSC SSA and UDC departmental exam Paper I results",
+          "url": "https://www.sarkarijobs.com/news/ssc-ssa-udc-departmental-exam-2025-paper-i-result-december-2026/",
+          "first_seen": "2026-12-17T14:14:37.857812+00:00",
+          "eligibility": "unknown"
+        },
+        "9bcf1122e41a63a9": {
+          "title": "UPSC LDCE provisional answer keys for Section Officers and Stenographers",
+          "url": "https://www.sarkarijobs.com/news/upsc-ldce-section-officer-stenographer-provisional-answer-key/",
+          "first_seen": "2026-12-17T14:14:37.857832+00:00",
+          "eligibility": "eligible"
+        },
+        "cb00666c0b78bc93": {
+          "title": "ICMR-NIRDH Recruitment 2027 for 4 Young Professional Posts in Administration and Finance",
+          "url": "https://www.sarkarijobs.com/icmr-nirdh-young-professional-recruitment-2027/",
+          "first_seen": "2026-12-17T14:14:37.857860+00:00",
+          "eligibility": "unknown"
+        },
+        "295de1168b405ce9": {
+          "title": "AIIMS New Delhi Recruitment 2027 for 220 Junior Resident Posts, Apply by 30 December 2026",
+          "url": "https://www.sarkarijobs.com/aiims-delhi-220-junior-residents-january-2027/",
+          "first_seen": "2026-12-17T14:14:37.857866+00:00",
+          "eligibility": "unknown"
+        },
+        "e7949c63f7a27ef8": {
+          "title": "HPRCA Recruitment 2027 for 232 Fireman and Sub Fire Officer Posts, Apply by 15 January",
+          "url": "https://www.sarkarijobs.com/hprca-232-fireman-sub-fire-officer/",
+          "first_seen": "2026-12-17T14:14:37.857873+00:00",
+          "eligibility": "eligible"
         }
       },
-      "last_page_hash": "80a63f82f9bd9bfc",
+      "last_page_hash": "642e8d8af11bee94",
       "baseline_done": true
     },
     "sarkariexam_home": {
       "seen": {
+        "88d1b1a7fad82435": {
+          "title": "ASRB ICAR Technical Assistant Online Form 2026 – Extend",
+          "url": "https://www.sarkariexam.com/asrb-icar-technical-assistant-2026/",
+          "first_seen": "2026-12-17T14:14:38.038700+00:00",
+          "eligibility": "unknown"
+        },
+        "965c4f08f0455d74": {
+          "title": "ISRO URSC Various Post Exam Date 2026",
+          "url": "https://www.sarkariexam.com/isro-ursc-various-post-2026/",
+          "first_seen": "2026-12-17T14:14:38.038671+00:00",
+          "eligibility": "unknown"
+        },
+        "0be89ba695710bfa": {
+          "title": "UPSSSC Veterinary Pharmacist Admit Card 2026",
+          "url": "https://www.sarkariexam.com/upsssc-veterinary-pharmacist-2026/",
+          "first_seen": "2026-12-17T14:14:38.038665+00:00",
+          "eligibility": "unknown"
+        },
+        "924072194717d6a1": {
+          "title": "UPSSSC Livestock Extension Officer Admit Card 2026",
+          "url": "https://www.sarkariexam.com/upsssc-livestock-extension-officer-2026/",
+          "first_seen": "2026-12-17T14:14:38.038658+00:00",
+          "eligibility": "unknown"
+        },
+        "d447feefdde8ae72": {
+          "title": "SSC JHT Tier-I Result 2026",
+          "url": "https://www.sarkariexam.com/ssc-jht-2026/",
+          "first_seen": "2026-12-17T14:14:38.038614+00:00",
+          "eligibility": "unknown"
+        },
+        "c98b00d63725861c": {
+          "title": "IBPS Clerk CSA 16th Pre Result 2026 – Out",
+          "url": "https://www.sarkariexam.com/ibps-clerk-csa-16th-2026/",
+          "first_seen": "2026-12-17T14:14:38.038596+00:00",
+          "eligibility": "unknown"
+        },
         "26cf31d4aea5c804": {
           "title": "HTET Online Form 2027",
           "url": "https://www.sarkariexam.com/htet-online-form-2027/",
@@ -11087,52 +11093,16 @@
           "url": "https://www.sarkariexam.com/ssc-cpo-si-capf-2026/",
           "first_seen": "2026-09-30T07:19:42.852757+00:00",
           "eligibility": "unknown"
-        },
-        "a67abdfed31dc4d7": {
-          "title": "Jharkhand Teacher Eligibility Test JHTET Admit Card Date 2026",
-          "url": "https://www.sarkariexam.com/jharkhand-jhtet-2026/",
-          "first_seen": "2026-09-29T18:44:28.525856+00:00",
-          "eligibility": "unknown"
-        },
-        "e54257b01747d418": {
-          "title": "UPSSSC Forest Guard/ Wild Life Guard Answer Key 2026",
-          "url": "https://www.sarkariexam.com/upsssc-forest-guard-wild-life-guard-2026/",
-          "first_seen": "2026-09-29T13:23:20.394554+00:00",
-          "eligibility": "unknown"
-        },
-        "4dde575455fd7ab9": {
-          "title": "UPSSSC Forensic Science Laboratory Answer Key 2026",
-          "url": "https://www.sarkariexam.com/upsssc-forensic-science-laboratory-2026/",
-          "first_seen": "2026-09-29T13:23:20.394543+00:00",
-          "eligibility": "unknown"
-        },
-        "0b07066c454a20fc": {
-          "title": "RSSB Exam Calendar 2026",
-          "url": "https://www.sarkariexam.com/rssb-exam-calendar-2026/",
-          "first_seen": "2026-09-29T13:23:20.394451+00:00",
-          "eligibility": "unknown"
-        },
-        "d8fcc7fd2b235bdd": {
-          "title": "Delhi High Court JJA Mains Admit Card 2026",
-          "url": "https://www.sarkariexam.com/delhi-high-court-jja-2026/",
-          "first_seen": "2026-09-29T13:23:20.394444+00:00",
-          "eligibility": "unknown"
-        },
-        "49614fb833589d5c": {
-          "title": "IBPS CRP PO/ MT 16th Mains Admit Card 2026",
-          "url": "https://www.sarkariexam.com/ibps-crp-po-mt-16th-2026/",
-          "first_seen": "2026-09-29T13:23:20.394437+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "ff9de81a5ceb3adf",
+      "last_page_hash": "ebf38f9648fa9a62",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1122,
-  "total_alerts": 400,
-  "last_new_job_ts": "2026-12-17T07:11:12.017506+00:00",
+  "total_checks": 1123,
+  "total_alerts": 402,
+  "last_new_job_ts": "2026-12-17T14:14:40.822652+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
