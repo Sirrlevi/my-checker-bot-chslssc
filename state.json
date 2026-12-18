@@ -83,9 +83,93 @@
           "url": "https://upsc.gov.in/recruitment-representation-on-question-papers/",
           "first_seen": "2026-11-19T13:48:25.075622+00:00",
           "eligibility": "unknown"
+        },
+        "ca15221755a7cc8f": {
+          "title": "UPSC Centenary Celebrations 1926–2026 Explore arrow_right_alt",
+          "url": "https://upsc.gov.in/100-years-of-upsc/",
+          "first_seen": "2026-12-18T07:17:49.652961+00:00",
+          "eligibility": "unknown"
+        },
+        "0a41dcdc82f089fc": {
+          "title": "Provisional Answer Key: Combined Section Officers (Grade-'B') LDCE - 2026 and Combined Stenographers (Grade - 'B' - Grade - 'I') LDCE - 2022, 2023 and 2024",
+          "url": "https://upsc.gov.in/latest-updates/exam-documents/28838/",
+          "first_seen": "2026-12-18T07:17:49.652976+00:00",
+          "eligibility": "eligible"
+        },
+        "97fd813c67650fd8": {
+          "title": "Examination Notification: CBI (DSP) LDCE, 2027",
+          "url": "https://upsc.gov.in/latest-updates/examinations/28234/",
+          "first_seen": "2026-12-18T07:17:49.652979+00:00",
+          "eligibility": "unknown"
+        },
+        "de26571dd34f62b3": {
+          "title": "Marks of Recommended Candidates: Indian Economic Service - Indian Statistical Service Examination, 2026",
+          "url": "https://upsc.gov.in/latest-updates/exam-documents/28797/",
+          "first_seen": "2026-12-18T07:17:49.652982+00:00",
+          "eligibility": "unknown"
+        },
+        "c351a72b76034d9f": {
+          "title": "Final Result: Indian Economic Service - Indian Statistical Service Examination, 2026",
+          "url": "https://upsc.gov.in/latest-updates/exam-documents/28637/",
+          "first_seen": "2026-12-18T07:17:49.652985+00:00",
+          "eligibility": "unknown"
+        },
+        "55fa1ad4bb6b01a5": {
+          "title": "e-Admit Card: Combined Section Officers (Grade-'B') LDCE - 2026 and Combined Stenographers (Grade - 'B' - Grade - 'I') LDCE - 2022, 2023 and 2024 open_in_new",
+          "url": "https://upsconline.nic.in/",
+          "first_seen": "2026-12-18T07:17:49.652988+00:00",
+          "eligibility": "eligible"
+        },
+        "0f00ab7ad9744785": {
+          "title": "Examination Notification: Combined Defence Services Examination (I), 2027",
+          "url": "https://upsc.gov.in/latest-updates/examinations/22911/",
+          "first_seen": "2026-12-18T07:17:49.652991+00:00",
+          "eligibility": "unknown"
+        },
+        "1252a2ad49ac840f": {
+          "title": "Examination Notification: National Defence Academy and Naval Academy Examination (I), 2027",
+          "url": "https://upsc.gov.in/latest-updates/examinations/22909/",
+          "first_seen": "2026-12-18T07:17:49.652993+00:00",
+          "eligibility": "unknown"
+        },
+        "7f4903a7749221b6": {
+          "title": "assignment_ind Admit Card Download your hall ticket",
+          "url": "https://upsconline.nic.in",
+          "first_seen": "2026-12-18T07:17:49.652996+00:00",
+          "eligibility": "unknown"
+        },
+        "1b1e232a3b0e3a3d": {
+          "title": "military_tech Results Check written & final results",
+          "url": "https://upsc.gov.in/results/",
+          "first_seen": "2026-12-18T07:17:49.653001+00:00",
+          "eligibility": "unknown"
+        },
+        "fb4e2da6ff54739d": {
+          "title": "document_search Examination Notification Check notifications",
+          "url": "https://upsc.gov.in/exam-notification/",
+          "first_seen": "2026-12-18T07:17:49.653009+00:00",
+          "eligibility": "unknown"
+        },
+        "808aa9b43f61d6b0": {
+          "title": "calendar_month Exam Calendar Stay updated on key dates",
+          "url": "https://upsc.gov.in/examination-calendar/",
+          "first_seen": "2026-12-18T07:17:49.653013+00:00",
+          "eligibility": "unknown"
+        },
+        "d07b3cbfba47784c": {
+          "title": "article Advertisements Advertisements for Various Recruitment Posts",
+          "url": "https://upsc.gov.in/advertisements/",
+          "first_seen": "2026-12-18T07:17:49.653017+00:00",
+          "eligibility": "unknown"
+        },
+        "2e1f040c5a8b0b54": {
+          "title": "mountain_flag Vacancies in UPSC",
+          "url": "https://upsc.gov.in/vacancies-in-upsc/",
+          "first_seen": "2026-12-18T07:17:49.653021+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "f98ba043f76d06b9",
+      "last_page_hash": "920fafa01fb2e354",
       "baseline_done": true
     },
     "ibps_home": {
@@ -413,9 +497,15 @@
           "url": "https://ibpsreg.ibps.in/nseclnove26/",
           "first_seen": "2026-12-18T01:48:35.916567+00:00",
           "eligibility": "unknown"
+        },
+        "ce18167ac6b33193": {
+          "title": "Link for Capturing Aadhaar Consent / Aadhaar Number for CRP-RRBs-XV-Officers Scale-I, II, III",
+          "url": "https://ibpsreg.ibps.in/rrbxvaug26/dcad_dec26/",
+          "first_seen": "2026-12-18T07:17:51.439715+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "3a04677ecc17959c",
+      "last_page_hash": "58e3bc00dc0776bc",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -7584,6 +7674,42 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "14833ef9e3943975": {
+          "title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form – start",
+          "url": "https://www.sarkariexam.com/indian-navy-102-b-tech-cadet-entry-july-2027/",
+          "first_seen": "2026-12-18T07:17:52.123195+00:00",
+          "eligibility": "eligible"
+        },
+        "e8f98de59284d681": {
+          "title": "AFCAT 01/2027 Online Form – Last Date",
+          "url": "https://www.sarkariexam.com/afcat-01-2027/",
+          "first_seen": "2026-12-18T07:17:52.123187+00:00",
+          "eligibility": "unknown"
+        },
+        "deecf8c59ca37958": {
+          "title": "HTET Online Form 2027 – Start",
+          "url": "https://www.sarkariexam.com/htet-online-form-2027/",
+          "first_seen": "2026-12-18T07:17:52.123181+00:00",
+          "eligibility": "unknown"
+        },
+        "8a7cd9411fcc0888": {
+          "title": "UPSSSC Lekhpal Final Result 2026",
+          "url": "https://www.sarkariexam.com/upsssc-up-lekhpal-2026/",
+          "first_seen": "2026-12-18T07:17:52.123130+00:00",
+          "eligibility": "unknown"
+        },
+        "23607bbca7fccccf": {
+          "title": "UPSSSC Senior Instructor Eligibility Result 2026",
+          "url": "https://www.sarkariexam.com/upsssc-senior-instructor-2026/",
+          "first_seen": "2026-12-18T07:17:52.123124+00:00",
+          "eligibility": "unknown"
+        },
+        "4a997813b49cc03b": {
+          "title": "Railway RRB ALP CEN 01/2025 CBAT Result / Score Card 2026",
+          "url": "https://www.sarkariexam.com/railway-rrb-alp-advt-01-2025/",
+          "first_seen": "2026-12-18T07:17:52.123108+00:00",
+          "eligibility": "unknown"
+        },
         "0de7479536490bec": {
           "title": "UPSC Engineering Services Final Result 2026",
           "url": "https://www.sarkariexam.com/upsc-engineering-services-pre-2026/",
@@ -11147,52 +11273,16 @@
           "url": "https://www.sarkariexam.com/dsssb-delhi-high-court-attendant-2025/",
           "first_seen": "2026-10-01T07:34:15.884702+00:00",
           "eligibility": "unknown"
-        },
-        "7af4970f78dc26b6": {
-          "title": "UPSSSC Havildar Instructor Eligibility Result 2026",
-          "url": "https://www.sarkariexam.com/upsssc-havildar-instructor-2026/",
-          "first_seen": "2026-10-01T07:34:15.884697+00:00",
-          "eligibility": "eligible"
-        },
-        "e50aae12a7fb7a30": {
-          "title": "UPSSSC Platoon Commander / Block Organizer Eligibility Result 2026",
-          "url": "https://www.sarkariexam.com/upsssc-platoon-commander-block-organizer-2026/",
-          "first_seen": "2026-10-01T07:34:15.884692+00:00",
-          "eligibility": "unknown"
-        },
-        "2850dbe089bd312a": {
-          "title": "UPSSSC Enforcement Constable 2023 Final Result",
-          "url": "https://www.sarkariexam.com/upsssc-enforcement-constable-2023/",
-          "first_seen": "2026-10-01T07:34:15.884677+00:00",
-          "eligibility": "unknown"
-        },
-        "b36fad07483ea603": {
-          "title": "UPSC CAPF AC Physical Admit Card 2026",
-          "url": "https://www.sarkariexam.com/upsc-capf-ac-2026/",
-          "first_seen": "2026-09-30T13:51:57.259033+00:00",
-          "eligibility": "unknown"
-        },
-        "a26533c7901f0e06": {
-          "title": "Haryana HTET Revised Result 2026",
-          "url": "https://www.sarkariexam.com/haryana-htet-2026/",
-          "first_seen": "2026-09-30T13:51:57.258982+00:00",
-          "eligibility": "unknown"
-        },
-        "4159d94127ae9977": {
-          "title": "MP High Court Assistant Grade III Online Form 2026 – Last Date",
-          "url": "https://www.sarkariexam.com/mp-high-court-assistant-grade-iii-online-form-2026/",
-          "first_seen": "2026-09-30T07:19:42.852774+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "623125d467995f34",
+      "last_page_hash": "afaeaab09a09b9d9",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1126,
-  "total_alerts": 405,
-  "last_new_job_ts": "2026-12-18T01:48:37.046146+00:00",
+  "total_checks": 1127,
+  "total_alerts": 408,
+  "last_new_job_ts": "2026-12-18T07:17:57.318110+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
