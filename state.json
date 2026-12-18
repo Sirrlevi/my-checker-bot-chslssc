@@ -85,7 +85,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "74333b0be0eddb53",
+      "last_page_hash": "f98ba043f76d06b9",
       "baseline_done": true
     },
     "ibps_home": {
@@ -389,9 +389,33 @@
           "url": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
           "first_seen": "2026-12-11T21:08:04.981800+00:00",
           "eligibility": "unknown"
+        },
+        "cf49001e672f09d4": {
+          "title": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
+          "url": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+          "first_seen": "2026-12-18T01:48:35.916539+00:00",
+          "eligibility": "unknown"
+        },
+        "7c1c04738ee2127a": {
+          "title": "Online Exam Call Letter for CRP-RRBs-XV-Officer Scale-I, II & III",
+          "url": "https://www.ibps.in/index.php/rural-bank-xv/",
+          "first_seen": "2026-12-18T01:48:35.916559+00:00",
+          "eligibility": "unknown"
+        },
+        "fc92b47c405333f7": {
+          "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+          "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+          "first_seen": "2026-12-18T01:48:35.916563+00:00",
+          "eligibility": "unknown"
+        },
+        "73b0bad2027a12d7": {
+          "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+          "url": "https://ibpsreg.ibps.in/nseclnove26/",
+          "first_seen": "2026-12-18T01:48:35.916567+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "41916336e97be0ad",
+      "last_page_hash": "3a04677ecc17959c",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -11167,8 +11191,8 @@
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1125,
-  "total_alerts": 404,
-  "last_new_job_ts": "2026-12-17T19:02:06.086938+00:00",
+  "total_checks": 1126,
+  "total_alerts": 405,
+  "last_new_job_ts": "2026-12-18T01:48:37.046146+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
