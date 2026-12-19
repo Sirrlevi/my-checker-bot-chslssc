@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "1d655de51abba42c",
+      "last_page_hash": "aa7dca8ede486098",
       "baseline_done": true
     },
     "ibps_home": {
@@ -511,7 +511,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "3a92be5ea852c02f",
+      "last_page_hash": "b293608192e4e36a",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -4122,6 +4122,72 @@
     },
     "sarkarijobs_home": {
       "seen": {
+        "6ce04d04bacb9820": {
+          "title": "Haryana HTET 2026 admit cards released for 26 and 27 December exams",
+          "url": "https://www.sarkarijobs.com/news/htet-2026-admit-card-download/",
+          "first_seen": "2026-12-19T17:19:06.076862+00:00",
+          "eligibility": "unknown"
+        },
+        "bd78a1cdc5cfb839": {
+          "title": "NPCIL releases Tarapur CBT admit cards for 114 vacancies, download by 15 January 2027",
+          "url": "https://www.sarkarijobs.com/news/npcil-tarapur-admit-card-2026-tms-hrm-cbt/",
+          "first_seen": "2026-12-19T17:19:06.076858+00:00",
+          "eligibility": "unknown"
+        },
+        "282627f60a212c6b": {
+          "title": "KVS and NVS release TGT and PGT select panels, NVS revises Geography and Punjabi results",
+          "url": "https://www.sarkarijobs.com/news/kvs-nvs-tgt-pgt-results-19-december-2026/",
+          "first_seen": "2026-12-19T17:19:06.076838+00:00",
+          "eligibility": "unknown"
+        },
+        "6676312e1fcaf7c6": {
+          "title": "RRBs release Section Controller CBT scorecard for CEN 03/2026, check individual marks",
+          "url": "https://www.sarkarijobs.com/news/rrb-section-controller-cbt-scorecard-cen-03-2026/",
+          "first_seen": "2026-12-19T17:19:06.076834+00:00",
+          "eligibility": "unknown"
+        },
+        "b0d863e8e8591235": {
+          "title": "UPSC NDA & NA I 2027: 394 Army, Navy and Air Force Vacancies, Apply Online by 22 December",
+          "url": "https://www.sarkarijobs.com/upsc-nda-na-1-2027-394-vacancies/",
+          "first_seen": "2026-12-19T17:19:06.076807+00:00",
+          "eligibility": "unknown"
+        },
+        "8c33a32dcf6bcbc5": {
+          "title": "HPRCA Recruitment 2027 for 468 Assistant Forest Guard Posts, Apply Online by 27 January",
+          "url": "https://www.sarkarijobs.com/hprca-assistant-forest-guard-recruitment-2027/",
+          "first_seen": "2026-12-19T17:19:06.076803+00:00",
+          "eligibility": "unknown"
+        },
+        "940177da4dc10829": {
+          "title": "Haryana HTET 2026 admit cards",
+          "url": "https://www.sarkarijobs.com/news/htet-2026-admit-card-download/",
+          "first_seen": "2026-12-19T17:19:06.076783+00:00",
+          "eligibility": "unknown"
+        },
+        "9eb41939f3896d06": {
+          "title": "NPCIL Tarapur CBT admit cards",
+          "url": "https://www.sarkarijobs.com/news/npcil-tarapur-admit-card-2026-tms-hrm-cbt/",
+          "first_seen": "2026-12-19T17:19:06.076774+00:00",
+          "eligibility": "unknown"
+        },
+        "b17999567b418ef8": {
+          "title": "RRB Section Controller CBT scorecard",
+          "url": "https://www.sarkarijobs.com/news/rrb-section-controller-cbt-scorecard-cen-03-2026/",
+          "first_seen": "2026-12-19T17:19:06.076770+00:00",
+          "eligibility": "unknown"
+        },
+        "18a7ab521a0e299c": {
+          "title": "UPSC NDA & NA I Recruitment",
+          "url": "https://www.sarkarijobs.com/upsc-nda-na-1-2027-394-vacancies/",
+          "first_seen": "2026-12-19T17:19:06.076763+00:00",
+          "eligibility": "unknown"
+        },
+        "ccc0b7acc0110604": {
+          "title": "RRB Group D Recruitment",
+          "url": "https://www.sarkarijobs.com/rrb-group-d-recruitment-2027-35600-posts/",
+          "first_seen": "2026-12-19T17:19:06.076746+00:00",
+          "eligibility": "eligible"
+        },
         "f4cd5355cff58639": {
           "title": "BSF Recruitment 2027 for 6 Deputy Commandant (Pilot) Posts, Apply Online by 17 January",
           "url": "https://www.sarkarijobs.com/bsf-deputy-commandant-pilot-recruitment-2027/",
@@ -7655,79 +7721,19 @@
           "url": "https://www.sarkarijobs.com/news/hprca-admit-card-2026-released-for-medical-social-worker-psychiatric-social-worker-and-senior-lab-technician/",
           "first_seen": "2026-08-24T04:57:19.207324+00:00",
           "eligibility": "unknown"
-        },
-        "b5dfa50e336d4a12": {
-          "title": "RSSB Computer Instructor Admit Card 2026 Released for 3,951 BCI and SCI Posts",
-          "url": "https://www.sarkarijobs.com/news/rssb-computer-instructor-admit-card-2026-released-for-3951-bci-and-sci-posts/",
-          "first_seen": "2026-08-24T04:57:19.207319+00:00",
-          "eligibility": "unknown"
-        },
-        "289d1b9d2900642f": {
-          "title": "BSF 2nd Phase CBT Admit Card 2026 Released, Exams on September 1, 2 and 3",
-          "url": "https://www.sarkarijobs.com/news/bsf-2nd-phase-cbt-admit-card-2026-released-exams-on-september-1-2-and-3/",
-          "first_seen": "2026-08-24T04:57:19.207314+00:00",
-          "eligibility": "unknown"
-        },
-        "a28150278c190fac": {
-          "title": "BSF HCM & ASI Steno Admit Card 2026 Released for 1,752 Posts, Exam on September 1",
-          "url": "https://www.sarkarijobs.com/news/bsf-hcm-asi-steno-admit-card-2026-released-for-1752-posts-exam-on-september-1/",
-          "first_seen": "2026-08-24T04:57:19.207309+00:00",
-          "eligibility": "eligible"
-        },
-        "64d195b183b76352": {
-          "title": "NICL Assistant Admit Card 2026 for 500 Posts, Prelims Exam on August 27",
-          "url": "https://www.sarkarijobs.com/news/nicl-assistant-admit-card-2026-for-500-posts-prelims-exam-on-august-27/",
-          "first_seen": "2026-08-24T04:57:19.207303+00:00",
-          "eligibility": "unknown"
-        },
-        "924168cadcfbd24d": {
-          "title": "CCI Exam City Details 2026 Released for 148 Various Posts, Exam on September 1",
-          "url": "https://www.sarkarijobs.com/news/cci-exam-city-details-2026-released-for-148-various-posts-exam-on-september-1/",
-          "first_seen": "2026-08-24T04:57:19.207296+00:00",
-          "eligibility": "unknown"
-        },
-        "22410a2d43c7f926": {
-          "title": "UPSSSC VDO Final Result 2026 Out for 1,468 Village Development Officer Posts, Check Selection Status",
-          "url": "https://www.sarkarijobs.com/news/upsssc-vdo-final-result-2026-out-for-1468-village-development-officer-posts-check-selection-status/",
-          "first_seen": "2026-08-24T04:57:19.207267+00:00",
-          "eligibility": "unknown"
-        },
-        "e899da85849cde5a": {
-          "title": "MECON Limited Recruitment 2026 for 25+ Deputy Manager, Manager, Sr Managers, Draftsman and Other Posts",
-          "url": "https://www.sarkarijobs.com/mecon-recruitment/",
-          "first_seen": "2026-08-24T04:57:19.207259+00:00",
-          "eligibility": "unknown"
-        },
-        "5d536fc94312c62c": {
-          "title": "MCL Recruitment 2026 Notice Out: 7 Revenue Inspector and Amin Vacancies, Apply by September 5",
-          "url": "https://www.sarkarijobs.com/mcl-recruitment-2026-notice-out-7-revenue-inspector-and-amin-vacancies-apply-by-september-5/",
-          "first_seen": "2026-08-24T04:57:19.207251+00:00",
-          "eligibility": "unknown"
-        },
-        "64036ab8abbb1553": {
-          "title": "HEF Khadki Opens Applications for the Recruitment of 85 Chemical Process Worker Posts, Deadline September 18",
-          "url": "https://www.sarkarijobs.com/hef-khadki-opens-applications-for-the-recruitment-of-85-chemical-process-worker-posts-deadline-september-18/",
-          "first_seen": "2026-08-24T04:57:19.207244+00:00",
-          "eligibility": "unknown"
-        },
-        "77406cef32b79002": {
-          "title": "Income Tax India Recruitment 2026 for 7 Canteen Attendant and Other Posts",
-          "url": "https://www.sarkarijobs.com/income-tax-department-recruitment/",
-          "first_seen": "2026-08-24T04:57:19.207229+00:00",
-          "eligibility": "unknown"
-        },
-        "7f41a34d9ec56fd8": {
-          "title": "Northeast Frontier Railway Recruitment 2026 for 6830+ Apprentice, Sports Quota and Other, Online Form @ nfr.indianrailways.gov.in",
-          "url": "https://www.sarkarijobs.com/north-east-frontier-railway-nfr-recruitment/",
-          "first_seen": "2026-08-24T04:57:19.207220+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "88cf26cf6d27fe3b",
+      "last_page_hash": "9f57c929fc4e6fd8",
       "baseline_done": true
     },
     "sarkariexam_home": {
       "seen": {
+        "10a8079d08d2c7ba": {
+          "title": "UPESSC PGT Teacher Answer Key 2026",
+          "url": "https://www.sarkariexam.com/upessc-pgt-teacher-2026/",
+          "first_seen": "2026-12-19T17:19:06.524054+00:00",
+          "eligibility": "unknown"
+        },
         "dddf461d1592f235": {
           "title": "Haryana HTET Admit Card 2026 – Out",
           "url": "https://www.sarkariexam.com/haryana-htet-2026/",
@@ -11321,22 +11327,16 @@
           "url": "https://www.sarkariexam.com/nbems-group-a-b-c-various-post-2026/",
           "first_seen": "2026-10-02T15:11:34.066672+00:00",
           "eligibility": "unknown"
-        },
-        "44961cbe3c58ba89": {
-          "title": "IBPS Clerk CSA 16th Pre Admit Card 2026",
-          "url": "https://www.sarkariexam.com/ibps-clerk-csa-16th-2026/",
-          "first_seen": "2026-10-02T08:56:14.971407+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "db40e79fbff386c8",
+      "last_page_hash": "766aa150c5e218c0",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1133,
-  "total_alerts": 419,
-  "last_new_job_ts": "2026-12-19T12:44:50.286885+00:00",
+  "total_checks": 1134,
+  "total_alerts": 421,
+  "last_new_job_ts": "2026-12-19T17:19:09.399733+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
