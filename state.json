@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "19947a9e441af13e",
+      "last_page_hash": "1d655de51abba42c",
       "baseline_done": true
     },
     "ibps_home": {
@@ -4122,6 +4122,18 @@
     },
     "sarkarijobs_home": {
       "seen": {
+        "f4cd5355cff58639": {
+          "title": "BSF Recruitment 2027 for 6 Deputy Commandant (Pilot) Posts, Apply Online by 17 January",
+          "url": "https://www.sarkarijobs.com/bsf-deputy-commandant-pilot-recruitment-2027/",
+          "first_seen": "2026-12-19T12:44:47.161038+00:00",
+          "eligibility": "unknown"
+        },
+        "11104e64fccf34e8": {
+          "title": "RRB Group D Recruitment 2027 Announced for 35,600 Track Maintainer, Pointsman and Assistant Posts, Details Here",
+          "url": "https://www.sarkarijobs.com/rrb-group-d-recruitment-2027-35600-posts/",
+          "first_seen": "2026-12-19T12:44:47.161022+00:00",
+          "eligibility": "eligible"
+        },
         "01ce8e8c71dda58c": {
           "title": "Haryana board schedules HTET 2026 admit cards for 19 December, exams on 26 and 27 December",
           "url": "https://www.sarkarijobs.com/news/htet-2026-admit-card-notice/",
@@ -7709,25 +7721,19 @@
           "url": "https://www.sarkarijobs.com/north-east-frontier-railway-nfr-recruitment/",
           "first_seen": "2026-08-24T04:57:19.207220+00:00",
           "eligibility": "unknown"
-        },
-        "d9792f80e891209e": {
-          "title": "SKAU University Recruitment 2026 for 60 Staff Nurse, Ayurvedic Pharmacist & Clerk Posts – Last Date Extended",
-          "url": "https://www.sarkarijobs.com/skau-recruitment/",
-          "first_seen": "2026-08-24T04:57:19.207192+00:00",
-          "eligibility": "unknown"
-        },
-        "d485a6864a500ab1": {
-          "title": "DHS Recruitment 2026 for 150+ Para Medical Staff, ANM, Staff Nurses, Lab Technicians, Drivers & Other Health Posts",
-          "url": "https://www.sarkarijobs.com/dhs-recruitment/",
-          "first_seen": "2026-08-24T04:57:19.207185+00:00",
-          "eligibility": "eligible"
         }
       },
-      "last_page_hash": "0c07ea9cb6b17d2f",
+      "last_page_hash": "88cf26cf6d27fe3b",
       "baseline_done": true
     },
     "sarkariexam_home": {
       "seen": {
+        "dddf461d1592f235": {
+          "title": "Haryana HTET Admit Card 2026 – Out",
+          "url": "https://www.sarkariexam.com/haryana-htet-2026/",
+          "first_seen": "2026-12-19T12:44:47.343196+00:00",
+          "eligibility": "unknown"
+        },
         "9a8c25929088f3c9": {
           "title": "UPSSSC Computer Operator Admit Card 2026",
           "url": "https://www.sarkariexam.com/upsssc-computer-operator-2026/",
@@ -11321,22 +11327,16 @@
           "url": "https://www.sarkariexam.com/ibps-clerk-csa-16th-2026/",
           "first_seen": "2026-10-02T08:56:14.971407+00:00",
           "eligibility": "unknown"
-        },
-        "364defc6446e1d86": {
-          "title": "NBEMS Group A, B & C Various Post Answer Key Notice 2026",
-          "url": "https://www.sarkariexam.com/nbems-group-a-b-c-various-post-2026/",
-          "first_seen": "2026-10-01T19:50:45.655252+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "d1828c3e4227272a",
+      "last_page_hash": "db40e79fbff386c8",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1132,
-  "total_alerts": 417,
-  "last_new_job_ts": "2026-12-19T06:39:41.989395+00:00",
+  "total_checks": 1133,
+  "total_alerts": 419,
+  "last_new_job_ts": "2026-12-19T12:44:50.286885+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
