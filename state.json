@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "aa7dca8ede486098",
+      "last_page_hash": "fe758315baf9a9d6",
       "baseline_done": true
     },
     "ibps_home": {
@@ -4122,6 +4122,12 @@
     },
     "sarkarijobs_home": {
       "seen": {
+        "827525ffce750557": {
+          "title": "IBPS RRB Officer Scale I",
+          "url": "https://www.sarkarijobs.com/exams/ibps-rrb-po/",
+          "first_seen": "2026-12-19T20:19:26.091400+00:00",
+          "eligibility": "unknown"
+        },
         "6ce04d04bacb9820": {
           "title": "Haryana HTET 2026 admit cards released for 26 and 27 December exams",
           "url": "https://www.sarkarijobs.com/news/htet-2026-admit-card-download/",
@@ -7715,19 +7721,25 @@
           "url": "https://www.sarkarijobs.com/news/hprca-lab-assistant-admit-card-2026-released-exam-on-august-26/",
           "first_seen": "2026-08-24T04:57:19.207329+00:00",
           "eligibility": "unknown"
-        },
-        "aeb77ffefd397a4c": {
-          "title": "HPRCA Admit Card 2026 Released for Medical Social Worker, Psychiatric Social Worker and Senior Lab Technician",
-          "url": "https://www.sarkarijobs.com/news/hprca-admit-card-2026-released-for-medical-social-worker-psychiatric-social-worker-and-senior-lab-technician/",
-          "first_seen": "2026-08-24T04:57:19.207324+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "9f57c929fc4e6fd8",
+      "last_page_hash": "a64c83ecb4481dbf",
       "baseline_done": true
     },
     "sarkariexam_home": {
       "seen": {
+        "f3612e6a3571c99a": {
+          "title": "IBPS Clerk CSA 16th Mains Admit Card 2026 – Out",
+          "url": "https://www.sarkariexam.com/ibps-clerk-csa-16th-2026/",
+          "first_seen": "2026-12-19T20:19:26.243082+00:00",
+          "eligibility": "unknown"
+        },
+        "149558df26fb8f6c": {
+          "title": "Bihar Board Class 10th / 12th Model Question Paper 2027",
+          "url": "https://www.sarkariexam.com/bihar-board-class-10th-12th-2027/",
+          "first_seen": "2026-12-19T20:19:26.243067+00:00",
+          "eligibility": "unknown"
+        },
         "10a8079d08d2c7ba": {
           "title": "UPESSC PGT Teacher Answer Key 2026",
           "url": "https://www.sarkariexam.com/upessc-pgt-teacher-2026/",
@@ -11315,28 +11327,16 @@
           "url": "https://www.sarkariexam.com/up-basic-shiksha-vibhag-computer-operator-2026/",
           "first_seen": "2026-10-02T15:11:34.066780+00:00",
           "eligibility": "unknown"
-        },
-        "994250fd21385045": {
-          "title": "UP Basic Shiksha Vibhag Assistant Accountant Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-basic-shiksha-vibhag-assistant-accountant-2026/",
-          "first_seen": "2026-10-02T15:11:34.066769+00:00",
-          "eligibility": "unknown"
-        },
-        "83515305ea34a1fe": {
-          "title": "NBEMS Group A, B & C Various Post Answer Key 2026 – Out",
-          "url": "https://www.sarkariexam.com/nbems-group-a-b-c-various-post-2026/",
-          "first_seen": "2026-10-02T15:11:34.066672+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "766aa150c5e218c0",
+      "last_page_hash": "338b2090f36e657b",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1134,
-  "total_alerts": 421,
-  "last_new_job_ts": "2026-12-19T17:19:09.399733+00:00",
+  "total_checks": 1135,
+  "total_alerts": 423,
+  "last_new_job_ts": "2026-12-19T20:19:29.010656+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
