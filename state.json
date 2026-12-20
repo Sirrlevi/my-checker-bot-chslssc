@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "47703a5c5934e842",
+      "last_page_hash": "190d2c268ab003fb",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7728,6 +7728,18 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "f94e0a0a88a35653": {
+          "title": "SBI SCO Rajbhasha Adhikari Online Form 2026 – Last Date Today",
+          "url": "https://www.sarkariexam.com/sbi-sco-rajbhasha-adhikari-2026/",
+          "first_seen": "2026-12-20T07:17:59.862778+00:00",
+          "eligibility": "unknown"
+        },
+        "0ad4b8d851372c5a": {
+          "title": "IOCL Panipath Refinary Apprentice Online Form 2026 – Last Date Today",
+          "url": "https://www.sarkariexam.com/iocl-panipath-refinary-apprentice-2026/",
+          "first_seen": "2026-12-20T07:17:59.862762+00:00",
+          "eligibility": "unknown"
+        },
         "f3612e6a3571c99a": {
           "title": "IBPS Clerk CSA 16th Mains Admit Card 2026 – Out",
           "url": "https://www.sarkariexam.com/ibps-clerk-csa-16th-2026/",
@@ -11315,28 +11327,16 @@
           "url": "https://www.sarkariexam.com/railway-rrb-section-controller-2026/",
           "first_seen": "2026-10-02T19:57:40.028804+00:00",
           "eligibility": "unknown"
-        },
-        "6dc028c3c6c50978": {
-          "title": "UP Ghaziabad ECCE Educator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-ghaziabad-ecce-educator-2026/",
-          "first_seen": "2026-10-02T15:11:34.066786+00:00",
-          "eligibility": "unknown"
-        },
-        "6cf0dce2c618bc09": {
-          "title": "UP Basic Shiksha Vibhag Computer Operator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-basic-shiksha-vibhag-computer-operator-2026/",
-          "first_seen": "2026-10-02T15:11:34.066780+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "338b2090f36e657b",
+      "last_page_hash": "9a8870dc4585ce9a",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1137,
-  "total_alerts": 423,
-  "last_new_job_ts": "2026-12-19T20:19:29.010656+00:00",
+  "total_checks": 1138,
+  "total_alerts": 424,
+  "last_new_job_ts": "2026-12-20T07:18:01.080738+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
