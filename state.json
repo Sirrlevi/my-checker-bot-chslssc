@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "30a624d1cccf86a0",
+      "last_page_hash": "a1491fbcb7cff809",
       "baseline_done": true
     },
     "ibps_home": {
@@ -511,7 +511,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "b293608192e4e36a",
+      "last_page_hash": "4337472b9fe7350f",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -7723,11 +7723,17 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "a64c83ecb4481dbf",
+      "last_page_hash": "0b4f07299ead4c1d",
       "baseline_done": true
     },
     "sarkariexam_home": {
       "seen": {
+        "311f9d3f1ee6bb9d": {
+          "title": "UPESSC UP TGT Admit Card 2026 Out",
+          "url": "https://www.sarkariexam.com/upessc-up-tgt-2026/",
+          "first_seen": "2026-12-20T20:52:48.642769+00:00",
+          "eligibility": "unknown"
+        },
         "f94e0a0a88a35653": {
           "title": "SBI SCO Rajbhasha Adhikari Online Form 2026 – Last Date Today",
           "url": "https://www.sarkariexam.com/sbi-sco-rajbhasha-adhikari-2026/",
@@ -11321,22 +11327,16 @@
           "url": "https://www.sarkariexam.com/up-home-guard-2025/",
           "first_seen": "2026-10-03T17:19:37.751390+00:00",
           "eligibility": "unknown"
-        },
-        "73525fac79b90cd1": {
-          "title": "Railway RRB Section Controller Exam City Details 2026",
-          "url": "https://www.sarkariexam.com/railway-rrb-section-controller-2026/",
-          "first_seen": "2026-10-02T19:57:40.028804+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "9a8870dc4585ce9a",
+      "last_page_hash": "7208e06c109fe938",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1140,
-  "total_alerts": 424,
-  "last_new_job_ts": "2026-12-20T07:18:01.080738+00:00",
+  "total_checks": 1141,
+  "total_alerts": 425,
+  "last_new_job_ts": "2026-12-20T20:52:49.372048+00:00",
   "last_heartbeat_key": "2026-12-11-9"
 }
