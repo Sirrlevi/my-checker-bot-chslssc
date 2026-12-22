@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "e93cafd48bc0d0f8",
+      "last_page_hash": "d4076339afc9989f",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7704,42 +7704,30 @@
           "first_seen": "2026-08-25T01:47:59.459591+00:00",
           "eligibility": "eligible"
         },
-        "f79327b507db6d8f": {
-          "title": "NBEMS Exam City Slip 2026 Out for 53 Group A, B and C Posts, Exams on September 5-6",
-          "url": "https://www.sarkarijobs.com/news/nbems-exam-city-slip-2026-out-for-53-group-a-b-and-c-posts-exams-on-september-5-6/",
-          "first_seen": "2026-08-24T04:57:19.207357+00:00",
-          "eligibility": "unknown"
-        },
-        "a816d029a84d17f2": {
-          "title": "AIAPGET Admit Card 2026 Out, Download Hall Ticket for August 22 Entrance Exam",
-          "url": "https://www.sarkarijobs.com/news/aiapget-admit-card-2026-out-download-hall-ticket-for-august-22-entrance-exam/",
-          "first_seen": "2026-08-24T04:57:19.207351+00:00",
-          "eligibility": "unknown"
-        },
-        "72151ebb28cccaa7": {
-          "title": "CCI Exam City Slip 2026 Out for 148 Posts, Written Exam on September 1",
-          "url": "https://www.sarkarijobs.com/news/cci-exam-city-slip-2026-out-for-148-posts-written-exam-on-september-1/",
-          "first_seen": "2026-08-24T04:57:19.207345+00:00",
-          "eligibility": "unknown"
-        },
-        "83e9fc3350644409": {
-          "title": "NTA AIAPGET Admit Card 2026 Out, Download Hall Ticket for August 22 Exam",
-          "url": "https://www.sarkarijobs.com/news/nta-aiapget-admit-card-2026-out-download-hall-ticket-for-august-22-exam/",
-          "first_seen": "2026-08-24T04:57:19.207340+00:00",
-          "eligibility": "unknown"
-        },
-        "0e4f258080787446": {
-          "title": "NTA UGC NET June 2026 Re-Exam Notice Out, Exam on September 9-10",
-          "url": "https://www.sarkarijobs.com/news/nta-ugc-net-june-2026-re-exam-notice-out-exam-on-september-9-10/",
-          "first_seen": "2026-08-24T04:57:19.207335+00:00",
+        "bd829a2c3c4203c1": {
+          "title": "RRB NTPC Graduate result 2026 for CEN 06/2025, check Bilaspur and Prayagraj results and cut-offs",
+          "url": "https://www.sarkarijobs.com/news/rrb-chennai-ntpc-graduate-result-cen-06-2025/",
+          "first_seen": "2026-12-22T09:17:49.410836+00:00",
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "5de23df7aaa9569b",
+      "last_page_hash": "065901a19412406e",
       "baseline_done": true
     },
     "sarkariexam_home": {
       "seen": {
+        "cfeb2c23ac8b1310": {
+          "title": "NTA NIFT Exam City Details 2027",
+          "url": "https://www.sarkariexam.com/nta-nift-2027/",
+          "first_seen": "2026-12-22T09:17:49.542232+00:00",
+          "eligibility": "unknown"
+        },
+        "d6c677cb3ad9589e": {
+          "title": "UPESSC UP TGT Admit Card 2026",
+          "url": "https://www.sarkariexam.com/upessc-up-tgt-2026/",
+          "first_seen": "2026-12-22T09:17:49.542214+00:00",
+          "eligibility": "unknown"
+        },
         "d776fc1fb85e21e6": {
           "title": "AIIMS CRE 5th Group B & C Result 2026",
           "url": "https://www.sarkariexam.com/aiims-cre-group-b-c-2026/",
@@ -11327,28 +11315,16 @@
           "url": "https://www.sarkariexam.com/intelligence-bureau-ib-mts-2026/",
           "first_seen": "2026-10-05T18:20:16.907176+00:00",
           "eligibility": "eligible"
-        },
-        "ec1c0dd2fe8f83f5": {
-          "title": "NTPC Assistant Officer Online Form 2026 – Last Date",
-          "url": "https://www.sarkariexam.com/ntpc-assistant-officer-2026/",
-          "first_seen": "2026-10-05T09:06:17.041695+00:00",
-          "eligibility": "unknown"
-        },
-        "32dfb9eb67aae1ee": {
-          "title": "UPSSSC Veterinary Pharmacist Online Form 2026 – Last Date",
-          "url": "https://www.sarkariexam.com/upsssc-veterinary-pharmacist-2026/",
-          "first_seen": "2026-10-05T09:06:17.041690+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "15ea73a0f8a1d776",
+      "last_page_hash": "480c7e8213ded70e",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1146,
-  "total_alerts": 429,
-  "last_new_job_ts": "2026-12-21T20:48:25.337694+00:00",
+  "total_checks": 1147,
+  "total_alerts": 431,
+  "last_new_job_ts": "2026-12-22T09:17:53.060285+00:00",
   "last_heartbeat_key": "2026-12-21-17"
 }
