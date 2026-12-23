@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "230d45638f1ac04c",
+      "last_page_hash": "ec46489f0880c90d",
       "baseline_done": true
     },
     "ibps_home": {
@@ -521,9 +521,39 @@
           "url": "https://www.ibps.in/index.php/careers/",
           "first_seen": "2026-12-21T20:48:19.714872+00:00",
           "eligibility": "unknown"
+        },
+        "0db1d15727057d92": {
+          "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
+          "url": "https://ibpsreg.ibps.in/rcflocedec26/",
+          "first_seen": "2026-12-23T07:53:56.548586+00:00",
+          "eligibility": "unknown"
+        },
+        "ea38994a00c6b5e4": {
+          "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+          "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+          "first_seen": "2026-12-23T07:53:56.548604+00:00",
+          "eligibility": "unknown"
+        },
+        "9b1cf06467f400d8": {
+          "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+          "url": "https://ibpsreg.ibps.in/ippblmay26/",
+          "first_seen": "2026-12-23T07:53:56.548608+00:00",
+          "eligibility": "unknown"
+        },
+        "a42002c70a04645a": {
+          "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+          "url": "https://ibpsreg.ibps.in/rcflvapdec26/",
+          "first_seen": "2026-12-23T07:53:56.548611+00:00",
+          "eligibility": "unknown"
+        },
+        "8b35e7217549505b": {
+          "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+          "url": "https://ibpsreg.ibps.in/bomgeooct26/",
+          "first_seen": "2026-12-23T07:53:56.548613+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "3bb469c68036e22a",
+      "last_page_hash": "c149488a713488dc",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -7644,78 +7674,66 @@
           "first_seen": "2026-08-25T08:01:32.850249+00:00",
           "eligibility": "unknown"
         },
-        "435ac63cc5a530c8": {
-          "title": "DPCC Environmental Engineer Recruitment 2026: 17 Group A Vacancies Announced in Delhi",
-          "url": "https://www.sarkarijobs.com/dpcc-environmental-engineer-recruitment-2026-17-group-a-vacancies-announced-in-delhi/",
-          "first_seen": "2026-08-25T06:25:17.423729+00:00",
-          "eligibility": "unknown"
-        },
-        "83aeec211b61e115": {
-          "title": "DRDO DIBT Apprentice Recruitment 2026: Apply Online for 6 Graduate Apprentice Posts by September 15",
-          "url": "https://www.sarkarijobs.com/drdo-dibt-apprentice-recruitment-2026-apply-online-for-6-graduate-apprentice-posts-by-september-15/",
-          "first_seen": "2026-08-25T06:25:17.423726+00:00",
-          "eligibility": "unknown"
-        },
-        "85d14dbf394b0076": {
-          "title": "DEI Recruitment 2026: Around 128 Teaching and Non-Teaching Vacancies, Apply Online by August 27",
-          "url": "https://www.sarkarijobs.com/dei-recruitment-2026-around-128-teaching-and-non-teaching-vacancies-apply-online-by-august-27/",
-          "first_seen": "2026-08-25T06:25:17.423723+00:00",
-          "eligibility": "unknown"
-        },
-        "fedbc5966e84ef47": {
-          "title": "Boudh Guest Teacher Recruitment 2026: 61 TGT, Hindi and PET Vacancies, Apply by August 28",
-          "url": "https://www.sarkarijobs.com/boudh-guest-teacher-recruitment-2026-61-tgt-hindi-and-pet-vacancies-apply-by-august-28/",
-          "first_seen": "2026-08-25T06:25:17.423720+00:00",
-          "eligibility": "unknown"
-        },
-        "4c7f3028be4e348c": {
-          "title": "Delhi Transco Recruitment 2026: Apply Online for 65 Assistant Manager Trainee Posts by September 2",
-          "url": "https://www.sarkarijobs.com/delhi-transco-recruitment-2026-apply-online-for-65-assistant-manager-trainee-posts-by-september-2/",
-          "first_seen": "2026-08-25T06:25:17.423717+00:00",
-          "eligibility": "unknown"
-        },
-        "724e15a6b8bedcbb": {
-          "title": "Uttarakhand Ayurved University Announces 50 Deputation Vacancies, Applications Due September 6",
-          "url": "https://www.sarkarijobs.com/uttarakhand-ayurved-university-announces-50-deputation-vacancies-applications-due-september-6/",
-          "first_seen": "2026-08-25T06:25:17.423712+00:00",
-          "eligibility": "unknown"
-        },
-        "c20fa483109972f0": {
-          "title": "SGTPS Birsinghpur Opens 95 Apprentice Vacancies for ITI Candidates, Apply by September 21",
-          "url": "https://www.sarkarijobs.com/sgtps-birsinghpur-opens-95-apprentice-vacancies-for-iti-candidates-apply-by-september-21/",
-          "first_seen": "2026-08-25T06:25:17.423709+00:00",
-          "eligibility": "unknown"
-        },
-        "db0edc298b583136": {
-          "title": "NEHU Seeks Guest Faculty for 107 Vacancies Across Shillong and Tura with August 31 Deadline",
-          "url": "https://www.sarkarijobs.com/nehu-seeks-guest-faculty-for-107-vacancies-across-shillong-and-tura-with-august-31-deadline/",
-          "first_seen": "2026-08-25T06:25:17.423704+00:00",
-          "eligibility": "unknown"
-        },
-        "b77a09577104d2ca": {
-          "title": "DHSGSU Guest Faculty Walk-In 2026 Notice Out: Business Management Interview on August 31",
-          "url": "https://www.sarkarijobs.com/dhsgsu-guest-faculty-walk-in-2026-notice-out-business-management-interview-on-august-31/",
-          "first_seen": "2026-08-25T06:25:17.423688+00:00",
-          "eligibility": "unknown"
-        },
-        "4cf8df1b55295063": {
-          "title": "Sindhudurg Bank Peon Recruitment 2026 Notice Out for 12th Pass Candidates: Apply Online for 32 Shipai Posts by August 30",
-          "url": "https://www.sarkarijobs.com/sindhudurg-bank-peon-recruitment-2026-notice-out-for-12th-pass-candidates/",
-          "first_seen": "2026-08-25T01:47:59.459591+00:00",
-          "eligibility": "eligible"
-        },
         "bd829a2c3c4203c1": {
           "title": "RRB NTPC Graduate result 2026 for CEN 06/2025, check Bilaspur and Prayagraj results and cut-offs",
           "url": "https://www.sarkarijobs.com/news/rrb-chennai-ntpc-graduate-result-cen-06-2025/",
           "first_seen": "2026-12-22T09:17:49.410836+00:00",
           "eligibility": "unknown"
+        },
+        "206ff57b9ec3d2bb": {
+          "title": "Haryana PWD Recruitment 2027 Announced for 130 Civil and Electrical Assistant Engineers, Apply by 12 January",
+          "url": "https://www.sarkarijobs.com/haryana-pwd-assistant-engineer-130-posts/",
+          "first_seen": "2026-12-23T07:53:56.845862+00:00",
+          "eligibility": "unknown"
+        },
+        "695656850d4ef541": {
+          "title": "CRPF Paramedical Recruitment 2027 for 502 Staff Nurse, Radiographer, Technician, Head Constable and Other Posts",
+          "url": "https://www.sarkarijobs.com/crpf-paramedical-staff-recruitment-2027-502-posts/",
+          "first_seen": "2026-12-23T07:53:56.845877+00:00",
+          "eligibility": "unknown"
+        },
+        "a4e92f0258d73272": {
+          "title": "UPSC CDS I 2027 Application Deadline Extended to 24 December for 451 IMA, INA, Air Force and OTA Seats",
+          "url": "https://www.sarkarijobs.com/upsc-cds-1-2027-451-vacancies/",
+          "first_seen": "2026-12-23T07:53:56.845881+00:00",
+          "eligibility": "unknown"
+        },
+        "42afe1984bf576df": {
+          "title": "UPSC NDA & NA I 2027: 394 Army, Navy and Air Force Vacancies, Deadline Extended to 24 December",
+          "url": "https://www.sarkarijobs.com/upsc-nda-na-1-2027-394-vacancies/",
+          "first_seen": "2026-12-23T07:53:56.845884+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "2d759747134ce0ef",
+      "last_page_hash": "63445a8a772c75de",
       "baseline_done": true
     },
     "sarkariexam_home": {
       "seen": {
+        "8646a4c25900cf93": {
+          "title": "NTA CMAT Online Form 2026 – Last Date",
+          "url": "https://www.sarkariexam.com/nta-cmat-2026/",
+          "first_seen": "2026-12-23T07:53:56.979175+00:00",
+          "eligibility": "unknown"
+        },
+        "fa111071d6276623": {
+          "title": "UPSC CDS I Online Form 2027 – Extend",
+          "url": "https://www.sarkariexam.com/upsc-cds-i-2026/",
+          "first_seen": "2026-12-23T07:53:56.979166+00:00",
+          "eligibility": "unknown"
+        },
+        "53f93a2d5ad1fbeb": {
+          "title": "UPSC NDA/ NA-I Online Form 2027 – Extend",
+          "url": "https://www.sarkariexam.com/upsc-nda-na-i-2027/",
+          "first_seen": "2026-12-23T07:53:56.979162+00:00",
+          "eligibility": "unknown"
+        },
+        "c02c1b6553f8e51f": {
+          "title": "UPTET February Online Form 2027 – Last Date",
+          "url": "https://www.sarkariexam.com/uptet-february-2027/",
+          "first_seen": "2026-12-23T07:53:56.979146+00:00",
+          "eligibility": "unknown"
+        },
         "d96d326fe21df9e6": {
           "title": "NTA CUET PG Admissions Online Form 2027",
           "url": "https://www.sarkariexam.com/nta-cuet-pg-admissions-2027/",
@@ -11291,40 +11309,16 @@
           "url": "https://www.sarkariexam.com/rssb-rajasthan-clerk-gr-ii-junior-assistant-2026/",
           "first_seen": "2026-10-07T07:50:17.336860+00:00",
           "eligibility": "unknown"
-        },
-        "2850b140ac2b38a2": {
-          "title": "MPESB Group 2 Sub Group 4 Patwari & Various Posts Answer Key 2026",
-          "url": "https://www.sarkariexam.com/mpesb-group-2-sub-group-4-2026/",
-          "first_seen": "2026-10-06T18:56:43.330652+00:00",
-          "eligibility": "unknown"
-        },
-        "8fb9fa1ff1260a82": {
-          "title": "Indian Army 10+2 TES 57th Entry Online Form 2026",
-          "url": "https://www.sarkariexam.com/indian-army-102-tes-57th-entry-2026/",
-          "first_seen": "2026-10-06T18:56:43.330622+00:00",
-          "eligibility": "eligible"
-        },
-        "1559f9aed7aab67a": {
-          "title": "MPESB Forest Guard & Jail Prahari PET Admit Card 2026",
-          "url": "https://www.sarkariexam.com/mpesb-forest-guard-jail-prahari-2026/",
-          "first_seen": "2026-10-06T18:56:43.330593+00:00",
-          "eligibility": "unknown"
-        },
-        "bf93e3178a39de7c": {
-          "title": "IBPS RRB XV 15th Scale-I, II, III Correction Form 2026",
-          "url": "https://www.sarkariexam.com/ibps-rrb-15th-2026/",
-          "first_seen": "2026-10-06T13:20:00.302894+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "1f9fc951b154d8a0",
+      "last_page_hash": "790e1ddf209bf35d",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1150,
-  "total_alerts": 432,
-  "last_new_job_ts": "2026-12-22T16:52:14.266699+00:00",
-  "last_heartbeat_key": "2026-12-21-17"
+  "total_checks": 1151,
+  "total_alerts": 435,
+  "last_new_job_ts": "2026-12-23T07:54:01.833106+00:00",
+  "last_heartbeat_key": "2026-12-23-13"
 }
