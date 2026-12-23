@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "23211c02c665aefe",
+      "last_page_hash": "c42b5eeb3a20e823",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7722,6 +7722,36 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "88f1aca30ce57b85": {
+          "title": "UPSSSC Computer Operator Answer Key 2026",
+          "url": "https://www.sarkariexam.com/upsssc-computer-operator-2026/",
+          "first_seen": "2026-12-23T20:46:00.163108+00:00",
+          "eligibility": "unknown"
+        },
+        "3cefd2185aead081": {
+          "title": "UPSSSC Livestock Extension Officer Answer Key 2026",
+          "url": "https://www.sarkariexam.com/upsssc-livestock-extension-officer-2026/",
+          "first_seen": "2026-12-23T20:46:00.163104+00:00",
+          "eligibility": "unknown"
+        },
+        "7e998c7415bd0c0c": {
+          "title": "UPSSSC Veterinary Pharmacist Answer Key 2026",
+          "url": "https://www.sarkariexam.com/upsssc-veterinary-pharmacist-2026/",
+          "first_seen": "2026-12-23T20:46:00.163101+00:00",
+          "eligibility": "unknown"
+        },
+        "b1dd770ad9837a25": {
+          "title": "UPSSSC Vidhan Bhawan Guard/ Fire Guard Answer Key 2026",
+          "url": "https://www.sarkariexam.com/upsssc-vidhan-bhawan-guard-fire-guard-2026/",
+          "first_seen": "2026-12-23T20:46:00.163097+00:00",
+          "eligibility": "unknown"
+        },
+        "b974273e694b9b65": {
+          "title": "UPSSSC Auditor/ Asst. Accountant Answer Key 2026",
+          "url": "https://www.sarkariexam.com/upsssc-auditor-assistant-accountant-2026/",
+          "first_seen": "2026-12-23T20:46:00.163079+00:00",
+          "eligibility": "unknown"
+        },
         "352724ed0b975acf": {
           "title": "UP Saharanpur ECCE Educator Online Form 2026",
           "url": "https://www.sarkariexam.com/up-saharanpur-ecce-educator-2026/",
@@ -11291,46 +11321,16 @@
           "url": "https://www.sarkariexam.com/category/top-online-form/",
           "first_seen": "2026-10-08T19:18:43.361256+00:00",
           "eligibility": "unknown"
-        },
-        "8e71782de34078fc": {
-          "title": "NTA CSIR UGC NET December Online Form 2026",
-          "url": "https://www.sarkariexam.com/nta-csir-ugc-net-december-2026/",
-          "first_seen": "2026-10-08T13:19:10.521592+00:00",
-          "eligibility": "unknown"
-        },
-        "41c7c46e9d727d06": {
-          "title": "NICL Administrative Officers AO Online Form 2026",
-          "url": "https://www.sarkariexam.com/nicl-administrative-officers-ao-2026/",
-          "first_seen": "2026-10-08T13:19:10.521560+00:00",
-          "eligibility": "unknown"
-        },
-        "924efaf361611432": {
-          "title": "SKAU Kurukshetra Non Teaching Post Admit Card 2026",
-          "url": "https://www.sarkariexam.com/skau-kurukshetra-non-teaching-post-2026/",
-          "first_seen": "2026-10-08T13:19:10.521517+00:00",
-          "eligibility": "unknown"
-        },
-        "6573a17f83f56f8b": {
-          "title": "NICL Assistant Result 2026",
-          "url": "https://www.sarkariexam.com/national-insurance-nicl-assistant-2026/",
-          "first_seen": "2026-10-08T13:19:10.521455+00:00",
-          "eligibility": "unknown"
-        },
-        "048a0628685e65b0": {
-          "title": "ONGC Geologists and Engineers E1 Result 2026",
-          "url": "https://www.sarkariexam.com/ongc-geologists-and-engineers-e1-2026/",
-          "first_seen": "2026-10-08T13:19:10.521438+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "b141a07f886a32b4",
+      "last_page_hash": "040c950670d91ccd",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1152,
-  "total_alerts": 437,
-  "last_new_job_ts": "2026-12-23T15:19:21.474045+00:00",
+  "total_checks": 1153,
+  "total_alerts": 438,
+  "last_new_job_ts": "2026-12-23T20:46:00.861850+00:00",
   "last_heartbeat_key": "2026-12-23-13"
 }
