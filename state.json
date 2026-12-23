@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "ec46489f0880c90d",
+      "last_page_hash": "23211c02c665aefe",
       "baseline_done": true
     },
     "ibps_home": {
@@ -551,9 +551,21 @@
           "url": "https://ibpsreg.ibps.in/bomgeooct26/",
           "first_seen": "2026-12-23T07:53:56.548613+00:00",
           "eligibility": "unknown"
+        },
+        "79e67b21a588edcd": {
+          "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+          "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+          "first_seen": "2026-12-23T15:19:18.057634+00:00",
+          "eligibility": "unknown"
+        },
+        "d8673c73a4c8e25a": {
+          "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+          "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+          "first_seen": "2026-12-23T15:19:18.057654+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "c149488a713488dc",
+      "last_page_hash": "aedc29bddce27560",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -7710,6 +7722,60 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "352724ed0b975acf": {
+          "title": "UP Saharanpur ECCE Educator Online Form 2026",
+          "url": "https://www.sarkariexam.com/up-saharanpur-ecce-educator-2026/",
+          "first_seen": "2026-12-23T15:19:18.528156+00:00",
+          "eligibility": "unknown"
+        },
+        "694e3261e1ea3e68": {
+          "title": "UP Balrampur ECCE Educator Online Form 2026",
+          "url": "https://www.sarkariexam.com/up-saharanpur-ecce-educator-2026-2/",
+          "first_seen": "2026-12-23T15:19:18.528153+00:00",
+          "eligibility": "unknown"
+        },
+        "9c77416ce7693ee2": {
+          "title": "UP Ballia ECCE Educator Online Form 2026",
+          "url": "https://www.sarkariexam.com/up-ballia-ecce-educator-2026/",
+          "first_seen": "2026-12-23T15:19:18.528150+00:00",
+          "eligibility": "unknown"
+        },
+        "0ad0ffb01562b949": {
+          "title": "IBPS Clerk CSA 16th Mains Admit Card 2026",
+          "url": "https://www.sarkariexam.com/ibps-clerk-csa-16th-2026/",
+          "first_seen": "2026-12-23T15:19:18.528075+00:00",
+          "eligibility": "unknown"
+        },
+        "ef41a3e119755a6a": {
+          "title": "CISF ASI Paramedical Staff Admit Card 2026",
+          "url": "https://www.sarkariexam.com/cisf-asi-paramedical-staff-2026/",
+          "first_seen": "2026-12-23T15:19:18.528071+00:00",
+          "eligibility": "unknown"
+        },
+        "24469ebffc94b727": {
+          "title": "UPSC Principal, Vice Principal Exam Time Table 2026",
+          "url": "https://www.sarkariexam.com/upsc-principal-vice-principal-2026/",
+          "first_seen": "2026-12-23T15:19:18.528066+00:00",
+          "eligibility": "unknown"
+        },
+        "ebf7b6ec3ea3d97e": {
+          "title": "Railway RRB Section Controller 03/2026 CBAT Exam Date 2026",
+          "url": "https://www.sarkariexam.com/railway-rrb-section-controller-2026/",
+          "first_seen": "2026-12-23T15:19:18.528060+00:00",
+          "eligibility": "unknown"
+        },
+        "0fdb3d08605a05ed": {
+          "title": "IIM CAT Result 2026",
+          "url": "https://www.sarkariexam.com/iim-cat-admission-2026/",
+          "first_seen": "2026-12-23T15:19:18.528034+00:00",
+          "eligibility": "unknown"
+        },
+        "e9e951fcca44bcc0": {
+          "title": "SSC Stenographer Grade C & D Tier-I Result 2026",
+          "url": "https://www.sarkariexam.com/ssc-stenographer-group-c-d-2026/",
+          "first_seen": "2026-12-23T15:19:18.528014+00:00",
+          "eligibility": "eligible"
+        },
         "8646a4c25900cf93": {
           "title": "NTA CMAT Online Form 2026 – Last Date",
           "url": "https://www.sarkariexam.com/nta-cmat-2026/",
@@ -11255,70 +11321,16 @@
           "url": "https://www.sarkariexam.com/ongc-geologists-and-engineers-e1-2026/",
           "first_seen": "2026-10-08T13:19:10.521438+00:00",
           "eligibility": "unknown"
-        },
-        "465088046f66885a": {
-          "title": "SSC 10+2 CHSL Final Result 2026 – Out",
-          "url": "https://www.sarkariexam.com/ssc-chsl-2025/",
-          "first_seen": "2026-10-07T20:12:10.065168+00:00",
-          "eligibility": "eligible"
-        },
-        "7269dd5ed9b8bc89": {
-          "title": "SSC Stenographer Group C, D 2025 Marks",
-          "url": "https://www.sarkariexam.com/ssc-stenographer-2025/",
-          "first_seen": "2026-10-07T20:12:10.065150+00:00",
-          "eligibility": "eligible"
-        },
-        "efcc0eefe1995f33": {
-          "title": "UP Mathura ECCE Educator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-ayodhya-ecce-educator-2026-2/",
-          "first_seen": "2026-10-07T14:47:03.670368+00:00",
-          "eligibility": "unknown"
-        },
-        "61286e399f1970fa": {
-          "title": "UP Ayodhya ECCE Educator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-ayodhya-ecce-educator-2026/",
-          "first_seen": "2026-10-07T14:47:03.670361+00:00",
-          "eligibility": "unknown"
-        },
-        "b62f7b5f19bfbb10": {
-          "title": "UP Shahjahanpur ECCE Educator Online Form 2026",
-          "url": "https://www.sarkariexam.com/up-shahjahanpur-ecce-educator-2026/",
-          "first_seen": "2026-10-07T14:47:03.670351+00:00",
-          "eligibility": "unknown"
-        },
-        "168b34b333aeeb0c": {
-          "title": "SAV Bihar Class 6 Pre Admit Card Date 2027-28",
-          "url": "https://www.sarkariexam.com/sav-bihar-class-6-admission-2027-28/",
-          "first_seen": "2026-10-07T14:47:03.670206+00:00",
-          "eligibility": "unknown"
-        },
-        "0864c35bb041fd04": {
-          "title": "SSC MTS Final Result 2026",
-          "url": "https://www.sarkariexam.com/ssc-mts-havaldar-2026/",
-          "first_seen": "2026-10-07T14:47:03.670170+00:00",
-          "eligibility": "eligible"
-        },
-        "fd277fbac73d8f14": {
-          "title": "SSC CHSL 10+2 Online Form 2026 – Last Date",
-          "url": "https://www.sarkariexam.com/ssc-chsl-2026/",
-          "first_seen": "2026-10-07T07:50:17.336916+00:00",
-          "eligibility": "eligible"
-        },
-        "0d08b76eb46b406d": {
-          "title": "RSSB LDC Clerk Gr-II/ Junior Score Card 2026",
-          "url": "https://www.sarkariexam.com/rssb-rajasthan-clerk-gr-ii-junior-assistant-2026/",
-          "first_seen": "2026-10-07T07:50:17.336860+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "790e1ddf209bf35d",
+      "last_page_hash": "b141a07f886a32b4",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1151,
-  "total_alerts": 435,
-  "last_new_job_ts": "2026-12-23T07:54:01.833106+00:00",
+  "total_checks": 1152,
+  "total_alerts": 437,
+  "last_new_job_ts": "2026-12-23T15:19:21.474045+00:00",
   "last_heartbeat_key": "2026-12-23-13"
 }
