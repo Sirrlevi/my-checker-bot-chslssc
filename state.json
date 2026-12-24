@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "fe67e65c4f370761",
+      "last_page_hash": "2751aaa4826d3e31",
       "baseline_done": true
     },
     "ibps_home": {
@@ -581,9 +581,21 @@
           "url": "https://www.ibps.in/index.php/specialist-officers-xvi/",
           "first_seen": "2026-12-24T14:30:21.283093+00:00",
           "eligibility": "unknown"
+        },
+        "717b1e2b4967c51d": {
+          "title": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
+          "url": "https://ibpsreg.ibps.in/cabocdonov26/",
+          "first_seen": "2026-12-24T20:09:05.120298+00:00",
+          "eligibility": "unknown"
+        },
+        "dc42be44e26aa02a": {
+          "title": "RCF Recruitment for the post of Officer (Finance) E1 Grade Registration From 24-Dec-2026",
+          "url": "https://ibpsreg.ibps.in/rcffodec26/",
+          "first_seen": "2026-12-24T20:09:05.120314+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "95968afcd3ae6565",
+      "last_page_hash": "1a87a2dad6afbb6e",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -11347,8 +11359,8 @@
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1156,
-  "total_alerts": 441,
-  "last_new_job_ts": "2026-12-24T14:30:24.571211+00:00",
+  "total_checks": 1157,
+  "total_alerts": 442,
+  "last_new_job_ts": "2026-12-24T20:09:05.984482+00:00",
   "last_heartbeat_key": "2026-12-23-13"
 }
