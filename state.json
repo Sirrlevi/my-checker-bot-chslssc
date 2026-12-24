@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "46f11254b6132fcd",
+      "last_page_hash": "fe67e65c4f370761",
       "baseline_done": true
     },
     "ibps_home": {
@@ -563,9 +563,27 @@
           "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
           "first_seen": "2026-12-23T15:19:18.057654+00:00",
           "eligibility": "unknown"
+        },
+        "4ebd8bb778d61122": {
+          "title": "CRP-PO/MTs-XVI",
+          "url": "https://www.ibps.in/index.php/management-trainees-xvi/",
+          "first_seen": "2026-12-24T14:30:21.283045+00:00",
+          "eligibility": "eligible"
+        },
+        "53c9fb8780ef67e6": {
+          "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+          "url": "https://www.ibps.in/index.php/management-trainees-xvi/",
+          "first_seen": "2026-12-24T14:30:21.283086+00:00",
+          "eligibility": "eligible"
+        },
+        "c5135185aed7a8c3": {
+          "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
+          "url": "https://www.ibps.in/index.php/specialist-officers-xvi/",
+          "first_seen": "2026-12-24T14:30:21.283093+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "aedc29bddce27560",
+      "last_page_hash": "95968afcd3ae6565",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -7722,6 +7740,48 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "bc6b01974f0e71ce": {
+          "title": "Allahabad High Court HJS Online Form 2027",
+          "url": "https://www.sarkariexam.com/allahabad-high-court-hjs-2027/",
+          "first_seen": "2026-12-24T14:30:21.850631+00:00",
+          "eligibility": "unknown"
+        },
+        "15b3f217c8bf37d7": {
+          "title": "UIIC Assistant Online Form 2026",
+          "url": "https://www.sarkariexam.com/uiic-assistant-2027/",
+          "first_seen": "2026-12-24T14:30:21.850627+00:00",
+          "eligibility": "unknown"
+        },
+        "8508bb846338a811": {
+          "title": "Allahabad High Court Private Secretary Stage-II Exam City Details 2026",
+          "url": "https://www.sarkariexam.com/allahabad-high-court-private-secretary-grade-1-2026/",
+          "first_seen": "2026-12-24T14:30:21.850596+00:00",
+          "eligibility": "unknown"
+        },
+        "acc5793da0f9242d": {
+          "title": "UPSC Principal, Vice Principal Admit Card 2026",
+          "url": "https://www.sarkariexam.com/upsc-principal-vice-principal-2026/",
+          "first_seen": "2026-12-24T14:30:21.850590+00:00",
+          "eligibility": "unknown"
+        },
+        "761b89812425dcdc": {
+          "title": "Railway RRB Technician Grade I & III Online Form 2026 (6565 Posts) – Apply Here",
+          "url": "https://www.sarkariexam.com/rrb-technician-grade-i-iii-2026/",
+          "first_seen": "2026-12-24T14:30:21.850544+00:00",
+          "eligibility": "unknown"
+        },
+        "794db45468aa22c3": {
+          "title": "Sarkari Result",
+          "url": "https://sarkariresult.com.cm/",
+          "first_seen": "2026-12-24T14:30:21.850538+00:00",
+          "eligibility": "unknown"
+        },
+        "8a9c400d26ba6771": {
+          "title": "Top Online Form",
+          "url": "https://www.sarkariexam.com/category/top-online-form/",
+          "first_seen": "2026-12-24T14:30:21.850520+00:00",
+          "eligibility": "unknown"
+        },
         "05090887a3078f8e": {
           "title": "Supreme Court SCI Court Assistant Answer Key 2026",
           "url": "https://www.sarkariexam.com/supreme-court-sci-court-assistant-2026/",
@@ -11279,58 +11339,16 @@
           "url": "https://www.sarkariexam.com/dsssb-assistant-teacher-primary-2025/",
           "first_seen": "2026-10-13T16:22:36.386249+00:00",
           "eligibility": "unknown"
-        },
-        "d27e5932217c10d4": {
-          "title": "UP Board Class 10th & 12th Time-Table 2027",
-          "url": "https://www.sarkariexam.com/up-board-class-10th-12th-time-table-2027/",
-          "first_seen": "2026-10-13T08:31:53.655010+00:00",
-          "eligibility": "unknown"
-        },
-        "c889d4cd7aca4355": {
-          "title": "Indian Overseas Bank Security Guard Admit Card 2026",
-          "url": "https://www.sarkariexam.com/indian-overseas-bank-security-guard-2026/",
-          "first_seen": "2026-10-12T19:59:20.417996+00:00",
-          "eligibility": "unknown"
-        },
-        "6517f5653daa352e": {
-          "title": "Rajasthan High Court Stenographer Admit Card 2026",
-          "url": "https://www.sarkariexam.com/rajasthan-high-court-stenographer-2026/",
-          "first_seen": "2026-10-12T19:59:20.417989+00:00",
-          "eligibility": "eligible"
-        },
-        "994a10acba381372": {
-          "title": "UPSSSC PET Exam City Details 2026 – Out",
-          "url": "https://www.sarkariexam.com/upsssc-pet-2026/",
-          "first_seen": "2026-10-12T19:59:20.417978+00:00",
-          "eligibility": "unknown"
-        },
-        "f13173c62fa1b8b0": {
-          "title": "UPSSSC Moharir 2022 Eligibility Result 2026",
-          "url": "https://www.sarkariexam.com/upsssc-moharir-recruitment/",
-          "first_seen": "2026-10-12T19:59:20.417937+00:00",
-          "eligibility": "unknown"
-        },
-        "006c9e90a8523547": {
-          "title": "UPSSSC Cane Supervisor Eligibility Result 2026",
-          "url": "https://www.sarkariexam.com/upsssc-cane-supervisor-2026/",
-          "first_seen": "2026-10-12T19:59:20.417931+00:00",
-          "eligibility": "unknown"
-        },
-        "82e1febedb9c4d40": {
-          "title": "India Post Office GDS 1st Merit List 2026 – Out",
-          "url": "https://www.sarkariexam.com/india-post-office-gds-2026/",
-          "first_seen": "2026-10-12T19:59:20.417923+00:00",
-          "eligibility": "eligible"
         }
       },
-      "last_page_hash": "6ebec4e3d765feb1",
+      "last_page_hash": "21e34c849b0fe155",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1155,
-  "total_alerts": 439,
-  "last_new_job_ts": "2026-12-24T06:53:41.270194+00:00",
+  "total_checks": 1156,
+  "total_alerts": 441,
+  "last_new_job_ts": "2026-12-24T14:30:24.571211+00:00",
   "last_heartbeat_key": "2026-12-23-13"
 }
