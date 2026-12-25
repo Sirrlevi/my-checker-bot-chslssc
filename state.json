@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "e4f6222a909ad57e",
+      "last_page_hash": "881defead6aa67f1",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7374,6 +7374,30 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "92724225c4a61ee6": {
+          "title": "RRB NTPC 10+2 UG Level 07/2026 Exam City Details 2026",
+          "url": "https://www.sarkariexam.com/rrb-ntpc-102-ug-level-07-2026/",
+          "first_seen": "2026-12-25T05:48:14.402819+00:00",
+          "eligibility": "eligible"
+        },
+        "1e5b731233d2dc5c": {
+          "title": "Delhi High Court SPA Typing Test Result 2026",
+          "url": "https://www.sarkariexam.com/delhi-high-court-spa-and-pa-2026/",
+          "first_seen": "2026-12-25T05:48:14.402806+00:00",
+          "eligibility": "unknown"
+        },
+        "8779798da1dcdd1b": {
+          "title": "NCL Various Posts Result 2026",
+          "url": "https://www.sarkariexam.com/ncl-various-posts-2026/",
+          "first_seen": "2026-12-25T05:48:14.402803+00:00",
+          "eligibility": "unknown"
+        },
+        "522c1259aa8b6b65": {
+          "title": "SSC GD Constable PET / PST Result 2026",
+          "url": "https://www.sarkariexam.com/ssc-gd-constable-2025/",
+          "first_seen": "2026-12-25T05:48:14.402786+00:00",
+          "eligibility": "eligible"
+        },
         "bc6b01974f0e71ce": {
           "title": "Allahabad High Court HJS Online Form 2027",
           "url": "https://www.sarkariexam.com/allahabad-high-court-hjs-2027/",
@@ -10949,40 +10973,16 @@
           "url": "https://www.sarkariexam.com/wcl-mining-sirdar-assistant-foreman-2026/",
           "first_seen": "2026-10-13T16:22:36.386327+00:00",
           "eligibility": "unknown"
-        },
-        "d5ddae6fd282c8d1": {
-          "title": "UPESSC Principal Result 2026",
-          "url": "https://www.sarkariexam.com/upessc-up-principal-2026/",
-          "first_seen": "2026-10-13T16:22:36.386284+00:00",
-          "eligibility": "unknown"
-        },
-        "4e57c8f5ab7fb02a": {
-          "title": "UPSC CPF Assistant Commandant 2024 Reserve List & Marks",
-          "url": "https://www.sarkariexam.com/upsc-cpf-assistant-commandant-2024/",
-          "first_seen": "2026-10-13T16:22:36.386271+00:00",
-          "eligibility": "unknown"
-        },
-        "dd75056e9997ee15": {
-          "title": "UPSC NDA/ NA-II Result 2026 (Name Wise)",
-          "url": "https://www.sarkariexam.com/upsc-nda-na-ii-2026/",
-          "first_seen": "2026-10-13T16:22:36.386265+00:00",
-          "eligibility": "unknown"
-        },
-        "11dbbc9060ac6f5b": {
-          "title": "DSSSB Assistant Teacher (Primary) Result 2026",
-          "url": "https://www.sarkariexam.com/dsssb-assistant-teacher-primary-2025/",
-          "first_seen": "2026-10-13T16:22:36.386249+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "21e34c849b0fe155",
+      "last_page_hash": "150e4abd0dbce77c",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1158,
-  "total_alerts": 443,
-  "last_new_job_ts": "2026-12-25T00:07:48.543941+00:00",
+  "total_checks": 1159,
+  "total_alerts": 444,
+  "last_new_job_ts": "2026-12-25T05:48:15.772892+00:00",
   "last_heartbeat_key": "2026-12-23-13"
 }
