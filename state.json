@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "9739b3b34734d04d",
+      "last_page_hash": "108ebcf9db5afa46",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7320,12 +7320,6 @@
           "first_seen": "2026-08-31T06:21:56.669815+00:00",
           "eligibility": "unknown"
         },
-        "23eef543aad1ea67": {
-          "title": "India Post GDS Recruitment 2026 Notice Out: Apply to 25,000+ BPM, ABPM and Dak Sevak Vacancies by September 21",
-          "url": "https://www.sarkarijobs.com/india-post-gds-recruitment-2026-25000-bpm-abpm-and-dak-sevak-vacancies-apply-online-by-september-21/",
-          "first_seen": "2026-08-27T20:47:10.125809+00:00",
-          "eligibility": "eligible"
-        },
         "bd829a2c3c4203c1": {
           "title": "RRB NTPC Graduate result 2026 for CEN 06/2025, check Bilaspur and Prayagraj results and cut-offs",
           "url": "https://www.sarkarijobs.com/news/rrb-chennai-ntpc-graduate-result-cen-06-2025/",
@@ -7627,7 +7621,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "0c75c8920997932e",
+      "last_page_hash": "5de23df7aaa9569b",
       "baseline_done": true
     },
     "sarkariexam_home": {
@@ -11239,7 +11233,7 @@
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1161,
+  "total_checks": 1162,
   "total_alerts": 446,
   "last_new_job_ts": "2026-12-25T12:40:38.775109+00:00",
   "last_heartbeat_key": "2026-12-23-13"
