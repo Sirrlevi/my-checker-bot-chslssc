@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "41c36a0121290924",
+      "last_page_hash": "5f165708489a9aed",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7626,6 +7626,24 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "764f63b0b04ee310": {
+          "title": "Haryana Special Teacher Eligibility Test HTET Online Form 2027 – Last Date",
+          "url": "https://www.sarkariexam.com/htet-online-form-2027/",
+          "first_seen": "2026-12-26T09:44:37.465140+00:00",
+          "eligibility": "unknown"
+        },
+        "2ce0e69faf746a84": {
+          "title": "UIIC Assistant Online Form 2026 – Start",
+          "url": "https://www.sarkariexam.com/uiic-assistant-2027/",
+          "first_seen": "2026-12-26T09:44:37.465131+00:00",
+          "eligibility": "unknown"
+        },
+        "b046d59ae64fde0b": {
+          "title": "UIICL Administrative Officers AO Phase-II Result 2026",
+          "url": "https://www.sarkariexam.com/uiic-ao-2026/",
+          "first_seen": "2026-12-26T09:44:37.465070+00:00",
+          "eligibility": "unknown"
+        },
         "d80d025d57c7c467": {
           "title": "UPSRTC Meerut Bus Conductor Recruitment 2027",
           "url": "https://www.sarkariexam.com/upsrtc-meerut-conductor-2027/",
@@ -11207,34 +11225,16 @@
           "url": "https://www.sarkariexam.com/upessc-prt-assistant-teacher-2026/",
           "first_seen": "2026-10-15T14:26:23.690520+00:00",
           "eligibility": "unknown"
-        },
-        "d616914c076e988a": {
-          "title": "Jharkhand Teacher Eligibility Test JHTET Admit Card 2026",
-          "url": "https://www.sarkariexam.com/jharkhand-jhtet-2026/",
-          "first_seen": "2026-10-15T14:26:23.690502+00:00",
-          "eligibility": "unknown"
-        },
-        "619a967d9ad1c38e": {
-          "title": "UPSC IES/ ISS Interview Date 2026",
-          "url": "https://www.sarkariexam.com/upsc-ies-iss-2026/",
-          "first_seen": "2026-10-15T14:26:23.690482+00:00",
-          "eligibility": "unknown"
-        },
-        "67bef75e14fe62a8": {
-          "title": "Railway RRB Technician CEN 02/2026 Answer Key 2026",
-          "url": "https://www.sarkariexam.com/rrb-technician-grade-i-iii-2026/",
-          "first_seen": "2026-10-15T09:47:42.945138+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "79cbb5dfa67d22fc",
+      "last_page_hash": "81cbdb091d4a6e0e",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1163,
-  "total_alerts": 446,
-  "last_new_job_ts": "2026-12-25T12:40:38.775109+00:00",
+  "total_checks": 1164,
+  "total_alerts": 447,
+  "last_new_job_ts": "2026-12-26T09:44:38.689090+00:00",
   "last_heartbeat_key": "2026-12-23-13"
 }
