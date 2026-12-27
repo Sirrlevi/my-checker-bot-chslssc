@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "d3997c482f38dd5d",
+      "last_page_hash": "f43ccf2f6731b1ed",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7621,7 +7621,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "be1843d1fc6dcba2",
+      "last_page_hash": "63445a8a772c75de",
       "baseline_done": true
     },
     "sarkariexam_home": {
@@ -11233,7 +11233,7 @@
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1170,
+  "total_checks": 1171,
   "total_alerts": 450,
   "last_new_job_ts": "2026-12-27T16:03:21.625312+00:00",
   "last_heartbeat_key": "2026-12-27-21"
