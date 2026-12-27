@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "eeba2d8f49d294ba",
+      "last_page_hash": "d3997c482f38dd5d",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7626,6 +7626,12 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "ac9c371e57659fb0": {
+          "title": "NTA UGC NET JRF December Answer Key 2026",
+          "url": "https://www.sarkariexam.com/nta-ugc-net-jrf-december-2026/",
+          "first_seen": "2026-12-27T16:03:21.098795+00:00",
+          "eligibility": "unknown"
+        },
         "377ff45b12f1ee43": {
           "title": "Indian Coast Guard AC 01/2028 Batch Online Form – Last Date",
           "url": "https://www.sarkariexam.com/indian-coast-guard-ac-01-2028-batch/",
@@ -11219,22 +11225,16 @@
           "url": "https://www.sarkariexam.com/rbi-grade-b-2026/",
           "first_seen": "2026-10-15T18:26:28.975327+00:00",
           "eligibility": "unknown"
-        },
-        "f848bb50b7dd701a": {
-          "title": "Railway RRB Section Controller Answer Key Notice 2026",
-          "url": "https://www.sarkariexam.com/railway-rrb-section-controller-2026/",
-          "first_seen": "2026-10-15T14:26:23.690553+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "0d48f938d223ed0f",
+      "last_page_hash": "9fe90052226a07cc",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1169,
-  "total_alerts": 449,
-  "last_new_job_ts": "2026-12-27T09:08:19.338929+00:00",
-  "last_heartbeat_key": "2026-12-26-21"
+  "total_checks": 1170,
+  "total_alerts": 450,
+  "last_new_job_ts": "2026-12-27T16:03:21.625312+00:00",
+  "last_heartbeat_key": "2026-12-27-21"
 }
