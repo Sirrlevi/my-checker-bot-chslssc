@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "1e9096df1c7355f1",
+      "last_page_hash": "eeba2d8f49d294ba",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7626,6 +7626,12 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "377ff45b12f1ee43": {
+          "title": "Indian Coast Guard AC 01/2028 Batch Online Form – Last Date",
+          "url": "https://www.sarkariexam.com/indian-coast-guard-ac-01-2028-batch/",
+          "first_seen": "2026-12-27T09:08:18.652210+00:00",
+          "eligibility": "unknown"
+        },
         "764f63b0b04ee310": {
           "title": "Haryana Special Teacher Eligibility Test HTET Online Form 2027 – Last Date",
           "url": "https://www.sarkariexam.com/htet-online-form-2027/",
@@ -11219,22 +11225,16 @@
           "url": "https://www.sarkariexam.com/railway-rrb-section-controller-2026/",
           "first_seen": "2026-10-15T14:26:23.690553+00:00",
           "eligibility": "unknown"
-        },
-        "52c4d8ee515b31dd": {
-          "title": "UPESSC PRT Assistant Teacher Online Form 2026 (12405 Posts) – Extend",
-          "url": "https://www.sarkariexam.com/upessc-prt-assistant-teacher-2026/",
-          "first_seen": "2026-10-15T14:26:23.690520+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "81cbdb091d4a6e0e",
+      "last_page_hash": "0d48f938d223ed0f",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1168,
-  "total_alerts": 448,
-  "last_new_job_ts": "2026-12-27T02:28:14.892296+00:00",
+  "total_checks": 1169,
+  "total_alerts": 449,
+  "last_new_job_ts": "2026-12-27T09:08:19.338929+00:00",
   "last_heartbeat_key": "2026-12-26-21"
 }
