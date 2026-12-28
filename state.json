@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "5bec05f59ea43418",
+      "last_page_hash": "eeab5a17b9d6cd7f",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7621,11 +7621,29 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "5de23df7aaa9569b",
+      "last_page_hash": "63445a8a772c75de",
       "baseline_done": true
     },
     "sarkariexam_home": {
       "seen": {
+        "f7c23dd71df27949": {
+          "title": "UPESSC UP Principal Inter Level Exam City Details 2026",
+          "url": "https://www.sarkariexam.com/upessc-up-principal-inter-level-2026/",
+          "first_seen": "2026-12-28T06:38:00.885754+00:00",
+          "eligibility": "unknown"
+        },
+        "7682afa23fd73c97": {
+          "title": "UPESSC UP Headmaster Exam City Details 2026",
+          "url": "https://www.sarkariexam.com/upessc-up-headmaster-2026/",
+          "first_seen": "2026-12-28T06:38:00.885746+00:00",
+          "eligibility": "unknown"
+        },
+        "4497e8f9a4861a54": {
+          "title": "ONGC Apprentice Result 2026",
+          "url": "https://www.sarkariexam.com/ongc-apprentice-2026/",
+          "first_seen": "2026-12-28T06:38:00.885685+00:00",
+          "eligibility": "unknown"
+        },
         "ac9c371e57659fb0": {
           "title": "NTA UGC NET JRF December Answer Key 2026",
           "url": "https://www.sarkariexam.com/nta-ugc-net-jrf-december-2026/",
@@ -11207,34 +11225,16 @@
           "url": "https://www.sarkariexam.com/railway-rrb-section-controller-2026/",
           "first_seen": "2026-10-15T18:26:28.975413+00:00",
           "eligibility": "unknown"
-        },
-        "55d89150c7272949": {
-          "title": "Supreme Court Junior Court Attendant Online Form 2026",
-          "url": "https://www.sarkariexam.com/supreme-court-junior-court-attendant-2026/",
-          "first_seen": "2026-10-15T18:26:28.975390+00:00",
-          "eligibility": "unknown"
-        },
-        "446fb705444d8012": {
-          "title": "UIICL Administrative Officers AO Phase-I Admit Card 2026",
-          "url": "https://www.sarkariexam.com/uiic-ao-2026/",
-          "first_seen": "2026-10-15T18:26:28.975369+00:00",
-          "eligibility": "unknown"
-        },
-        "cfb06de2888ba236": {
-          "title": "RBI Officer Grade B Final Result 2026",
-          "url": "https://www.sarkariexam.com/rbi-grade-b-2026/",
-          "first_seen": "2026-10-15T18:26:28.975327+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "9fe90052226a07cc",
+      "last_page_hash": "9f3dd6020d0b8888",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1172,
-  "total_alerts": 450,
-  "last_new_job_ts": "2026-12-27T16:03:21.625312+00:00",
+  "total_checks": 1173,
+  "total_alerts": 451,
+  "last_new_job_ts": "2026-12-28T06:38:02.165548+00:00",
   "last_heartbeat_key": "2026-12-27-21"
 }
