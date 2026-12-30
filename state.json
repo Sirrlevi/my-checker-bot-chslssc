@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "e01592d526e66606",
+      "last_page_hash": "f7afc23b994aa634",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7728,6 +7728,48 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "5df0dd4ee99d57bc": {
+          "title": "Railway RRC SER Apprentice Online Form 2027 (3565 Posts)",
+          "url": "https://www.sarkariexam.com/rrc-ser-apprentice-2027/",
+          "first_seen": "2026-12-30T17:23:01.551523+00:00",
+          "eligibility": "unknown"
+        },
+        "50b95a469d1fdd0e": {
+          "title": "HSSC Police Constable PST Admit Card 2026",
+          "url": "https://www.sarkariexam.com/hssc-haryana-police-constable-2026/",
+          "first_seen": "2026-12-30T17:23:01.551505+00:00",
+          "eligibility": "eligible"
+        },
+        "ee3d6cd6bd5a1767": {
+          "title": "Haryana Special Teacher Eligibility Test HTET Exam Date 2027",
+          "url": "https://www.sarkariexam.com/htet-online-form-2027/",
+          "first_seen": "2026-12-30T17:23:01.551502+00:00",
+          "eligibility": "unknown"
+        },
+        "b800c6acc4b44a01": {
+          "title": "NTA JEE Mains Session I Exam City Details 2027",
+          "url": "https://www.sarkariexam.com/nta-jee-mains-session-i-2027/",
+          "first_seen": "2026-12-30T17:23:01.551497+00:00",
+          "eligibility": "unknown"
+        },
+        "ec4de76143271153": {
+          "title": "RRB ALP CEN 01/2026 CBT I Result / Score Card 2026 – Out",
+          "url": "https://www.sarkariexam.com/rrb-alp-cen-01-2026/",
+          "first_seen": "2026-12-30T17:23:01.551483+00:00",
+          "eligibility": "unknown"
+        },
+        "97698ac07db324ef": {
+          "title": "UPSC Engineering Services Final Result / Marks 2026",
+          "url": "https://www.sarkariexam.com/upsc-engineering-services-pre-2026/",
+          "first_seen": "2026-12-30T17:23:01.551479+00:00",
+          "eligibility": "unknown"
+        },
+        "ae6367d0f9b56448": {
+          "title": "UPSSSC PET Result 2026 – Out",
+          "url": "https://www.sarkariexam.com/upsssc-pet-2026/",
+          "first_seen": "2026-12-30T17:23:01.551463+00:00",
+          "eligibility": "unknown"
+        },
         "5d1effea07b70500": {
           "title": "UKSSSC Constable & Other Post Online Form 2026 – Last Date",
           "url": "https://www.sarkariexam.com/uksssc-constable-and-other-post-2026/",
@@ -11285,58 +11327,16 @@
           "url": "https://www.sarkariexam.com/aadhar-card-print-verification-correction-form/",
           "first_seen": "2026-10-22T06:37:39.518862+00:00",
           "eligibility": "unknown"
-        },
-        "5983c5600a9b539b": {
-          "title": "Delhi Laxmi Yojana Form 2026",
-          "url": "https://www.sarkariexam.com/delhi-laxmi-yojana-2026/",
-          "first_seen": "2026-10-22T06:37:39.518854+00:00",
-          "eligibility": "unknown"
-        },
-        "baabcd8fc7c7ee4c": {
-          "title": "Bihar Library Eligibility Test BLET Online Form 2026 – Extend",
-          "url": "https://www.sarkariexam.com/bihar-library-eligibility-test-blet-2026/",
-          "first_seen": "2026-10-22T06:37:39.518784+00:00",
-          "eligibility": "unknown"
-        },
-        "8bba0ad4b5c39a03": {
-          "title": "ISRO SDSC SHAR Various Post Online Form 2026",
-          "url": "https://www.sarkariexam.com/isro-sdsc-shar-various-post-2026/",
-          "first_seen": "2026-10-21T12:17:24.163168+00:00",
-          "eligibility": "unknown"
-        },
-        "e55fc9d6d20f1192": {
-          "title": "Railway RRB Station Master Online Form 2026 (1250 Posts)",
-          "url": "https://www.sarkariexam.com/railway-rrb-station-master-2026/",
-          "first_seen": "2026-10-21T12:17:24.163165+00:00",
-          "eligibility": "unknown"
-        },
-        "239f6f360da4e2ec": {
-          "title": "Railway RRB Isolated Categories Online Form 2026",
-          "url": "https://www.sarkariexam.com/railway-rrb-isolated-categories-2026/",
-          "first_seen": "2026-10-21T12:17:24.163159+00:00",
-          "eligibility": "unknown"
-        },
-        "eb60b37b380d5cdb": {
-          "title": "BSF Head Constable RO / RM Admit Card 2026",
-          "url": "https://www.sarkariexam.com/bsf-head-constable-ro-rm-2025/",
-          "first_seen": "2026-10-21T12:17:24.163124+00:00",
-          "eligibility": "unknown"
-        },
-        "e0517f773ca8b34d": {
-          "title": "Supreme Court SCI Court Master Online Form 2026",
-          "url": "https://www.sarkariexam.com/sci-court-master-2026/",
-          "first_seen": "2026-10-21T06:31:16.025077+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "db46b9ae731a1d65",
+      "last_page_hash": "ea95ff392db670cc",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1180,
-  "total_alerts": 462,
-  "last_new_job_ts": "2026-12-30T09:55:48.374843+00:00",
+  "total_checks": 1181,
+  "total_alerts": 463,
+  "last_new_job_ts": "2026-12-30T17:23:02.277178+00:00",
   "last_heartbeat_key": "2026-12-29-21"
 }
