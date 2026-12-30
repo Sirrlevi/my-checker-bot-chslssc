@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "f7afc23b994aa634",
+      "last_page_hash": "14c9a475da445670",
       "baseline_done": true
     },
     "ibps_home": {
@@ -595,7 +595,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "b4665903a534bfb9",
+      "last_page_hash": "83be52818d02b3bd",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -11335,7 +11335,7 @@
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1181,
+  "total_checks": 1182,
   "total_alerts": 463,
   "last_new_job_ts": "2026-12-30T17:23:02.277178+00:00",
   "last_heartbeat_key": "2026-12-29-21"
