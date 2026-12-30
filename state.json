@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "cf352ae401f7765c",
+      "last_page_hash": "8fa9171e92e709f8",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7691,9 +7691,69 @@
           "url": "https://www.sarkarijobs.com/news/isro-ursc-technician-driver-admit-card-2026/",
           "first_seen": "2026-12-29T22:19:28.022639+00:00",
           "eligibility": "eligible"
+        },
+        "3c5427d272ebfc0e": {
+          "title": "NALCO Recruitment 2027 for 51 Deputy Manager, Manager, Senior Manager and DGM Posts",
+          "url": "https://www.sarkarijobs.com/nalco-executive-recruitment-2027-51-posts/",
+          "first_seen": "2026-12-30T02:45:59.129196+00:00",
+          "eligibility": "unknown"
+        },
+        "2bacf43704b04965": {
+          "title": "IIFT Recruitment 2027 for 4 Computer Programmer and Network Manager Posts, Apply Online by 14 January",
+          "url": "https://www.sarkarijobs.com/iift-computer-programmer-network-manager-recruitment-2027/",
+          "first_seen": "2026-12-30T02:45:59.129208+00:00",
+          "eligibility": "unknown"
+        },
+        "ca177a3f3234ee16": {
+          "title": "EdCIL Rajasthan Recruitment 2027 for 22 Consultant and District Consultant Posts, Apply by 11 January",
+          "url": "https://www.sarkarijobs.com/edcil-rajasthan-consultant-recruitment-2027/",
+          "first_seen": "2026-12-30T02:45:59.129213+00:00",
+          "eligibility": "unknown"
+        },
+        "cf423981f48c94f4": {
+          "title": "LSSSSB Ladakh Recruitment 2027: 30 Civilian Drill Helper, Bearer, Store Khalasi and Other Posts, Apply by 28 January",
+          "url": "https://www.sarkarijobs.com/lssssb-ladakh-matriculation-civilian-recruitment-2027/",
+          "first_seen": "2026-12-30T02:45:59.129217+00:00",
+          "eligibility": "unknown"
+        },
+        "b274ca77a69ad60f": {
+          "title": "Haryana Additional District and Sessions Judge Recruitment 2027 for 32 Posts, Applications Open 5 January",
+          "url": "https://www.sarkarijobs.com/haryana-superior-judicial-service-2027/",
+          "first_seen": "2026-12-30T02:45:59.129220+00:00",
+          "eligibility": "unknown"
+        },
+        "76dc568f9e46a3cd": {
+          "title": "Punjab Superior Judicial Service Recruitment 2027 for 32 Additional District and Sessions Judges, Apply by 31 January",
+          "url": "https://www.sarkarijobs.com/punjab-superior-judicial-service-2027/",
+          "first_seen": "2026-12-30T02:45:59.129223+00:00",
+          "eligibility": "unknown"
+        },
+        "866d25d6d84df1fe": {
+          "title": "Indian Air Force LDC Recruitment 2027 for 7 Civilian Clerk Posts, Apply Offline by 1 February",
+          "url": "https://www.sarkarijobs.com/indian-air-force-ldc-recruitment-2027/",
+          "first_seen": "2026-12-30T02:45:59.129227+00:00",
+          "eligibility": "unknown"
+        },
+        "c29114d2f46ec730": {
+          "title": "Haryana HPPA-CRID Recruitment 2027 for 275 District and Zonal Manager and Field Coordinator-Programmer Panel Places",
+          "url": "https://www.sarkarijobs.com/haryana-hppa-crid-275-panel-2027/",
+          "first_seen": "2026-12-30T02:45:59.129231+00:00",
+          "eligibility": "unknown"
+        },
+        "ff1c80b41afa4b84": {
+          "title": "BECIL Delhi Recruitment 2027 for 24 MTS, Lab and Record Technician, Assistant Dietician and Patient Care Manager Posts",
+          "url": "https://www.sarkarijobs.com/becil-delhi-hospital-24-recruitment-2027/",
+          "first_seen": "2026-12-30T02:45:59.129235+00:00",
+          "eligibility": "eligible"
+        },
+        "fc62a9590f39740f": {
+          "title": "CGSSB Recruitment 2027 Opens for 5,659 Constable, Jail Prahari, Sipahi and Excise Posts, Apply by 18 January",
+          "url": "https://www.sarkarijobs.com/cgssb-constable-5659-recruitment-2027/",
+          "first_seen": "2026-12-30T02:45:59.129238+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "6aed51873b59d20c",
+      "last_page_hash": "20876b1bdf274f3a",
       "baseline_done": true
     },
     "sarkariexam_home": {
@@ -11305,8 +11365,8 @@
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1178,
-  "total_alerts": 459,
-  "last_new_job_ts": "2026-12-29T22:19:31.117390+00:00",
+  "total_checks": 1179,
+  "total_alerts": 460,
+  "last_new_job_ts": "2026-12-30T02:46:00.300565+00:00",
   "last_heartbeat_key": "2026-12-29-21"
 }
