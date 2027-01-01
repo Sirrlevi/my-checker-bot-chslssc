@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "c06e6d5dd3146763",
+      "last_page_hash": "6492066362664124",
       "baseline_done": true
     },
     "ibps_home": {
@@ -623,9 +623,27 @@
           "url": "https://ibpsreg.ibps.in/uiiclajul26/",
           "first_seen": "2026-12-31T10:58:24.164753+00:00",
           "eligibility": "unknown"
+        },
+        "86d7268b93a71714": {
+          "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
+          "url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+          "first_seen": "2027-01-01T04:05:06.854851+00:00",
+          "eligibility": "unknown"
+        },
+        "d31ef0d692394bb1": {
+          "title": "IBPS Careers",
+          "url": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+          "first_seen": "2027-01-01T04:05:06.854865+00:00",
+          "eligibility": "unknown"
+        },
+        "a03655fa53448b73": {
+          "title": "Apply Online for Various Posts in IBPS",
+          "url": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+          "first_seen": "2027-01-01T04:05:06.854871+00:00",
+          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "57ce488923782f4f",
+      "last_page_hash": "36626175b8cb3335",
       "baseline_done": true
     },
     "sarkariresult_latestjob": {
@@ -11209,8 +11227,8 @@
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1186,
-  "total_alerts": 468,
-  "last_new_job_ts": "2026-12-31T18:22:03.518680+00:00",
-  "last_heartbeat_key": "2026-12-29-21"
+  "total_checks": 1187,
+  "total_alerts": 469,
+  "last_new_job_ts": "2027-01-01T04:05:07.699807+00:00",
+  "last_heartbeat_key": "2027-01-01-9"
 }
