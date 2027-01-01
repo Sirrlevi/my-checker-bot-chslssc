@@ -169,7 +169,7 @@
           "eligibility": "unknown"
         }
       },
-      "last_page_hash": "6492066362664124",
+      "last_page_hash": "f2084ff25e5f8e7e",
       "baseline_done": true
     },
     "ibps_home": {
@@ -7620,6 +7620,42 @@
     },
     "sarkariexam_home": {
       "seen": {
+        "ce361a145b61b069": {
+          "title": "Sewadar Chowkidar Recruitment 2024: 8वीं पास के लिए मौका, वेतन 18 हजार महिना",
+          "url": "https://www.sarkariexam.com/sewadar-chowkidar-recruitment-2024/",
+          "first_seen": "2027-01-01T12:37:31.358584+00:00",
+          "eligibility": "eligible"
+        },
+        "7257453ea0c65d70": {
+          "title": "RRB NTPC Vacancy 2024: रेलवे एनटीपीसी भर्ती सूचना जारी, डायरेक्ट लिंक से करें आवेदन",
+          "url": "https://www.sarkariexam.com/rrb-ntpc-vacancy-2024/",
+          "first_seen": "2027-01-01T12:37:31.358579+00:00",
+          "eligibility": "unknown"
+        },
+        "b0ae4d85ac637169": {
+          "title": "Government Jobs 2024: Latest Government Jobs, 61,521 Vacancies For 10th, 12th Pass",
+          "url": "https://www.sarkariexam.com/live-government-jobs-2024/",
+          "first_seen": "2027-01-01T12:37:31.358573+00:00",
+          "eligibility": "eligible"
+        },
+        "ceb45d576fb4e324": {
+          "title": "Railway RRB Technician Application Status Link 2024 – Out",
+          "url": "https://www.sarkariexam.com/railway-rrb-technician-exam-date-admit-card-2024/",
+          "first_seen": "2027-01-01T12:37:31.358568+00:00",
+          "eligibility": "unknown"
+        },
+        "779d2d86f1f20b3c": {
+          "title": "Indian Airforce Agniveer Vayu Intake 01/2028 Online Form",
+          "url": "https://www.sarkariexam.com/indian-airforce-agniveer-vayu-intake-01-2028/",
+          "first_seen": "2027-01-01T12:37:31.358529+00:00",
+          "eligibility": "unknown"
+        },
+        "2d492d5874ba8dd8": {
+          "title": "Indian Airforce Airmen Group Y Medical Assistant 01/2028 Online Form",
+          "url": "https://www.sarkariexam.com/indian-airforce-airmen-group-y-medical-assistant-01-2028/",
+          "first_seen": "2027-01-01T12:37:31.358517+00:00",
+          "eligibility": "unknown"
+        },
         "a434ff9c0b45fde4": {
           "title": "UP Caste, Niwas, Income Certificate Online Verification 2026",
           "url": "https://www.sarkariexam.com/up-caste-niwas-income-certificate-online-verification/",
@@ -11183,52 +11219,16 @@
           "url": "https://www.sarkariexam.com/cci-various-post-2026/",
           "first_seen": "2026-10-23T16:58:09.130174+00:00",
           "eligibility": "unknown"
-        },
-        "148f5534de21aabb": {
-          "title": "Bihar Dakhil Kharij, Registration Online 2026",
-          "url": "https://www.sarkariexam.com/bihar-jamin-dakhil-kharij-online-apply-2026/",
-          "first_seen": "2026-10-23T12:04:15.751154+00:00",
-          "eligibility": "unknown"
-        },
-        "5b11d418c7987001": {
-          "title": "UP Dakhil Kharij, Registration Online 2026",
-          "url": "https://www.sarkariexam.com/up-khasra-khatauni-online-form/",
-          "first_seen": "2026-10-23T12:04:15.751149+00:00",
-          "eligibility": "unknown"
-        },
-        "1a2a346223456f97": {
-          "title": "Voter ID Registration & Other Voter Service 2026",
-          "url": "https://www.sarkariexam.com/voter-id-registration-other-voter-service-2026/",
-          "first_seen": "2026-10-23T12:04:15.751142+00:00",
-          "eligibility": "unknown"
-        },
-        "34522846740b7665": {
-          "title": "Rail Wheel Factory RWF Apprentices Online Form 2025",
-          "url": "https://www.sarkariexam.com/rail-wheel-factory-rwf-apprentices-recruitment-2025/",
-          "first_seen": "2026-10-23T12:04:15.751128+00:00",
-          "eligibility": "unknown"
-        },
-        "9064f308da0da3f5": {
-          "title": "CIPET Admit Card 2025",
-          "url": "https://www.sarkariexam.com/cipet-admit-card-2025/",
-          "first_seen": "2026-10-23T12:04:15.751122+00:00",
-          "eligibility": "unknown"
-        },
-        "eb9df5c582ab82b9": {
-          "title": "Air Force Group C Civilian Offline Form 2026",
-          "url": "https://www.sarkariexam.com/air-force-group-c-civilian-offline-form-2026/",
-          "first_seen": "2026-10-23T12:04:15.751111+00:00",
-          "eligibility": "unknown"
         }
       },
-      "last_page_hash": "9d5d5c79acd6312e",
+      "last_page_hash": "02c5f8ffb6da7789",
       "baseline_done": true
     }
   },
   "consecutive_errors": 0,
   "last_error_alert_ts": null,
-  "total_checks": 1187,
-  "total_alerts": 469,
-  "last_new_job_ts": "2027-01-01T04:05:07.699807+00:00",
+  "total_checks": 1188,
+  "total_alerts": 470,
+  "last_new_job_ts": "2027-01-01T12:37:32.170564+00:00",
   "last_heartbeat_key": "2027-01-01-9"
 }
